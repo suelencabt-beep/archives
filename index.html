@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Historical Surname Archives — Oğuz Arşiv &amp; Origines d’Algérie</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: radial-gradient(circle at 50% 20%, #1B2331 0%, #0E1218 70%, #080B0F 100%);
+      color: #F7F1E3;
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 28px 16px;
+    }
+    .wrap {
+      max-width: 820px;
+      width: 100%;
+      text-align: center;
+    }
+    .eyebrow {
+      color: #D4A548;
+      letter-spacing: 2.5px;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+    h1 {
+      font-family: Georgia, serif;
+      font-size: clamp(26px, 4vw, 38px);
+      margin: 0 0 28px 0;
+      font-weight: 600;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(212, 165, 72, 0.45);
+      border-radius: 14px;
+      padding: 28px 24px;
+      text-decoration: none;
+      color: inherit;
+      text-align: left;
+      transition: transform 0.16s ease, border-color 0.16s ease, background 0.16s ease;
+    }
+    .card:hover {
+      transform: translateY(-3px);
+      border-color: #E5BC67;
+      background: rgba(212, 165, 72, 0.08);
+    }
+    .badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.4px;
+      color: #D4A548;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+    .card h2 {
+      font-family: Georgia, serif;
+      margin: 0 0 8px 0;
+      font-size: 24px;
+      color: #FFFFFF;
+    }
+    .card p {
+      margin: 0 0 18px 0;
+      color: #C7D0DC;
+      font-size: 14px;
+      line-height: 1.55;
+    }
+    .cta {
+      display: inline-block;
+      padding: 10px 16px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, #E5BC67, #C99635);
+      color: #0E1218;
+      font-weight: 700;
+      font-size: 13.5px;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="eyebrow">Historical Surname &amp; Archive Research Portals</div>
+    <h1>Choose Your Archive Portal</h1>
+    <div class="grid">
+      <a class="card" href="./oguz/">
+        <div class="badge">TÜRKİYE · 81 İL · 1530–1934</div>
+        <h2>Oğuz Arşiv</h2>
+        <p>Soyadınızın 1934 Soyadı Kanunu sınıflandırmasını, 1530 Tahrir ve 1831 Nüfus arşivi izleğini anında keşfedin.</p>
+        <span class="cta">Oğuz Arşiv’e Gir →</span>
+      </a>
+      <a class="card" href="./algerie/">
+        <div class="badge">ALGÉRIE · 58 WILAYAS · LOI DE 1882</div>
+        <h2>Origines d’Algérie</h2>
+        <p>Découvrez l’histoire linguistique de votre patronyme algérien, vos variantes 1882 et votre guide ANOM &amp; APC.</p>
+        <span class="cta">Accéder au portail →</span>
+      </a>
+    </div>
+  </main>
+</body>
+</html>
