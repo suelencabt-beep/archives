@@ -1,0 +1,3677 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Oğuz Arşiv — Soyadı &amp; 1831–1934 Tarih Dosyası</title>
+  <meta name="description" content="Soyadınızın 1934 Soyadı Kanunu sınıflandırmasını, ilinizin Osmanlı Vilayet/Sancak, 1530 Tahrir ve 1831 Nüfus arşivi izleğini anında keşfedin." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+:root {
+  --obsidian: #0E1218;
+  --obsidian-soft: #161D28;
+  --parchment: #F7F1E3;
+  --parchment-deep: #EDE3CD;
+  --gold: #D4A548;
+  --gold-bright: #E5BC67;
+  --crimson: #B83232;
+  --crimson-dark: #8F2222;
+  --ink: #1A1F28;
+  --muted: #5A564D;
+  --border: #DDD0B5;
+  --white: #FFFFFF;
+  --font-serif: "Cormorant Garamond", "Palatino Linotype", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--parchment);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  line-height: 1.58;
+  -webkit-font-smoothing: antialiased;
+}
+
+.container {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* TOP RIBBON */
+.top-ribbon {
+  background: #080B0F;
+  border-bottom: 1px solid rgba(212, 165, 72, 0.28);
+  color: #D9D2C4;
+  font-size: 12px;
+  padding: 9px 0;
+}
+
+.ribbon-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.ribbon-badge {
+  color: var(--gold);
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  font-size: 11px;
+}
+
+.ribbon-trust {
+  color: #B6BFCE;
+}
+
+/* HERO */
+.hero {
+  position: relative;
+  background: radial-gradient(circle at 50% 18%, #1C2534 0%, var(--obsidian) 68%, #090C11 100%);
+  color: var(--parchment);
+  padding: 48px 0 64px;
+  overflow: hidden;
+  border-bottom: 3px solid var(--gold);
+}
+
+.hero-bg-pattern {
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(rgba(212, 165, 72, 0.08) 1px, transparent 1px),
+    linear-gradient(120deg, rgba(184, 50, 50, 0.07) 0%, transparent 45%, rgba(212, 165, 72, 0.06) 100%);
+  background-size: 28px 28px, 100% 100%;
+  pointer-events: none;
+}
+
+.hero-inner {
+  position: relative;
+  z-index: 2;
+  max-width: 820px;
+}
+
+.brand-lockup {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 24px;
+  padding: 8px 16px 8px 10px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(212, 165, 72, 0.35);
+  border-radius: 999px;
+}
+
+.brand-name {
+  font-family: var(--font-serif);
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: var(--white);
+  line-height: 1.1;
+}
+
+.brand-sub {
+  font-size: 11px;
+  color: var(--gold-bright);
+  letter-spacing: 0.7px;
+}
+
+.hero-title {
+  font-family: var(--font-serif);
+  font-size: clamp(32px, 5vw, 52px);
+  line-height: 1.12;
+  font-weight: 700;
+  margin: 0 0 18px;
+  color: var(--white);
+}
+
+.hero-title span {
+  color: var(--gold);
+}
+
+.hero-lead {
+  font-size: 16px;
+  color: #D4DCE8;
+  margin: 0 0 26px;
+  max-width: 700px;
+}
+
+.hero-metrics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.metric-pill {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(212, 165, 72, 0.32);
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 13px;
+  color: #E7DFCE;
+}
+
+.metric-pill strong {
+  color: var(--gold);
+  margin-right: 4px;
+}
+
+/* MAIN WRAP */
+.main-wrap {
+  margin-top: -28px;
+  position: relative;
+  z-index: 5;
+  padding-bottom: 64px;
+}
+
+/* FORM PANEL */
+.panel-form {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--crimson);
+  border-radius: 14px;
+  padding: 28px;
+  box-shadow: 0 16px 42px rgba(14, 18, 24, 0.10);
+}
+
+.step-tag {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--crimson);
+  background: rgba(184, 50, 50, 0.09);
+  border: 1px solid rgba(184, 50, 50, 0.22);
+  padding: 4px 10px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.step-tag-gold {
+  color: #8A6114;
+  background: rgba(212, 165, 72, 0.18);
+  border-color: rgba(212, 165, 72, 0.5);
+}
+
+.section-title {
+  font-family: var(--font-serif);
+  font-size: clamp(24px, 3.2vw, 32px);
+  margin: 0 0 6px;
+  color: var(--obsidian);
+  line-height: 1.18;
+}
+
+.section-sub {
+  margin: 0 0 22px;
+  color: var(--muted);
+  font-size: 14.5px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.field-full {
+  grid-column: 1 / -1;
+}
+
+.field label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--obsidian);
+}
+
+.req {
+  color: var(--crimson);
+}
+
+.opt {
+  color: var(--muted);
+  font-weight: 400;
+  font-size: 12px;
+}
+
+.field input,
+.field select {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1.5px solid #D5C8AC;
+  border-radius: 9px;
+  font-family: var(--font-sans);
+  font-size: 15px;
+  color: var(--ink);
+  background: #FCF9F2;
+  transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+}
+
+.field input:focus,
+.field select:focus {
+  outline: none;
+  border-color: var(--gold);
+  background: var(--white);
+  box-shadow: 0 0 0 3px rgba(212, 165, 72, 0.22);
+}
+
+.form-error {
+  margin-top: 14px;
+  padding: 11px 14px;
+  background: #FDF0F0;
+  border: 1px solid #E2A3A3;
+  color: #8A1E1E;
+  border-radius: 8px;
+  font-size: 13.5px;
+  font-weight: 500;
+}
+
+.form-actions {
+  margin-top: 22px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--obsidian);
+  color: var(--gold-bright);
+  border: 1.5px solid var(--gold);
+  padding: 14px 26px;
+  border-radius: 10px;
+  font-family: var(--font-sans);
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.15s, background 0.2s, box-shadow 0.2s;
+}
+
+.btn-primary:hover {
+  background: #1A2230;
+  transform: translateY(-1px);
+  box-shadow: 0 8px 22px rgba(14, 18, 24, 0.22);
+}
+
+.btn-primary:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.form-hint {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* RESULT SECTION */
+.result-section {
+  margin-top: 32px;
+  animation: fadeUp 0.35s ease;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.result-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.ref-chip {
+  background: var(--obsidian);
+  color: var(--parchment);
+  border: 1px solid var(--gold);
+  border-radius: 9px;
+  padding: 8px 14px;
+  text-align: right;
+}
+
+.ref-chip span {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 1.3px;
+  color: var(--gold);
+}
+
+.ref-chip strong {
+  font-family: Consolas, monospace;
+  font-size: 14px;
+}
+
+/* 3-POINT PREVIEW CARDS */
+.preview-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.preview-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--gold);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 8px 24px rgba(14, 18, 24, 0.05);
+}
+
+.pc-badge {
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 1.1px;
+  color: var(--crimson);
+  margin-bottom: 8px;
+}
+
+.pc-title {
+  font-family: var(--font-serif);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--obsidian);
+  line-height: 1.24;
+  margin: 0 0 10px;
+}
+
+.pc-body {
+  font-size: 13.8px;
+  color: #343942;
+  margin: 0;
+  line-height: 1.56;
+}
+
+/* DOSSIER OFFER */
+.dossier-offer {
+  display: grid;
+  grid-template-columns: 1.32fr 0.88fr;
+  gap: 24px;
+  background: var(--white);
+  border: 1.5px solid var(--gold);
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 18px 44px rgba(14, 18, 24, 0.10);
+}
+
+.offer-title {
+  font-family: var(--font-serif);
+  font-size: clamp(24px, 3vw, 31px);
+  line-height: 1.18;
+  margin: 0 0 10px;
+  color: var(--obsidian);
+}
+
+.offer-lead {
+  font-size: 14.5px;
+  color: var(--muted);
+  margin: 0 0 22px;
+}
+
+/* COVER MOCKUP + LOCKED PAGES */
+.cover-mockup-wrap {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 18px;
+  align-items: stretch;
+}
+
+.cover-mockup {
+  background: radial-gradient(circle at 50% 25%, #1D2636 0%, #0E1218 75%);
+  border-radius: 8px;
+  padding: 10px;
+  box-shadow: 0 14px 28px rgba(14, 18, 24, 0.28);
+  display: flex;
+  min-height: 274px;
+}
+
+.cm-frame {
+  border: 1px solid rgba(212, 165, 72, 0.72);
+  width: 100%;
+  padding: 14px 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: center;
+  color: var(--parchment);
+}
+
+.cm-top {
+  font-size: 8.5px;
+  letter-spacing: 1.6px;
+  color: var(--gold);
+  font-weight: 700;
+}
+
+.cm-kicker {
+  font-size: 7.5px;
+  letter-spacing: 1.2px;
+  color: #D8C79D;
+  margin-bottom: 6px;
+}
+
+.cm-surname {
+  font-family: var(--font-serif);
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--white);
+  letter-spacing: 1.5px;
+  line-height: 1.1;
+  word-break: break-word;
+}
+
+.cm-sub {
+  font-size: 8.5px;
+  letter-spacing: 1.2px;
+  color: var(--gold);
+  margin: 4px 0 10px;
+}
+
+.cm-loc {
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--parchment);
+  border-top: 1px solid rgba(212, 165, 72, 0.5);
+  border-bottom: 1px solid rgba(212, 165, 72, 0.5);
+  padding: 5px 4px;
+}
+
+.cm-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 8px;
+  color: #B6BFCE;
+  border-top: 1px solid rgba(212, 165, 72, 0.3);
+  padding-top: 7px;
+}
+
+.cm-seal-dot {
+  background: var(--crimson);
+  color: var(--white);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-weight: 700;
+  font-size: 7.5px;
+}
+
+.locked-pages {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.locked-card {
+  background: #FAF5E9;
+  border: 1px solid #DFD2B6;
+  border-radius: 9px;
+  padding: 12px;
+  position: relative;
+  overflow: hidden;
+}
+
+.lock-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 10.5px;
+  font-weight: 700;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+.lock-pill {
+  background: rgba(14, 18, 24, 0.08);
+  color: var(--obsidian);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 9.5px;
+}
+
+.lock-title {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--obsidian);
+  line-height: 1.3;
+  margin-bottom: 10px;
+}
+
+.blur-lines {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  filter: blur(2.5px);
+  opacity: 0.5;
+  user-select: none;
+}
+
+.blur-lines span {
+  display: block;
+  height: 7px;
+  background: #B9AA8B;
+  border-radius: 3px;
+}
+
+.blur-lines span:nth-child(2) { width: 84%; }
+.blur-lines span:nth-child(3) { width: 65%; }
+
+/* PRICE BOX */
+.price-box {
+  background: var(--obsidian);
+  color: var(--parchment);
+  border-radius: 14px;
+  padding: 24px;
+  border: 1.5px solid var(--gold);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.price-badge {
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 1.3px;
+  color: var(--gold);
+  margin-bottom: 10px;
+}
+
+.price-row {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 18px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid rgba(212, 165, 72, 0.28);
+}
+
+.price-main {
+  font-family: var(--font-serif);
+  font-size: 42px;
+  font-weight: 700;
+  color: var(--white);
+  line-height: 1;
+}
+
+.price-note {
+  font-size: 12.5px;
+  color: #BCC5D3;
+}
+
+.check-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  font-size: 13.3px;
+  color: #EAE3D5;
+}
+
+.check-list li {
+  position: relative;
+  padding-left: 22px;
+  line-height: 1.4;
+}
+
+.check-list li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--gold);
+  font-weight: 700;
+}
+
+.btn-gold {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  background: linear-gradient(135deg, #D4A548 0%, #E7BE6B 100%);
+  color: #0E1218;
+  text-decoration: none;
+  padding: 15px 18px;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 15px;
+  text-align: center;
+  transition: transform 0.15s, box-shadow 0.2s;
+}
+
+.btn-gold:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px rgba(212, 165, 72, 0.35);
+}
+
+.demo-wrap {
+  margin-top: 12px;
+}
+
+.btn-demo {
+  width: 100%;
+  background: rgba(184, 50, 50, 0.22);
+  color: #FFD9D9;
+  border: 1px solid rgba(184, 50, 50, 0.72);
+  padding: 11px 14px;
+  border-radius: 9px;
+  font-family: var(--font-sans);
+  font-size: 12.8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-demo:hover {
+  background: rgba(184, 50, 50, 0.38);
+}
+
+.btn-demo:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.demo-status {
+  margin-top: 6px;
+  font-size: 12px;
+  color: var(--gold-bright);
+  text-align: center;
+}
+
+.pay-trust {
+  margin-top: auto;
+  padding-top: 14px;
+  font-size: 11.8px;
+  color: #9FA8B8;
+  text-align: center;
+}
+
+/* TRUST BAND */
+.trust-band {
+  margin-top: 42px;
+  background: var(--parchment-deep);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 26px 28px;
+}
+
+.trust-title {
+  font-family: var(--font-serif);
+  font-size: 25px;
+  margin: 0 0 16px;
+  color: var(--obsidian);
+}
+
+.trust-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.trust-item h3 {
+  font-size: 15px;
+  margin: 0 0 6px;
+  color: var(--obsidian);
+}
+
+.trust-item p {
+  font-size: 13.5px;
+  color: #46423A;
+  margin: 0;
+}
+
+/* FOOTER */
+.site-footer {
+  background: var(--obsidian);
+  color: #B8C0CD;
+  font-size: 12.5px;
+  padding: 22px 0;
+  border-top: 2px solid var(--gold);
+}
+
+.footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.site-footer strong {
+  color: var(--gold);
+}
+
+.site-footer code {
+  color: var(--parchment);
+}
+
+/* RESPONSIVE */
+@media (max-width: 960px) {
+  .form-grid,
+  .preview-grid,
+  .dossier-offer,
+  .trust-grid {
+    grid-template-columns: 1fr;
+  }
+  .cover-mockup-wrap {
+    grid-template-columns: 1fr;
+  }
+  .cover-mockup {
+    max-width: 240px;
+    margin: 0 auto;
+    width: 100%;
+  }
+}
+
+@media (max-width: 560px) {
+  .panel-form,
+  .dossier-offer {
+    padding: 20px;
+  }
+  .locked-pages {
+    grid-template-columns: 1fr;
+  }
+  .btn-primary {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+
+/* === HOTMART UNLOCK BANNER & ACCESS CODE === */
+.unlocked-banner {
+  background: linear-gradient(135deg, #12261C 0%, #0D1B14 100%);
+  border-bottom: 2px solid #D4A548;
+  color: #F7F1E3;
+  padding: 13px 0;
+}
+.unlocked-banner-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.unlocked-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  color: #7CF0B0;
+  font-size: 14px;
+}
+.unlocked-sub {
+  font-size: 13px;
+  color: #D8E6DD;
+}
+.btn-unlocked {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 15px 20px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 15.5px;
+  color: #0E1218;
+  background: linear-gradient(135deg, #7CF0B0 0%, #37C97B 100%);
+  box-shadow: 0 10px 26px rgba(55, 201, 123, 0.28);
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+.btn-unlocked:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.04);
+}
+.unlocked-tip {
+  margin-top: 10px;
+  font-size: 12.5px;
+  color: #C9D3DF;
+  text-align: center;
+  line-height: 1.45;
+}
+.access-toggle-wrap {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px dashed rgba(212, 165, 72, 0.32);
+  text-align: center;
+}
+.access-toggle-btn {
+  background: none;
+  border: none;
+  color: #D4A548;
+  font-size: 12.5px;
+  cursor: pointer;
+  text-decoration: underline;
+  font-family: inherit;
+}
+.access-code-box {
+  margin-top: 10px;
+  display: flex;
+  gap: 8px;
+}
+.access-code-box input {
+  flex: 1;
+  padding: 9px 11px;
+  border-radius: 7px;
+  border: 1px solid rgba(212, 165, 72, 0.45);
+  background: rgba(255, 255, 255, 0.08);
+  color: #FFFFFF;
+  font-size: 13px;
+}
+.access-code-box button {
+  padding: 9px 14px;
+  border-radius: 7px;
+  border: none;
+  background: #D4A548;
+  color: #0E1218;
+  font-weight: 700;
+  font-size: 13px;
+  cursor: pointer;
+}
+.access-code-msg {
+  margin-top: 6px;
+  font-size: 12px;
+  color: #F4A29E;
+}
+.promo-pill-tr {
+  margin: 0 0 14px 0;
+  padding: 8px 11px;
+  border-radius: 7px;
+  background: rgba(212, 165, 72, 0.14);
+  border: 1px dashed rgba(212, 165, 72, 0.55);
+  color: #F3D999;
+  font-size: 12.5px;
+  text-align: center;
+}
+
+</style>
+</head>
+<body>
+  <div id="unlockedBanner" class="unlocked-banner" hidden>
+    <div class="container unlocked-banner-inner">
+      <div>
+        <div class="unlocked-badge">✓ ERİŞİM ONAYLANDI — 10 SAYFALIK TAM ARŞİV DOSYANIZ AÇILDI</div>
+        <div class="unlocked-sub">Aşağıdan soyadınızı ve ilinizi kontrol edin; tam 10 sayfalık A4 PDF dosyanızı anında açıp kaydedebilirsiniz.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="top-ribbon">
+    <div class="container ribbon-inner">
+      <span class="ribbon-badge">OĞUZ DAMGASI RESMÎ ARAŞTIRMA ATÖLYESİ</span>
+      <span class="ribbon-trust">🔒 T.C. Kimlik No İstenmez · %100 Kamusal Tarihsel &amp; Arşiv Rehberi</span>
+    </div>
+  </div>
+
+  <header class="hero">
+    <div class="hero-bg-pattern" aria-hidden="true"></div>
+    <div class="container hero-inner">
+      <div class="brand-lockup">
+        <svg class="brand-seal" width="44" height="44" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="50" cy="50" r="46" fill="#B83232" stroke="#D4A548" stroke-width="3"/>
+          <circle cx="50" cy="50" r="38" fill="none" stroke="#F7F1E3" stroke-width="1.2" stroke-dasharray="3 2.5"/>
+          <polygon points="50,20 55,34 70,34 58,43 62,57 50,48 38,57 42,43 30,34 45,34" fill="#D4A548"/>
+          <text x="50" y="75" text-anchor="middle" fill="#F7F1E3" font-family="Georgia, serif" font-size="11" font-weight="bold">OĞUZ</text>
+        </svg>
+        <div>
+          <div class="brand-name">OĞUZ ARŞİV</div>
+          <div class="brand-sub">1530 Tahrir · 1831 Nüfus · 1934 Soyadı Kanunu</div>
+        </div>
+      </div>
+
+      <h1 class="hero-title">
+        Soyadınızın ve Memleketinizin <span>1831–1934 Tarihsel İzleğini</span> Anında Keşfedin
+      </h1>
+      <p class="hero-lead">
+        Soyadınızı ve kayıtlı ilinizi girin: Türk onomastiğine göre kök/ek çözümlemesini, 81 ilin Osmanlı <em>Vilayet–Sancak</em> ve 1831 nüfus defteri durumunu ücretsiz görün; dilerseniz <strong>10 sayfalık kişiselleştirilmiş baskıya hazır PDF Aile Dosyanızı</strong> edinin.
+      </p>
+
+      <div class="hero-metrics">
+        <div class="metric-pill"><strong>81 İl</strong> Osmanlı Sancak &amp; Tahrir Veritabanı</div>
+        <div class="metric-pill"><strong>1934</strong> 2525 Sayılı Kanun Analizi</div>
+        <div class="metric-pill"><strong>10 Sayfa</strong> Kişisel A4 PDF Arşiv Dosyası</div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-wrap">
+    <!-- STEP 1: FREE INSTANT PREVIEW FORM -->
+    <section class="panel-form" aria-labelledby="form-heading">
+      <div class="step-tag">ADIM 1 · ÜCRETSİZ ANLIK ÖN ANALİZ</div>
+      <h2 id="form-heading" class="section-title">Aile ve Bölge Bilgilerinizi Girin</h2>
+      <p class="section-sub">Hiçbir kişisel kimlik numarası veya e-Devlet şifresi gerekmez. Sadece soyadınız ve iliniz yeterlidir.</p>
+
+      <form id="archiveForm" class="arch-form" novalidate>
+        <div class="form-grid">
+          <div class="field">
+            <label for="surname">Soyadı <span class="req">*</span></label>
+            <input
+              type="text"
+              id="surname"
+              name="surname"
+              placeholder="Örn: Pirçek, Demirci, Karahan..."
+              autocomplete="family-name"
+              required
+              maxlength="60"
+            />
+          </div>
+
+          <div class="field">
+            <label for="province">Kayıtlı İl (81 İl) <span class="req">*</span></label>
+            <select id="province" name="province" required>
+              <option value="">İl seçiniz...</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="district">İlçe / Köy <span class="opt">(İsteğe bağlı)</span></label>
+            <input
+              type="text"
+              id="district"
+              name="district"
+              placeholder="Örn: Aşkale / Ballıtaş"
+              maxlength="80"
+            />
+          </div>
+
+          <div class="field field-full">
+            <label for="familyNote">Aile Notu veya Göç Bilgisi <span class="opt">(İsteğe bağlı — analizi derinleştirir)</span></label>
+            <input
+              type="text"
+              id="familyNote"
+              name="familyNote"
+              placeholder="Örn: 1924 mübadele, dedem 1. Dünya Savaşı, askerlikte verilmiş, 93 Harbi muhaciri..."
+              maxlength="240"
+            />
+          </div>
+        </div>
+
+        <div id="formError" class="form-error" role="alert" hidden></div>
+
+        <div class="form-actions">
+          <button type="submit" id="submitBtn" class="btn-primary">
+            <span class="btn-text">Ücretsiz Ön Analizi Oluştur</span>
+            <span class="btn-arrow">→</span>
+          </button>
+          <span class="form-hint">Anında ekranda açılır · Kredi kartı gerekmez</span>
+        </div>
+      </form>
+    </section>
+
+    <!-- STEP 1 RESULT: FREE 3-POINT PREVIEW + LOCKED/UNLOCKED 10-PAGE DOSSIER -->
+    <section id="resultSection" class="result-section" hidden>
+      <div class="result-header">
+        <div>
+          <div class="step-tag">ÜCRETSİZ ÖN ANALİZ HAZIR</div>
+          <h2 id="resTitle" class="section-title">PİRÇEK · ERZURUM Ön Bulguları</h2>
+        </div>
+        <div class="ref-chip">
+          <span>DOSYA KODU</span>
+          <strong id="resRef">OGZ-25-XXXXXX</strong>
+        </div>
+      </div>
+
+      <!-- 3-POINT FREE PREVIEW CARDS -->
+      <div id="previewCards" class="preview-grid"></div>
+
+      <!-- STEP 2: 10-PAGE PERSONALIZED PDF DOSSIER & CHECKOUT -->
+      <div class="dossier-offer">
+        <div class="offer-left">
+          <div class="step-tag step-tag-gold">ADIM 2 · 10 SAYFALIK TAM ARŞİV DOSYASI (PDF)</div>
+          <h3 class="offer-title">Kişiselleştirilmiş 10 Sayfalık A4 Arşiv Dosyanız Hazırlanmaya Hazır</h3>
+          <p class="offer-lead">
+            Ücretsiz ön analiz yalnızca özet niteliğindedir. Tam <strong>10 sayfalık baskıya hazır A4 PDF dosyanız</strong>, sizin soyadınız, iliniz ve aile notunuza göre özel olarak derlenir ve ödeme sonrası anında açılıp kaydedilebilir.
+          </p>
+
+          <!-- LIVE PERSONALIZED COVER MOCKUP -->
+          <div class="cover-mockup-wrap">
+            <div class="cover-mockup">
+              <div class="cm-frame">
+                <div class="cm-top">OĞUZ ARŞİV · 1831–1934</div>
+                <div class="cm-mid">
+                  <div class="cm-kicker">KİŞİSEL AİLE TARİHİ DOSYASI</div>
+                  <div id="mockSurname" class="cm-surname">PİRÇEK</div>
+                  <div class="cm-sub">AİLE &amp; SOYADI DOSYASI</div>
+                  <div id="mockLocation" class="cm-loc">ERZURUM · AŞKALE</div>
+                </div>
+                <div class="cm-foot">
+                  <span id="mockRef">OGZ-25-000000</span>
+                  <span class="cm-seal-dot">10 SAYFA A4</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="locked-pages">
+              <div class="locked-card">
+                <div class="lock-head"><span>Sayfa 3–4</span><span class="lock-pill" data-lock-pill>🔒 KİLİTLİ</span></div>
+                <div class="lock-title">Soyadı Kök–Ek Diyagramı &amp; 1934 Kanun Sınıfı</div>
+                <div class="blur-lines" aria-hidden="true"><span></span><span></span><span></span></div>
+              </div>
+              <div class="locked-card">
+                <div class="lock-head"><span>Sayfa 5–6</span><span class="lock-pill" data-lock-pill>🔒 KİLİTLİ</span></div>
+                <div class="lock-title">1530 Tahrir, 1831 Nüfus &amp; Sancak Haritası</div>
+                <div class="blur-lines" aria-hidden="true"><span></span><span></span><span></span></div>
+              </div>
+              <div class="locked-card">
+                <div class="lock-head"><span>Sayfa 7–8</span><span class="lock-pill" data-lock-pill>🔒 KİLİTLİ</span></div>
+                <div class="lock-title">e-Devlet + BOA Özel Arama Anahtarları &amp; Rûmî Takvim</div>
+                <div class="blur-lines" aria-hidden="true"><span></span><span></span><span></span></div>
+              </div>
+              <div class="locked-card">
+                <div class="lock-head"><span>Sayfa 9–10</span><span class="lock-pill" data-lock-pill>🔒 KİLİTLİ</span></div>
+                <div class="lock-title">Yazdırılabilir 4 Kuşaklık Çalışma Tablosu &amp; Kaynaklar</div>
+                <div class="blur-lines" aria-hidden="true"><span></span><span></span><span></span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="offer-right">
+          <div class="price-box">
+            <div id="lockedOfferBlock">
+              <div class="price-badge">TEK SEFERLİK ÖDEME · ABONELİK YOK</div>
+              <div class="price-row">
+                <span class="price-main">€4,90</span>
+                <span class="price-note">Anında 10 Sayfa A4 PDF</span>
+              </div>
+              <div class="promo-pill-tr">
+                YouTube abonelerine özel kupon: <strong>OGUZ2</strong> → <strong>€2,90</strong>
+              </div>
+
+              <ul class="check-list">
+                <li>Kapakta sizin soyadınız, il/ilçeniz ve özel dosya kodunuz</li>
+                <li>Detaylı soyadı morfolojisi &amp; 1934 (2525) kanun analizi</li>
+                <li>İlinize özel 1530 Tahrir &amp; 1831 Nüfus defteri raporu</li>
+                <li>e-Devlet &amp; BOA (Devlet Arşivleri) adım adım arama rehberi</li>
+                <li>Yazdırılabilir 4 Kuşaklık Aile Arşivi Çalışma Tablosu</li>
+                <li>Ödeme sonrası anında açılış &amp; PDF olarak kaydetme</li>
+              </ul>
+
+              <a id="checkoutBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn-gold">
+                <span>Tam 10 Sayfalık PDF Dosyamı Al (€4,90)</span>
+                <span>→</span>
+              </a>
+
+              <div class="access-toggle-wrap">
+                <button type="button" id="toggleAccessBtn" class="access-toggle-btn">
+                  Zaten satın aldınız mı? Erişim kodunuzu girin
+                </button>
+                <div id="accessCodePanel" hidden>
+                  <div class="access-code-box">
+                    <input type="text" id="accessCodeInput" placeholder="Erişim kodu..." autocomplete="off" />
+                    <button type="button" id="unlockCodeBtn">Aç</button>
+                  </div>
+                  <div id="accessCodeMsg" class="access-code-msg"></div>
+                </div>
+              </div>
+            </div>
+
+            <div id="unlockedOfferBlock" hidden>
+              <div class="price-badge" style="color: #7CF0B0;">✓ ERİŞİM AÇIK · 10 SAYFA A4 PDF HAZIR</div>
+              <button type="button" id="openDossierBtn" class="btn-unlocked">
+                📄 10 Sayfalık Kişisel PDF Dosyamı Aç &amp; Kaydet
+              </button>
+              <div class="unlocked-tip">
+                Açılan pencerede üstteki altın düğmeye tıklayıp <strong>"PDF olarak kaydet"</strong> seçerek 10 sayfalık A4 dosyanızı telefonunuza veya bilgisayarınıza kaydedebilirsiniz.
+              </div>
+            </div>
+
+            <div id="demoWrap" class="demo-wrap" hidden>
+              <button type="button" id="demoDownloadBtn" class="btn-demo">
+                ⚡ Test / Önizleme Modu: 10 Sayfalık Tam Dosyayı Aç
+              </button>
+              <div id="demoStatus" class="demo-status"></div>
+            </div>
+
+            <div class="pay-trust">
+              Güvenli ödeme altyapısı: Hotmart (Kart, PayPal, Apple Pay, Google Pay, SEPA). Abonelik yoktur.
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- TRANSPARENT KVKK / GDPR & SCHOLARLY METHODOLOGY -->
+    <section class="trust-band" aria-labelledby="trust-heading">
+      <h2 id="trust-heading" class="trust-title">Bilimsel Dürüstlük, KVKK &amp; GDPR Güvencesi</h2>
+      <div class="trust-grid">
+        <div class="trust-item">
+          <h3>🔒 T.C. Kimlik No &amp; Şifre İstenmez</h3>
+          <p>Platformumuz hiçbir aşamada T.C. Kimlik Numarası, doğum tarihi veya e-Devlet şifresi talep etmez. Kişisel nüfus kayıtlarına erişim yalnızca sizin kendi e-Devlet hesabınız üzerinden yapılır.</p>
+        </div>
+        <div class="trust-item">
+          <h3>📜 Uydurma Şecere Yoktur</h3>
+          <p>Dilbilimsel/tarihsel bağlam ile bireysel soy bağı kanıtını açıkça ayırırız. Hayalî ata isimleri üretmek yerine, 1530 Tahrir, 1831 Nüfus ve BOA arşivlerine doğru anahtarlarla ulaşmanızı sağlarız.</p>
+        </div>
+        <div class="trust-item">
+          <h3>⚖️ Tarafsız Tarih &amp; Yasal Uyum</h3>
+          <p>Tüm içerik kamuya açık akademik tarih ve Türk dilbilimi kaynaklarına dayanır; 5816 Sayılı Kanun’a, KVKK/GDPR veri gizliliği ilkelerine ve tarafsız tarihçiliğe tam saygıyla hazırlanır.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong>Oğuz Arşiv</strong> · Oğuz Damgası (<code>@OguzDamgasi</code>) Tarihsel &amp; Onomastik Araştırma Projesi</div>
+      <div>Eğitim ve kültürel araştırma amaçlıdır · Resmî nüfus belgesi yerine geçmez.</div>
+    </div>
+  </footer>
+<script>
+/* === config.js === */
+// ============================================================================
+// CONFIGURAÇÃO ÚNICA — OĞUZ ARŞİV (HOTMART)
+// Cole aqui o link de checkout da Hotmart quando criar o produto (€4,90).
+// ============================================================================
+window.OGUZ_CONFIG = {
+  // Exemplo: 'https://pay.hotmart.com/SEU_CODIGO_AQUI'
+  HOTMART_CHECKOUT_URL: 'https://pay.hotmart.com/J108855482M',
+
+  // Código que destrava o dossiê de 10 páginas (você cola ?acesso=OGUZ2026 na Página de Obrigado / Acesso da Hotmart)
+  ACCESS_CODE: 'OGUZ2026',
+
+  // Se true (ou se HOTMART_CHECKOUT_URL estiver vazio), mostra botão de teste local
+  DEMO_MODE: false
+};
+
+
+/* === turkish_archive_db.js === */
+(function (global) {
+'use strict';
+/**
+ * Oğuz Arşiv — Türkiye 81 İl Osmanlı Vilayet/Sancak, 1530 Tahrir, 1831 Nüfus & Soyadı Morfoloji Motoru
+ * Tüm analizler kamu kaynaklarına dayalı tarihsel/dilbilimsel bağlam sunar; bireysel soy bağı kanıtı iddiası taşımaz.
+ */
+
+function toTrUpper(str) {
+  return String(str || '').trim().toLocaleUpperCase('tr-TR');
+}
+
+function toTrLower(str) {
+  return String(str || '').trim().toLocaleLowerCase('tr-TR');
+}
+
+function toTrTitle(str) {
+  return String(str || '')
+    .trim()
+    .split(/\s+/)
+    .filter(Boolean)
+    .map(w => w.charAt(0).toLocaleUpperCase('tr-TR') + w.slice(1).toLocaleLowerCase('tr-TR'))
+    .join(' ');
+}
+
+function normalizeAsciiFold(str) {
+  return toTrLower(str)
+    .replace(/ç/g, 'c')
+    .replace(/ğ/g, 'g')
+    .replace(/ı/g, 'i')
+    .replace(/ö/g, 'o')
+    .replace(/ş/g, 's')
+    .replace(/ü/g, 'u')
+    .replace(/â/g, 'a')
+    .replace(/î/g, 'i')
+    .replace(/û/g, 'u');
+}
+
+// ============================================================================
+// 1. TÜRKİYE 81 İL OSMANLI ARŞİV & TARİHSEL YERLEŞİM VERİTABANI
+// ============================================================================
+const PROVINCES_RAW = [
+  ['01', 'Adana', 'Adana Vilayeti / Adana Sancağı', 'Adana Eyaleti (1608 sonrası)', '1530 (998 Numaralı Muhâsebe-i Vilâyet-i Diyâr-ı Bekr ve Arab ve Zü’l-Kâdiriyye / Ramazanoğulları)', '1831 sayımında Adana, Sis (Kozan) ve Misis kazaları kısmen kayıtlıdır; Fırka-i Islahiye (1865) sonrası iskân defterleri çok zengindir.', 'Ramazanoğulları döneminden itibaren Yüreğir, Kınık, Varsak ve Avşar Türkmen boyları; 1865 Fırka-i Islahiye ile Çukurova’ya iskân edilen Yörük/Türkmen obaları ile 19. yüzyıl Balkan ve Kafkas muhacirleri.', 'BOA NFS.d ve 1865 sonrası İskân/Temettüat defterlerinde eski kaza adları (Sis/Kozan, Karaisalı, Hamidiye/Ceyhan) ile tarama yapılmalıdır.'],
+  ['02', 'Adıyaman', 'Mamuretülaziz (Harput) Vilayeti / Malatya Sancağı (Hısn-ı Mansur Kazası)', 'Dulkadir (Maraş) Eyaleti', '1530 (998 Numaralı Defter — Hısn-ı Mansur ve Kâhta kazaları kayıtlı)', '1831 kayıtları sınırlıdır; 1840–1845 Temettüat ve 1880 sonrası Mamuretülaziz salnameleri temel başvuru kaynağıdır.', 'Anadolu Selçuklu ve Dulkadirli döneminden Türkmen yerleşimleri, Rişvan ve İzol aşiretleri ile Fırat havzasının kadim yerleşik köyleri.', 'BOA aramalarında "Hısn-ı Mansur" (Adıyaman’ın 1926 öncesi resmî adı), "Behisni" (Besni) ve "Kâhta" terimleri kullanılmalıdır.'],
+  ['03', 'Afyonkarahisar', 'Hüdavendigâr (Bursa) Vilayeti / Karahisâr-ı Sâhib Sancağı', 'Anadolu Eyaleti', '1530 (438 Numaralı Muhâsebe-i Vilâyet-i Anadolu Defteri — Karahisâr-ı Sâhib Livasında ayrıntılı)', '1831 Nüfus Sayımı mevcuttur; Karahisâr-ı Sâhib, Sandıklı, Bolvadin ve Aziziye (Emirdağ) kazalarına ait NFS.d defterleri zengindir.', 'Germiyanoğulları ve Sahipataoğulları mirası; İç Ege Yörük/Türkmen yerleşimleri (Emirdağ Türkmenleri) ile 1877–1878 (93 Harbi) sonrası Rumeli ve Kafkas muhacir köyleri.', 'BOA katalogunda "Karahisar-ı Sahib", "Aziziye" (Emirdağ) ve "Sincanlı" eski adlarıyla NFS.d ve ML.VRD.TMT.d fonları taranmalıdır.'],
+  ['04', 'Ağrı', 'Erzurum Vilayeti / Bayezid Sancağı', 'Erzurum Eyaleti', '1530 tahriri kapsamı dışındadır; 1570’ler sonrası Doğu Anadolu tahrirleri ve 19. yy salnameleri esastır.', '1831 sayımı sınır/savaş koşulları nedeniyle kısmi kalmıştır; 1880 sonrası Bayezid Sancağı nüfus ve askerlik kayıtları daha düzenlidir.', 'Doğu Anadolu yaylak-kışlak kültürünün kavşağı; Celali ve Zilan aşiretleri, Karapapak/Terekeme yerleşimleri ve Osmanlı-Rus savaşları (1828, 1877, 1915) kaynaklı iç göç katmanları.', 'BOA taramalarında "Bayezid" (Doğubayazıt), "Karakilise" (Ağrı merkez), "Eleşkirt" ve "Diyadin" adları kullanılmalıdır.'],
+  ['05', 'Amasya', 'Sivas Vilayeti / Amasya Sancağı', 'Rum (Sivas) Eyaleti', '1530 (387 Numaralı Muhâsebe-i Vilâyet-i Karaman ve Rûm Defteri — eksiksiz kayıt)', '1831 Nüfus Sayımı mevcuttur; Amasya, Merzifon, Gümüşhacıköy ve Ladik kazalarının NFS.d defterleri yüksek bütünlük taşır.', 'Danişmendli ve Şehzadeler sancağı mirası; Orta Karadeniz geçiş kuşağındaki kadim Oğuz-Türkmen köyleri ile 19. yüzyıl Kafkasya (Çerkes/Gürcü) ve Rumeli muhacir yerleşimleri.', 'BOA NFS.d ve 1844–1845 Temettüat defterlerinde "Amasya", "Merzifon" ve "Gümüş" mahalle/karye kayıtları lakap bazlı iz sürmeye uygundur.'],
+  ['06', 'Ankara', 'Ankara Vilayeti / Ankara Sancağı', 'Anadolu Eyaleti', '1530 (438 Numaralı Anadolu Defteri — Ankara, Çubuk, Murtazaabad, Haymana kazaları kayıtlı)', '1831 Nüfus Sayımı ve 1844–1845 Temettüat defterleri Türkiye’nin en eksiksiz arşiv serilerindendir.', 'Ahi geleneği, Bozulus ve Haymana Türkmenleri, Kızılcahamam-Çamlıdere Oğuz boy yerleşimleri ile 19. yy Kırım Tatarı ve Rumeli göçmen köyleri.', 'BOA aramalarında "Engürü", "Zir" (Yenikent), "Murtazaabad" (Kahramankazan), "Yabanabad" (Kızılcahamam) ve "Bâlâ" eski kaza adlarını ekleyin.'],
+  ['07', 'Antalya', 'Konya Vilayeti / Teke Sancağı', 'Anadolu Eyaleti', '1530 (166 Numaralı Anadolu Defteri — Teke Livasında detaylı kayıtlı)', '1831 Nüfus Sayımı Teke Sancağı için mevcuttur; özellikle Elmalı, Alâiye (Alanya) ve Antalya merkez defterleri değerlidir.', 'Hamitoğulları ve Tekeoğulları beylik mirası; Toroslar’daki konar-göçer Teke/Sarıkeçili/Karakoyunlu Yörükleri ile 1897 sonrası Girit muhacirleri.', 'BOA katalogunda "Teke Sancağı", "Alâiye" (Alanya), "İstanoz" (Korkuteli) ve "Kaş" adlarıyla tarama yapılmalıdır.'],
+  ['08', 'Artvin', 'Erzurum Vilayeti / Çıldır & Batum (Livane) Sancakları', 'Çıldır Eyaleti', '1574–1595 Defter-i Mufassal-ı Vilâyet-i Gürcistan ve Livane tahrirleri esastır (1530’da Osmanlı sancağı henüz teşkil edilmemişti).', '1835 Çıldır/Livane nüfus yoklaması ve 1878 (93 Harbi) sonrası Rus idaresi / Batum muhacir listeleri belirleyicidir.', 'Kıpçak-Atabekler döneminden gelen Doğu Karadeniz/Çoruh boyu Türk yerleşimleri, Artvin-Şavşat-Ardanuç dağ köyleri, Laz ve Hemşin toplulukları; 1878 sonrası Batı Anadolu’ya yoğun muhaceret.', 'BOA taramalarında "Livane" (Artvin merkez), "Ardanuç", "Şavşat", "Hopa" ve "Batum Muhacirleri" anahtar kelimelerini kullanın.'],
+  ['09', 'Aydın', 'Aydın Vilayeti / Aydın (Güzelhisar) Sancağı', 'Anadolu Eyaleti', '1530 (166 Numaralı Anadolu Defteri — Aydın Livası eksiksiz)', '1831 Nüfus Sayımı Aydın, Nazilli, Söke ve Bozdoğan kazalarında güçlü biçimde mevcuttur.', 'Aydınoğulları Beyliği mirası, Menderes havzası Yörük-Türkmen yerleşimleri (Zeybek kültürü) ile 19.–20. yüzyıl Balkan, Girit ve 1924 Mübadele muhacirleri.', 'BOA aramalarında "Güzelhisar-ı Aydın", "Tire", "Söke" ve "Kuşadası" kayıtları ile 1844 Temettüat defterleri birlikte incelenmelidir.'],
+  ['10', 'Balıkesir', 'Hüdavendigâr (Bursa) Vilayeti / Karesi Sancağı', 'Anadolu Eyaleti', '1530 (166 Numaralı Anadolu Defteri — Karesi Livası ayrıntılı)', '1831 Nüfus Sayımı Karesi Sancağı (Balıkesir, Edremit, Ayvalık, Bandırma, Gönen) için son derece zengindir.', 'Karesioğulları Beyliği’nin Çepni, Karakeçili ve Yağcıbedir Yörük-Türkmen katmanı; 1864 Kafkas (Çerkes/Abaza) ve 1878–1924 Rumeli/Midilli muhacir yerleşimleri.', 'BOA taramalarında "Karesi", "Bigadiç", "Sındırgı", "Erdek" ve "Gönen" adlarıyla NFS.d ve Muhacirin Komisyonu defterlerini kontrol edin.'],
+  ['11', 'Bilecik', 'Hüdavendigâr (Bursa) Vilayeti / Ertuğrul Sancağı', 'Anadolu Eyaleti', '1530 (438 Numaralı Anadolu Defteri — Söğüt, Bilecik, Gölpazarı, Lefke/Osmaneli kayıtlı)', '1831 Nüfus Sayımı Ertuğrul (Bilecik/Söğüt) kazalarında eksiksiz seriler sunar.', 'Osmanlı Beyliği’nin kuruluş çekirdeği (Kayı ve Karakeçili Yörük yerleşimleri), Sakarya vadisi kadim köyleri ve 93 Harbi sonrası Bulgaristan/Rumeli göçmen köyleri.', 'BOA katalogunda "Ertuğrul Sancağı", "Söğüt", "Lefke" (Osmaneli) ve "Pazarcık" (Pazaryeri) eski adları kullanılmalıdır.'],
+  ['12', 'Bingöl', 'Bitlis Vilayeti / Genç Sancağı (Çapakçur Kazası)', 'Diyarbekir / Erzurum Eyaleti', '1530 (998 Numaralı Defter — Çapakçur ve Genç havzası kısmi/beylik statüsünde)', '1831 sayımı Doğu dağlık bölgelerde sınırlıdır; 1880 sonrası Bitlis/Erzurum vilayet nüfus kayıtları ve 1904 sayımı temel alınır.', 'Doğu Anadolu’nun Murat havzası yerleşimleri, Zaza ve Kürt aşiret yapıları ile Kiğı-Yayladere hattındaki eski Türkmen/Anadolu köy dokusu.', 'BOA taramalarında "Çapakçur" (Bingöl’ün 1945 öncesi adı), "Genç" ve "Kiğı" (Erzurum’a bağlıydı) kazaları mutlaka sorgulanmalıdır.'],
+  ['13', 'Bitlis', 'Bitlis Vilayeti / Bitlis & Muş Sancakları', 'Van / Diyarbekir Eyaleti', '1530 sonrası (1540/1556 Bitlis ve Ahlat mufassal tahrirleri esastır)', '1831 kayıtları kısıtlıdır; 1879 sonrası kurulan Bitlis Vilayeti nüfus defterleri ve salnameleri ana kaynaktır.', 'Ahlatşahlar (Sökmenliler) döneminden gelen Türkmen mirası, Bitlis Emirliği tarihî dokusu, Van Gölü batısı köyleri ve 1915–1918 muhaceret hareketleri.', 'BOA katalogunda "Bitlis", "Ahlat", "Adilcevaz", "Hizan" ve "Mutki" adlarıyla 1880–1914 nüfus ve iskân belgeleri taranmalıdır.'],
+  ['14', 'Bolu', 'Kastamonu Vilayeti / Bolu Sancağı', 'Anadolu Eyaleti', '1530 (438 Numaralı Anadolu Defteri — Bolu Livası çok detaylı kayıtlı)', '1831 Nüfus Sayımı Bolu, Gerede, Göynük, Mudurnu ve Mengen kazalarında yüksek doğrulukla mevcuttur.', 'Osmanlı erken dönem akıncı ve Yörük-Türkmen yerleşimleri (Gerede-Mudurnu-Seben hattı), Ahilik/aşçılık lonca geleneği ve 19. yy Kafkas-Balkan muhacir köyleri.', 'BOA NFS.d ve ML.VRD.TMT.d fonlarında "Bolu", "Gerede", "Mudurnu" ve "Viransehir" kayıtları doğrudan hane lakaplarını verir.'],
+  ['15', 'Burdur', 'Konya Vilayeti / Burdur Sancağı (Hamid Sancağı’ndan ayrılma)', 'Anadolu Eyaleti', '1530 (438 Numaralı Anadolu Defteri — Hamid Livası altında Burdur, Gölhisar, Ağlasun kayıtlı)', '1831 Nüfus Sayımı Hamid/Burdur kazaları için eksiksiz seriler içerir.', 'Hamitoğulları Beyliği mirası, Teke-Göller Yöresi Yörük-Türkmen boyları (Honamlı, Karakeçili, Karakoyunlu) ve 19. yy Rumeli göçleri.', 'BOA taramalarında "Burdur", "Hamid Sancağı", "Tefenni" ve "Gölhisar" anahtar kelimeleri birlikte kullanılmalıdır.'],
+  ['16', 'Bursa', 'Hüdavendigâr Vilayeti / Bursa Sancağı', 'Anadolu Eyaleti', '1530 (453 ve 166 Numaralı Hüdavendigâr Defterleri — Osmanlı’nın en zengin tahrirlerinden)', '1831 Nüfus Sayımı Hüdavendigâr merkez, İnegöl, Mudanya, Yenişehir, Orhaneli (Atranos) ve Gemlik’te eksiksizdir.', 'Osmanlı’nın ilk başkent dokusu (Manav ve Uludağ Yörük/Türkmen köyleri) üzerine 1864 Kafkas (Çerkes/Gürcü), 1878–1912 Rumeli/Bulgaristan ve 1924 Mübadele katmanları.', 'BOA katalogunda "Hüdavendigâr", "Atranos" (Orhaneli), "Kirmasti" (Mustafakemalpaşa) ve "Mihaliç" (Karacabey) eski adlarını kullanın.'],
+  ['17', 'Çanakkale', 'Biga Müstakil Sancağı & Cezayir-i Bahr-i Sefid Vilayeti', 'Kaptanpaşa (Cezayir-i Bahr-i Sefid) Eyaleti', '1530 (166 Numaralı Anadolu Defteri — Biga, Gelibolu, Ezine, Bayramiç kayıtlı)', '1831 Nüfus Sayımı Biga, Gelibolu, Lapseki ve Ezine kazalarında ayrıntılıdır.', 'Karesi ve erken Osmanlı Rumeli geçiş kuşağı (Manav ve Yörük-Türkmen köyleri), 19. yy Kafkas-Balkan muhacirleri ve 1924 Mübadele yerleşimleri.', 'BOA aramalarında "Kal’a-i Sultaniye" (Çanakkale merkez), "Biga", "Gelibolu", "İne" (Ezine) ve "Ayvacık" adlarını kullanın.'],
+  ['18', 'Çankırı', 'Kastamonu Vilayeti / Kengırı (Çankırı) Sancağı', 'Anadolu Eyaleti', '1530 (438 Numaralı Anadolu Defteri — Kengırı Livası tam kayıtlı)', '1831 Nüfus Sayımı Kengırı, Çerkeş, Kurşunlu ve Ilgaz (Koçhisar) kazalarında düzenli mevcuttur.', 'Candaroğulları ve Danişmendli döneminden beri yerleşik Oğuz boy köyleri (Bayat, Kayı, Dodurga, Afşar yer adları çok yoğundur) ve Yâran kültürü.', 'BOA aramalarında "Kengırı" (Çankırı’nın Osmanlıca adı), "Çerkeş", "Koçhisar-ı Bâlâ" (Ilgaz) ve "Şabanözü" adlarıyla sorgulayın.'],
+  ['19', 'Çorum', 'Ankara Vilayeti / Çorum Sancağı', 'Rum (Sivas) / Anadolu Eyaleti', '1530 (387 Numaralı Karaman ve Rûm Defteri — Çorumlu, İskilip, Osmancık kazaları kayıtlı)', '1831 Nüfus Sayımı Çorum, İskilip, Osmancık ve Sungurlu (Budaközü) kazalarında mevcuttur.', 'Oğuz boy adlarının (Kargı, Bayat, Dodurga, Alaca, Karkın) en yoğun yaşadığı İç Anadolu–Karadeniz geçiş hattı; 19. yy Kafkas (Çerkes) ve Balkan muhacirleri.', 'BOA katalogunda "Çorumlu", "Budaközü" (Sungurlu), "Hüseyinabad" (Alaca) ve "İskilip" eski adlarını kullanın.'],
+  ['20', 'Denizli', 'Aydın Vilayeti / Denizli Sancağı', 'Anadolu Eyaleti', '1530 (438 ve 166 Numaralı Anadolu Defterleri — Lazkiye/Denizli, Honaz, Tavas, Çal kayıtlı)', '1831 Nüfus Sayımı Denizli, Tavas, Buldan, Sarayköy ve Çivril (Şeyhlü) için zengindir.', 'İnançoğulları ve Germiyanoğulları mirası, Menderes-Çürüksu havzası Yörük-Türkmen köyleri (Avşar, Kayı, Honamlı) ve 19.–20. yy Balkan muhacirleri.', 'BOA taramalarında "Lazkiye" (Denizli), "Şeyhlü" (Işıklı/Çivril), "Garbikaraağaç" (Acıpayam) ve "Tavas" eski adlarını ekleyin.'],
+  ['21', 'Diyarbakır', 'Diyarbekir Vilayeti / Diyarbekir Sancağı', 'Diyarbekir Eyaleti', '1530 (998 Numaralı Diyâr-ı Bekr Defteri — Amid, Ergani, Çermik, Silvan ayrıntılı)', '1831 sayımı sınırlıdır; 1840’lar sonrası Diyarbekir nüfus yoklamaları, şer’iyye sicilleri ve 1869 sonrası vilayet salnameleri temeldir.', 'Artuklu, Akkoyunlu ve Osmanlı eyalet merkezi dokusu; Kürt, Zaza, Türkmen (Karakeçili/Bozulus) ve kadim Mezopotamya yerleşim katmanları.', 'BOA katalogunda "Amid" (Diyarbakır merkez), "Ergani Madeni", "Çermik" ve "Silvan" (Meyyafarikin) adlarıyla tarama yapılmalıdır.'],
+  ['22', 'Edirne', 'Edirne Vilayeti / Edirne Sancağı', 'Rumeli Eyaleti', '1530 (370 Numaralı Muhâsebe-i Vilâyet-i Rûm-ili Defteri — Edirne, Dimetoka, Keşan, İpsala kayıtlı)', '1831 Nüfus Sayımı Edirne ve Trakya kazalarında son derece ayrıntılı ve eksiksizdir.', 'Osmanlı’nın ikinci başkenti ve Rumeli’ye açılan kapı; Evlâd-ı Fâtihân Yörükleri, Gacal/yerli Trakya köyleri ve 1878, 1912–1913 Balkan Savaşları ile 1924 Mübadele muhacirleri.', 'BOA NFS.d fonunda "Edirne", "Cisr-i Ergene" (Uzunköprü), "Havsa", "Keşan" ve Balkan Muhacir kayıtlarını birlikte tarayın.'],
+  ['23', 'Elazığ', 'Mamuretülaziz Vilayeti / Harput Sancağı', 'Diyarbekir / Harput Eyaleti', '1530 (998 Numaralı Defter — Harput, Palu, Çemişgezek, Eğin havzası detaylı)', '1831 kayıtları kısmi olup 1840–1845 Harput Temettüat defterleri ve 1880 sonrası Mamuretülaziz nüfus defterleri çok zengindir.', 'Çubukoğulları, Artuklu ve Akkoyunlu mirası; Harput’un yerleşik Türkmen-Anadolu kültürü, Keban-Ağın-Baskil köyleri ve Palu-Kovancılar hattındaki Zaza/Kürt yerleşimleri.', 'BOA aramalarında "Harput", "Mamuretülaziz" (Elazığ), "Mezraa", "Palu" ve "Keban Madeni" anahtar kelimelerini kullanın.'],
+  ['24', 'Erzincan', 'Erzurum Vilayeti / Erzincan Sancağı', 'Erzurum Eyaleti', '1530 (387 Numaralı Karaman ve Rûm Defteri — Erzincan, Kemah, Tercan kayıtlı)', '1835 Erzurum-Erzincan nüfus sayımı ve 1840’lar sonrası kayıtlar mevcuttur; 1939 depremi nedeniyle yerel sivil belgelerin bir kısmı BOA ve Ankara Nüfus arşivinden tamamlanır.', 'Mengücekliler ve Akkoyunlu mirası; Yukarı Fırat vadisindeki Oğuz-Türkmen köyleri, Tercan-Kemah-Refahiye Alevi/Sünni Anadolu dokusu ve 19. yy göçleri.', 'BOA katalogunda "Erzincan", "Kemah", "Tercan" (Mamahatun), "Kuruçay" (İliç) ve "Gercanis" (Refahiye) eski adlarını arayın.'],
+  ['25', 'Erzurum', 'Erzurum Vilayeti / Erzurum Sancağı', 'Erzurum Eyaleti', '1530 sonrası (1540 ve 1591 Erzurum & Pasinler mufassal tahrir defterleri temeldir)', '1835 Erzurum Eyaleti Nüfus Sayımı (NFS.d) çok kıymetlidir; Erzurum merkez, Pasinler, Aşkale, Tercan, Tortum, İspir ve Hınıs kazaları kayıtlıdır.', 'Saltuklular ve Anadolu Selçuklu’nun doğu kalesi; Dadaş/Oğuz-Türkmen (Kıpçak-Bayındır-Salur yankılı) yerleşimleri, 1828–1829, 1877–1878 (93 Harbi) ve 1915–1918 seferberlik/muhaceret hareketleri.', 'BOA katalogunda "Erzurum", "Aşkale", "Pasinler" (Hasankale), "Kiskim" (Yusufeli), "Tortum", "İspir" ve "Ova Nahiyesi" adlarıyla 1835 NFS.d ve Temettüat fonlarını tarayın.'],
+  ['26', 'Eskişehir', 'Hüdavendigâr (Bursa) Vilayeti / Kütahya & Ertuğrul Sancakları', 'Anadolu Eyaleti', '1530 (438 Numaralı Anadolu Defteri — Sultanönü/Eskişehir, Seyitgazi, Sivrihisar, İnönü kayıtlı)', '1831 Nüfus Sayımı Sultanönü (Eskişehir) ve Sivrihisar kazalarında düzenli mevcuttur.', 'Osmanlı kuruluş kuşağı (Sultanönü/Karacahisar Manav ve Yörük-Türkmen köyleri) üzerine 1860–1890 Kırım Tatarı, Nogay, Çerkes ve Rumeli/Bulgaristan muhacir yerleşimleri.', 'BOA aramalarında "Sultanönü", "Eskişehir", "Sivrihisar", "Mihalıççık" ve Kırım/Rumeli Muhacir İskân defterlerini kontrol edin.'],
+  ['27', 'Gaziantep', 'Halep Vilayeti / Halep & Maraş Sancakları (Ayıntab Kazası)', 'Dulkadir (Maraş) / Halep Eyaleti', '1530 (998 Numaralı Defter — Ayıntab ve Rumkale kazaları çok detaylı kayıtlı)', '1831 sayımı Ayıntab için kısmi, 1840 sonrası Halep Vilayeti nüfus ve şer’iyye sicilleri (160’tan fazla defter!) olağanüstü zengindir.', 'Dulkadirli ve Barak Türkmenleri (Beydili, Avşar, Çepni boyları), Ayıntab’ın köklü lonca-zanaat şehir kültürü ve Fırat boyu yerleşimleri.', 'BOA katalogunda "Ayıntab" (Gaziantep’in 1921 öncesi adı), "Nizip", "Rumkale" ve "Islahiye" adlarıyla tarama yapılmalıdır.'],
+  ['28', 'Giresun', 'Trabzon Vilayeti / Trabzon & Karahisar-ı Şarki Sancakları', 'Trabzon / Rum Eyaleti', '1515–1530 (387 Numaralı Rûm Defteri — Vilâyet-i Çepni, Giresun, Tirebolu, Görele, Şebinkarahisar kayıtlı)', '1835 Trabzon Eyaleti Nüfus Defterleri (NFS.d) Giresun, Tirebolu, Keşap ve Şebinkarahisar’da eksiksiz ve lakaplıdır.', 'Hacıemiroğulları Beyliği ve Oğuzların Çepni boyunun Karadeniz’deki en yoğun yerleşim bölgesi ("Vilâyet-i Çepni"); yayla-sahil dikey göç kültürü.', 'BOA aramalarında "Giresun", "Tirebolu", "Görele", "Karahisar-ı Şarki" (Şebinkarahisar) ve "Alucra" adlarıyla 1835 NFS.d serisine bakın.'],
+  ['29', 'Gümüşhane', 'Trabzon Vilayeti / Gümüşhane Sancağı', 'Erzurum / Trabzon Eyaleti', '1530 sonrası (1554/1583 Torul ve Kelkit tahrirleri esastır)', '1835 nüfus yoklaması Torul, Kelkit, Şiran ve Gümüşhane maden kazalarında ayrıntılıdır.', 'Osmanlı’nın tarihî gümüş madeni merkezi (Eski Gümüşhane/Süleymaniye), Kelkit-Şiran-Köse vadisindeki Akkoyunlu-Oğuz Türkmen köyleri ve 19. yy sonu iç göçleri.', 'BOA katalogunda "Gümüşhane", "Torul", "Kelkit", "Şiran" ve "Maden-i Hümayun" kayıtlarını tarayın.'],
+  ['30', 'Hakkâri', 'Van Vilayeti / Hakkâri Sancağı', 'Van Eyaleti', '1530 kapsamı dışındadır; 19. yüzyıl Tanzimat sonrası Hakkâri Sancağı salname ve iskân kayıtları esastır.', '1831 sayımı yapılmamıştır; 1847 sonrası merkezî idare kayıtları ve 1904/1914 Osmanlı nüfus istatistikleri temel alınır.', 'Zap havzası ve Cilo-Sat dağlık kuşağının kadim aşiret yerleşimleri ve sınır ötesi yaylak-kışlak hareketleri.', 'BOA aramalarında "Çölemerik" (Hakkâri merkez), "Gevar" (Yüksekova), "Şemdinan" (Şemdinli) ve "Van Vilayeti" fonlarını kullanın.'],
+  ['31', 'Hatay', 'Halep Vilayeti / Halep Sancağı (Antakya, İskenderun, Belen, Reyhaniye Kazaları)', 'Halep Eyaleti', '1530 (998 Numaralı Defter — Antakya, Bakras, Kuseyr, Amik havzası detaylı)', '1831–1835 kayıtları kısmi olup 1918–1939 Fransız Mandası / Hatay Devleti nüfus kütükleri ve 1939 Türkiye’ye katılış kayıtları benzersiz ek kaynaklardır.', 'Amik Ovası Bayır-Bucak ve Reyhanlı Türkmenleri (Avşar, Bayat, Beydili), kadim Antakya şehir dokusu, Arap Alevi/Sünni topluluklar ve 19. yy Çerkes yerleşimleri.', 'BOA’da "Antakya", "Belen", "Reyhaniye" (Reyhanlı), "Payas" ve 1939 öncesi Hatay Devleti kütük nakil belgeleri kontrol edilmelidir.'],
+  ['32', 'Isparta', 'Konya Vilayeti / Hamidabad (Isparta) Sancağı', 'Anadolu Eyaleti', '1530 (438 Numaralı Anadolu Defteri — Hamid Livası eksiksiz kayıtlı)', '1831 Nüfus Sayımı Isparta, Eğirdir, Yalvaç, Uluborlu ve Şarkikaraağaç’ta çok eksiksizdir.', 'Hamitoğulları Beyliği’nin başkenti Eğirdir/Uluborlu hattı, Göller Yöresi Yörük-Türkmen boyları (Sarıkeçili, Karakeçili) ve zanaat/halıcılık geleneği.', 'BOA katalogunda "Hamidabad" (Isparta), "Eğirdir", "Yalvaç", "Uluborlu" ve "Karaağaç-ı Şarki" adlarıyla NFS.d ve Temettüat fonlarını arayın.'],
+  ['33', 'Mersin', 'Adana Vilayeti / İçel & Mersin Sancakları', 'Karaman / Kıbrıs / Adana Eyaleti', '1530 (387 Numaralı Karaman ve Rûm Defteri — İçel, Silifke, Mut, Anamur, Gülnar kayıtlı)', '1831 Nüfus Sayımı Tarsus, Silifke, Mut ve Anamur kazalarında güçlüdür; 1865 Fırka-i Islahiye iskân kayıtları ek detay verir.', 'Karamanoğulları mirası, Taşeli ve Toroslar’ın köklü Yörük-Türkmen aşiretleri (Sarıkeçili, Bahşiş, Karakoyunlu, Boynuinceli), Tarsus yerleşikleri ve 19. yy Girit-Kıbrıs göçleri.', 'BOA katalogunda "İçel", "Tarsus", "Silifke", "Anamur" ve "Elvanlı" adlarıyla tarama yapılmalıdır.'],
+  ['34', 'İstanbul', 'İstanbul Şehremaneti & Çatalca Sancağı', 'Dersaadet (Payitaht)', '1530 sonrası İstanbul Vakıf Tahrirleri (1546) ve 1826/1831 Dersaadet nüfus defterleri esastır.', '1831 ve 1882/1885 Dersaadet Nüfus Sayımları ile "Mürur Tezkereleri" (iç pasaport) taşradan İstanbul’a gelen ataları bulmada eşsizdir.', 'İmparatorluk başkenti; Anadolu, Rumeli, Balkanlar, Kafkasya, Kırım ve Karadeniz’in dört bir yanından yüzyıllar içinde gelen ailelerin birleşim merkezi.', 'BOA’da "Dersaadet", "Bilâd-ı Selâse" (Üsküdar, Galata, Eyüp), "Çatalca", "Şile" ve "Mürur Tezkeresi" fonlarını sorgulayın; e-Devlet’te aile kütüğünün hangi ilden nakil geldiğine dikkat edin.'],
+  ['35', 'İzmir', 'Aydın Vilayeti / İzmir Sancağı', 'Anadolu / Cezayir-i Bahr-i Sefid Eyaleti', '1530 (166 Numaralı Anadolu Defteri — İzmir, Birgi, Tire, Ödemiş, Urla, Foça, Bergama kayıtlı)', '1831 Nüfus Sayımı İzmir, Tire, Ödemiş, Bayındır, Bergama, Çeşme ve Menemen’de çok düzenlidir.', 'Aydınoğulları ve Saruhanoğulları Yörük-Türkmen mirası (Ödemiş-Tire-Bergama hattı) ile 19. yy Balkan/Bosna/Girit muhacirleri ve 1924 Mübadele yerleşimleri.', 'BOA katalogunda "İzmir", "Birgi", "Tire", "Nif" (Kemalpaşa), "Bergama" ve Mübadele (1924) Tasfiye Talepnameleri incelenmelidir.'],
+  ['36', 'Kars', 'Erzurum Vilayeti / Kars Sancağı (1878–1918 Rus Oblastı)', 'Kars Eyaleti', '1579–1595 Kars tahrirleri esastır (1530’da Osmanlı tahriri henüz yoktu).', '1835 Kars nüfus yoklaması ile 1878 sonrası 93 Harbi muhacir defterleri ve 1886–1897 Rus aile listeleri (kameral sayımlar) kritik kaynaklardır.', 'Kıpçak-Oğuz yerleşimleri, Karapapak/Terekeme ve Azerbaycan Türkleri, Doğu Anadolu Türkmen/Kürt köyleri, 1878 sonrası Batı Anadolu’ya göçen 93 Harbi muhacirleri ve 1920 sonrası geri dönüşler.', 'BOA’da "Kars", "Kağızman", "Sarıkamış", "Arpaçay" (Zaruşat) ve "93 Harbi Muhacirin" kayıtları taranmalıdır.'],
+  ['37', 'Kastamonu', 'Kastamonu Vilayeti / Kastamonu Sancağı', 'Anadolu Eyaleti', '1530 (438 Numaralı Anadolu Defteri — Kastamonu, Taşköprü, Daday, Araç, İnebolu, Tosya eksiksiz)', '1831 Nüfus Sayımı Kastamonu Vilayeti’nin tamamında son derece eksiksiz ve lakaplıdır.', 'Çobanoğulları ve Candaroğulları Beyliği’nin kesintisiz Oğuz-Türkmen (Kayı, Afşar, Bayat, Kınık) yerleşim dokusu; yüksek arşiv devamlılığı.', 'BOA NFS.d ve 1844 Temettüat defterlerinde "Kastamonu", "Taşköprü", "Tosya", "Daday" ve "Cide" (Hoşalay) adlarıyla çok net sonuç alınır.'],
+  ['38', 'Kayseri', 'Ankara Vilayeti / Kayseri Sancağı', 'Karaman Eyaleti', '1530 (387 Numaralı Karaman ve Rûm Defteri — Kayseri ve Develi eksiksiz)', '1831 Nüfus Sayımı Kayseri, Develi, İncesu ve Bünyan’da ayrıntılıdır; 1865 sonrası Avşar iskân defterleri ek zenginlik sunar.', 'Danişmendli, Selçuklu ve Eretna mirası; Pınarbaşı-Sarız-Tomarza hattındaki Dadaloğlu geleneği Avşar Türkmenleri ile 19. yy Kafkas (Uzunyayla Çerkes) muhacirleri.', 'BOA katalogunda "Kayseriye", "Develi", "Everek", "Aziziye" (Pınarbaşı) ve "Bünyan-ı Hamid" eski adlarını kullanın.'],
+  ['39', 'Kırklareli', 'Edirne Vilayeti / Kırkkilise Sancağı', 'Rumeli Eyaleti', '1530 (370 Numaralı Rumeli Defteri — Kırkkilise, Vize, Pınarhisar, Babaeski kayıtlı)', '1831 Nüfus Sayımı Vize, Kırkkilise ve Lüleburgaz (Bergos) kazalarında mevcuttur.', 'Trakya yerli (Gacal) ve erken Osmanlı Yörük yerleşimleri üzerine 1878, 1912 Balkan Savaşları ve 1924 Mübadele muhacirleri (Pomak, Rumeli Türkü, Makedonya/Bulgaristan göçmenleri).', 'BOA aramalarında "Kırkkilise" (1924 öncesi resmî ad), "Vize", "Bergos" (Lüleburgaz) ve "Baba-yı Atik" (Babaeski) kullanılmalıdır.'],
+  ['40', 'Kırşehir', 'Ankara Vilayeti / Kırşehir Sancağı', 'Karaman / Rum Eyaleti', '1530 (387 Numaralı Karaman ve Rûm Defteri — Kırşehir, Hacıbektaş, Mucur kayıtlı)', '1831 Nüfus Sayımı Kırşehir, Mucur, Mecidiye (Çiçekdağı) ve Keskin havzasında düzenli mevcuttur.', 'Ahi Evran ve Hacı Bektaş-ı Veli geleneğinin merkezi; Bozok, Boynuinceli, Barak ve Dulkadirli Türkmen aşiretlerinin yoğun yerleşim alanı.', 'BOA katalogunda "Kırşehri", "Mucur", "Mecidiye" (Çiçekdağı) ve "Avanos" adlarıyla NFS.d ve Temettüat defterlerini inceleyin.'],
+  ['41', 'Kocaeli', 'İzmit Müstakil Sancağı', 'Anadolu / Kaptanpaşa Eyaleti', '1530 (438 Numaralı Anadolu Defteri — Kocaeli, İznikmid, Kandıra, Gebze, Karamürsel kayıtlı)', '1831 Nüfus Sayımı İzmit, Kandıra, Gebze ve Karamürsel’de çok eksiksizdir.', 'Akçakoca döneminden gelen köklü Manav Türkmen köyleri (Kandıra-İzmit-Gebze) üzerine 19. yy Kafkasya (Gürcü/Laz/Çerkes/Abaza) ve Balkan/Rumeli muhacirleri.', 'BOA katalogunda "İzmit" (İznikmid), "Kocaeli", "Kandıra", "Yalakabad" (Yalova/Karamürsel) ve Muhacirin İskân fonlarını tarayın.'],
+  ['42', 'Konya', 'Konya Vilayeti / Konya Sancağı', 'Karaman Eyaleti', '1530 (387 Numaralı Karaman ve Rûm Defteri — Konya, Akşehir, Beyşehir, Ereğli, Bozkır, Ilgın eksiksiz)', '1831 Nüfus Sayımı ve 1844 Temettüat defterleri Konya Vilayeti’nde Anadolu’nun en kapsamlı serilerindendir.', 'Anadolu Selçuklu ve Karamanoğulları başkenti; Atçeken, Turgutlu, Bayburtlu, Hotamış, Boynuinceli ve Sarıkeçili Yörük-Türkmen oymakları; 19. yy Kırım Tatarı ve Kafkas/Balkan göçleri.', 'BOA aramalarında "Konya", "Saideli" (Kadınhanı), "Esbkeşan" (Atçeken), "Hadim", "Bozkır" ve "Akşehir" adlarıyla yüksek verim alınır.'],
+  ['43', 'Kütahya', 'Hüdavendigâr (Bursa) Vilayeti / Kütahya Sancağı', 'Anadolu Eyaleti (Başkent)', '1530 (438 Numaralı Anadolu Defteri — Anadolu Eyaleti merkezi Kütahya eksiksiz kayıtlı)', '1831 Nüfus Sayımı Kütahya, Simav, Gediz, Tavşanlı ve Emet kazalarında son derece ayrıntılıdır.', 'Germiyanoğulları başkenti ve yüzyıllarca Anadolu Eyaleti’nin merkezi; Karakeçili, Kayı ve İç Ege Yörük-Türkmen köyleri ile 19. yy Rumeli-Kafkas göçleri.', 'BOA NFS.d ve ML.VRD.TMT.d fonlarında "Kütahya", "Tavşanlı", "Gedüs" (Gediz), "Simav" ve "Emet" (Eğrigöz) adlarını kullanın.'],
+  ['44', 'Malatya', 'Mamuretülaziz Vilayeti / Malatya Sancağı', 'Dulkadir (Maraş) Eyaleti', '1530 (998 Numaralı Defter — Malatya, Darende, Arapgir, Hekimhan kazaları çok detaylı)', '1831–1835 nüfus kayıtları ve 1844 Temettüat defterleri Malatya, Arapgir ve Darende için oldukça zengindir.', 'Danişmendli, Selçuklu ve Dulkadirli Türkmen mirası (İzol, Parçikan, Drejan, Atma ve Bozulus oymakları); Battalgazi (Eski Malatya) ve Fırat geçiş kuşağı.', 'BOA katalogunda "Malatya" (Eski Malatya/Aspuzu), "Arapgir", "Darende", "Akçadağ" ve "Hekimhan" adlarıyla sorgulama yapın.'],
+  ['45', 'Manisa', 'Aydın Vilayeti / Saruhan Sancağı', 'Anadolu Eyaleti', '1530 (166 Numaralı Anadolu Defteri — Saruhan Livası şehzade sancağı olarak eksiksiz)', '1831 Nüfus Sayımı Manisa, Akhisar, Salihli, Turgutlu, Alaşehir, Soma ve Demirci’de eksiksiz mevcuttur.', 'Saruhanoğulları Beyliği ve Osmanlı Şehzadeler Sancağı; Gediz havzası ve Yuntdağı/Spil Yörük-Türkmen köyleri ile 19.–20. yy Balkan ve 1924 Mübadele muhacirleri.', 'BOA katalogunda "Saruhan", "Mağnisa", "Kasaba" (Turgutlu), "Alaşehir", "Gördes" ve "Kula" adlarıyla arama yapın.'],
+  ['46', 'Kahramanmaraş', 'Halep Vilayeti / Maraş Sancağı', 'Dulkadir (Maraş) Eyaleti', '1530 (998 Numaralı Defter — Maraş, Elbistan, Göksun, Andırın eksiksiz)', '1831–1835 kayıtları kısmi olmakla birlikte 1840’lar sonrası Maraş ve Elbistan nüfus/temettüat ile 1865 Fırka-i Islahiye kayıtları çok zengindir.', 'Dulkadiroğulları Beyliği’nin merkezi; Bayat, Afşar, Beydili, Karkın, Cerit ve Tecirli Türkmen boyları ile Göksun-Andırın hattında 19. yy Çerkes muhacirleri.', 'BOA aramalarında "Maraş", "Elbistan", "Zeytun" (Süleymanlı), "Pazarcık" ve "Göksun" adlarını kullanın.'],
+  ['47', 'Mardin', 'Diyarbekir Vilayeti / Mardin Sancağı', 'Diyarbekir / Bağdat Eyaleti', '1530 (998 Numaralı Diyâr-ı Bekr Defteri — Mardin, Savur, Nusaybin, Midyat detaylı)', '1831 sayımı sınırlıdır; 1840 sonrası Mardin şer’iyye sicilleri ve 1870–1914 Diyarbekir Vilayeti nüfus kayıtları temeldir.', 'Artuklu ve Akkoyunlu mirası; Yukarı Mezopotamya’nın çok katmanlı Kürt, Arap, Süryani ve Türkmen yerleşim dokusu.', 'BOA katalogunda "Mardin", "Midyat", "Nusaybin", "Savur" ve "Cizre" adlarıyla vilayet kayıtlarını tarayın.'],
+  ['48', 'Muğla', 'Aydın Vilayeti / Menteşe Sancağı', 'Anadolu Eyaleti', '1530 (166 Numaralı Anadolu Defteri — Menteşe Livası Milas, Peçin, Köyceğiz, Megri/Fethiye eksiksiz)', '1831 Nüfus Sayımı Menteşe Sancağı (Muğla, Milas, Bodrum, Marmaris, Fethiye/Megri, Köyceğiz) için son derece zengindir.', 'Menteşeoğulları Beyliği mirası, Güneybatı Anadolu’nun köklü Yörük-Türkmen boyları (Karakeçili, Honamlı, Sarıkeçili) ve 19.–20. yy Adalar/Girit muhacirleri.', 'BOA taramalarında "Menteşe", "Megri" (Fethiye), "Peçin", "Milas", "Eskihisar" (Yatağan) ve "Bozöyük" eski adlarını kullanın.'],
+  ['49', 'Muş', 'Bitlis Vilayeti / Muş Sancağı', 'Erzurum / Van Eyaleti', '1530 sonrası (1556/1571 Muş ve Malazgirt tahrir defterleri temeldir)', '1835 kısmi yoklama ve 1880 sonrası Bitlis Vilayeti Muş Sancağı nüfus defterleri esas alınır.', '1071 Malazgirt kapısı ve Doğu Anadolu yayla havzası; Kürt aşiretleri, Türkmen/Karapapak yerleşimleri ve 19. yy Kafkas (Çerkes/Çeçen) muhacir köyleri.', 'BOA katalogunda "Muş", "Malazgirt", "Bulanık", "Varto" ve "Sason" kazalarını Bitlis/Erzurum vilayet fonlarında sorgulayın.'],
+  ['50', 'Nevşehir', 'Konya Vilayeti / Niğde Sancağı (Nevşehir ve Ürgüp Kazaları)', 'Karaman Eyaleti', '1530 (387 Numaralı Karaman ve Rûm Defteri — Ürgüp, Muşkara, Avanos, Hacıbektaş kayıtlı)', '1831 Nüfus Sayımı Nevşehir, Ürgüp ve Gülşehir (Arabsun) kazalarında çok ayrıntılıdır.', 'Kapadokya havzasının Selçuklu-Karamanoğlu Türkmen yerleşimleri, Damat İbrahim Paşa’nın kurduğu Nevşehir (Muşkara) şehir dokusu ve 1924 Mübadele yerleşimleri.', 'BOA katalogunda "Nevşehir", "Muşkara", "Arabsun" (Gülşehir), "Ürgüp" ve "Hacıbektaş" adlarını arayın.'],
+  ['51', 'Niğde', 'Konya Vilayeti / Niğde Sancağı', 'Karaman Eyaleti', '1530 (387 Numaralı Karaman ve Rûm Defteri — Niğde, Bor, Şücaeddin/Ulukışla eksiksiz)', '1831 Nüfus Sayımı Niğde, Bor ve Ulukışla kazalarında eksiksiz seriler sunar.', 'Anadolu Selçuklu ve Karamanoğulları mirası; Toros geçitleri ve Orta Anadolu Türkmen/Yörük oymakları ile 1924 Mübadele (Selanik/Drama) yerleşimleri.', 'BOA NFS.d ve Temettüat fonlarında "Niğde", "Bor", "Şücaeddin" (Ulukışla) ve "Andaval" adlarını kullanın.'],
+  ['52', 'Ordu', 'Trabzon Vilayeti / Canik & Trabzon Sancakları (Ordu, Ünye, Fatsa Kazaları)', 'Rum / Trabzon Eyaleti', '1455 ve 1530 (387 Numaralı Rûm Defteri — Bayramlu/Ordu, Habsamana/Gölköy, Ünye, Fatsa çok detaylı)', '1835 Trabzon Eyaleti Nüfus Sayımı Ordu, Ünye, Fatsa, Perşembe ve Mesudiye (Hamidiye) için eksiksizdir.', 'Hacıemiroğulları Beyliği’nin Çepni ve Oğuz Türkmen yerleşimleri (1455 tahriri Türkiye’nin en erken tam tahrirlerindendir) ile 1878 sonrası Batum/Artvin Gürcü muhacirleri.', 'BOA aramalarında "Bayramlu" (Ordu’nun eski adı), "Bucak", "Habsamana" (Gölköy), "Hamidiye" (Mesudiye) ve "Ünye" adlarını ekleyin.'],
+  ['53', 'Rize', 'Trabzon Vilayeti / Lazistan Sancağı (Rize, Atina/Pazar, Of-İkizdere)', 'Trabzon Eyaleti', '1530 (387 Numaralı Rûm Defteri — Rize, Hemşin, Atina/Pazar eksiksiz kayıtlı)', '1835 Trabzon/Lazistan Nüfus Defterleri (NFS.d) Rize ve ilçelerindeki sülale lakaplarını (-oğlu biçiminde) olağanüstü net verir.', 'Doğu Karadeniz vadi yerleşimleri; Oğuz-Türkmen/Kıpçak unsurları, Hemşin ve Laz toplulukları; 1878 sonrası Batum/Hopa hattından gelen hareketlilik.', 'BOA NFS.d fonunda "Rize", "Atina" (Pazar), "Hemşin", "Mapavri" (Çayeli) ve "Kura-i Seb’a" (İkizdere) adlarıyla tarama yapın.'],
+  ['54', 'Sakarya', 'İzmit Müstakil Sancağı & Hüdavendigâr Vilayeti (Adapazarı, Geyve, Akyazı, Hendek)', 'Anadolu Eyaleti', '1530 (438 Numaralı Anadolu Defteri — Ada/Adapazarı, Geyve, Akyazı, Taraklı, Sapanca kayıtlı)', '1831 Nüfus Sayımı Adapazarı, Geyve, Sapanca ve Akyazı’da çok zengindir; 1864–1890 Muhacirin İskân defterleri kritik ek kaynaktır.', 'Osmanlı kuruluş dönemi Manav Türkmen köyleri üzerine 1864 Kafkasya (Abaza, Çerkes, Gürcü), 1878–1912 Balkan/Rumeli ve Doğu Karadeniz göçlerinin yoğunlaştığı Anadolu mozaiği.', 'BOA katalogunda "Adapazarı", "Akyazı", "Geyve", "Taraklı", "Karasu" ve Muhacirin Komisyonu defterlerini birlikte sorgulayın.'],
+  ['55', 'Samsun', 'Trabzon Vilayeti / Canik Sancağı', 'Rum / Trabzon Eyaleti', '1530 (387 Numaralı Rûm Defteri — Canik, Samsun, Bafra, Çarşamba, Terme, Kavak eksiksiz)', '1835 Canik Sancağı Nüfus Sayımı Samsun, Bafra, Çarşamba, Terme ve Vezirköprü’de eksiksizdir.', 'Taceddinoğulları ve Kubadoğulları Türkmen mirası (Çepni/Oğuz yerleşimleri) üzerine 1864 Kafkas (Çerkes/Gürcü), Doğu Karadeniz ve 1924 Mübadele (Selanik/Kavala) göçleri.', 'BOA katalogunda "Canik Sancağı", "Bafra", "Çarşamba", "Terme", "Ladik" ve "Köprü" (Vezirköprü) adlarını kullanın.'],
+  ['56', 'Siirt', 'Bitlis Vilayeti / Siirt Sancağı', 'Diyarbekir / Bitlis Eyaleti', '1530 sonrası (1540–1560 Siirt ve Eruh mufassal tahrirleri esastır)', '1831 kayıtları kısıtlı olup 1879 sonrası Bitlis Vilayeti Siirt Sancağı nüfus ve şer’iyye kayıtları temel alınır.', 'Botan ve Garzan havzasının kadim Arap, Kürt ve Türkmen etkileşimli yerleşim dokusu; medrese ve vakıf kayıtları zengindir.', 'BOA katalogunda "Siird", "Şirvan", "Garzan" (Kurtalan), "Pervari" ve "Eruh" adlarıyla arama yapılmalıdır.'],
+  ['57', 'Sinop', 'Kastamonu Vilayeti / Sinop Sancağı', 'Anadolu Eyaleti', '1530 (438 Numaralı Anadolu Defteri — Sinop, Boyabad, Gerze, Ayandon/Ayancık eksiksiz)', '1831 Nüfus Sayımı Sinop, Boyabat, Gerze ve Ayancık’ta tam seriler hâlinde mevcuttur.', 'Pervaneoğulları ve Candaroğulları Beyliği’nin Oğuz-Türkmen mirası; 1864 sonrası Kafkas (Çerkes/Gürcü) ve 1878 sonrası Batum/Balkan muhacir köyleri.', 'BOA NFS.d ve Temettüat fonlarında "Sinob", "Boyabad", "Ayandon" (Ayancık), "Gerze" ve "İstefan" (Türkeli) adlarını kullanın.'],
+  ['58', 'Sivas', 'Sivas Vilayeti / Sivas Sancağı', 'Rum (Sivas) Eyaleti (Başkent)', '1530 (387 Numaralı Karaman ve Rûm Defteri — Sivas, Divriği, Darende, Yıldızeli, Kangal, Zara eksiksiz)', '1831–1835 Sivas Eyaleti Nüfus Sayımı ve 1844 Temettüat defterleri çok zengindir.', 'Danişmendli, Selçuklu, Eretna ve Rum Eyaleti merkezi; Bozok, Avşar, Çepni, Şarkışla/Emlek Türkmen köyleri, Alevi-Bektaşi ocakları ile 19. yy Çerkes (Uzunyayla) ve 93 Harbi muhacirleri.', 'BOA katalogunda "Sivas", "Tonus" (Altınyayla), "Tenus/Şarkışla", "Koçgiri" (Zara), "Hafik" ve "Divriği" eski adlarıyla tarayın.'],
+  ['59', 'Tekirdağ', 'Edirne Vilayeti / Tekfurdağı (Rodoscuk) Sancağı', 'Rumeli Eyaleti', '1530 (370 Numaralı Rumeli Defteri — Rodoscuk, Malkara, Hayrabolu, Çorlu eksiksiz)', '1831 Nüfus Sayımı Tekfurdağı, Malkara, Çorlu ve Hayrabolu’da oldukça eksiksizdir.', 'Osmanlı Rumeli geçiş hattı (Evlâd-ı Fâtihân ve yerli Trakya köyleri) üzerine 1878 (93 Harbi), 1912–1913 Balkan Savaşları ve 1924–1938 Balkan/Romanya muhacirleri.', 'BOA katalogunda "Tekfurdağı", "Rodoscuk", "Malkara", "Hayrabolu", "Çorlu" ve "Şarköy" adlarıyla sorgulayın.'],
+  ['60', 'Tokat', 'Sivas Vilayeti / Tokat Sancağı', 'Rum (Sivas) Eyaleti', '1530 (387 Numaralı Karaman ve Rûm Defteri — Tokat, Niksar, Zile, Turhal, Erbaa eksiksiz)', '1831 Nüfus Sayımı Tokat, Zile, Niksar, Erbaa ve Artova’da yüksek bütünlükle mevcuttur.', 'Danişmendli başkenti Niksar ve Selçuklu Tokat mirası; Orta Karadeniz–İç Anadolu geçişindeki kadim Oğuz-Türkmen köyleri ile 19. yy Kafkas (Çerkes/Gürcü) ve 93 Harbi muhacirleri.', 'BOA NFS.d ve Temettüat defterlerinde "Tokad", "Niksar", "Zile", "Erek" (Erbaa), "Kazabad" (Pazar) ve "Artukabad" (Artova) adlarını kullanın.'],
+  ['61', 'Trabzon', 'Trabzon Vilayeti / Trabzon Sancağı', 'Trabzon Eyaleti', '1486, 1523 ve 1530 (387 Numaralı Defter — Trabzon, Akçaabat, Maçka, Sürmene, Of, Vakfıkebir eksiksiz)', '1835 Trabzon Eyaleti Nüfus Sayımı Türkiye’deki en ayrıntılı ve sülale lakaplarını en net koruyan serilerdendir.', '1461 sonrası Çepni ve Anadolu Türkmen iskânı, Of-Sürmene-Akçaabat-Tonya-Maçka vadilerinin özgün Karadeniz kültürü ve sülale (-oğlu) devamlılığı.', 'BOA 1835 NFS.d fonunda "Trabzon", "Polathane" (Akçaabat), "Vakf-ı Kebir", "Görele", "Sürmene", "Of" ve "Maçka" kazalarını tarayın.'],
+  ['62', 'Tunceli', 'Mamuretülaziz Vilayeti / Dersim Sancağı', 'Erzurum / Diyarbekir Eyaleti', '1518 ve 1530 (998 Numaralı Defter — Çemişgezek, Mazgirt, Pertek, Sağman kayıtlı)', '1831 sayımı sınırlıdır; 1880 sonrası Dersim Sancağı (Hozat) nüfus kayıtları ile 1518–1541 Çemişgezek tahrirleri temeldir.', 'Munzur havzasının kadim Zaza/Kürt ve Alevi ocak geleneği, Çemişgezek-Pertek-Mazgirt hattındaki tarihî yerleşimler ve 1938 sonrası zorunlu iskân/nakil kayıtları.', 'BOA katalogunda "Dersim", "Hozat", "Çemişgezek", "Pertek", "Mazgirt", "Ovacık" ve "Pülümür" adlarıyla tarama yapın.'],
+  ['63', 'Şanlıurfa', 'Halep Vilayeti / Urfa Müstakil Sancağı', 'Rakka / Halep Eyaleti', '1518 ve 1530 (998 Numaralı Defter — Ruha/Urfa, Birecik, Harran, Siverek detaylı)', '1831–1835 kayıtları kısmi olmakla birlikte 1840’lar sonrası Urfa şer’iyye sicilleri ve Rakka İskân Defterleri (1691 sonrası) olağanüstü değerlidir.', 'Bozulus, Beydili, Karakeçili ve Döğer Türkmenleri (Rakka iskânı), Harran-Siverek-Suruç hattındaki Arap ve Kürt aşiretleri ile kadim Ruha şehir kültürü.', 'BOA aramalarında "Ruha" (Urfa’nın eski adı), "Birecik", "Siverek", "Harran" ve "Rakka İskânı" terimlerini kullanın.'],
+  ['64', 'Uşak', 'Hüdavendigâr Vilayeti / Kütahya Sancağı (Uşak Kazası)', 'Anadolu Eyaleti', '1530 (438 Numaralı Anadolu Defteri — Uşak, Banaz, Ulubey, Selendi, Eşme kayıtlı)', '1831 Nüfus Sayımı ve 1844 Temettüat defterleri Uşak ve Banaz kazalarında eksiksizdir.', 'Germiyanoğulları mirası; İç Batı Anadolu Yörük-Türkmen (Karakeçili, Avşar, Kayı) köyleri, tarihî Uşak halıcılık loncaları ve 19. yy Balkan göçleri.', 'BOA katalogunda "Uşak", "Banaz", "Göbek" (Ulubey), "Karahallı" ve "Takmak" (Eşme) eski kaza adlarıyla sorgulayın.'],
+  ['65', 'Van', 'Van Vilayeti / Van Sancağı', 'Van Eyaleti', '1530 kapsamı dışındadır; 1548 sonrası Van, Erciş ve Adilcevaz tahrirleri ile 19. yy salnameleri temeldir.', '1831 sayımı sınırlıdır; 1880–1914 Van Vilayeti nüfus yoklamaları ve 1915–1918 muhaceret kayıtları kritik dönem belgeleridir.', 'Karakoyunlu ve Osmanlı doğu serhat kültürü; Van Gölü havzası, Erciş-Muradiye-Gevaş köyleri, Kürt aşiretleri, Türkmen yerleşimleri ve 1915 sonrası iç göçler.', 'BOA katalogunda "Van", "Erciş", "Bargiri" (Muradiye), "Gevaş" (Vastan), "Şatak" (Çatak) ve "Başkale" adlarını kullanın.'],
+  ['66', 'Yozgat', 'Ankara Vilayeti / Yozgat (Bozok) Sancağı', 'Rum (Sivas) / Ankara Eyaleti', '1530 (387 Numaralı Karaman ve Rûm Defteri — Bozok Sancağı Dulkadirli Türkmen oymaklarıyla eksiksiz)', '1831 Nüfus Sayımı Bozok (Yozgat), Boğazlıyan, Akdağmadeni ve Sorgun’da son derece ayrıntılıdır.', 'Çapanoğulları mirası ve Oğuz Bozok kolunun (Kayı, Bayat, Afşar, Kızık, Karkın) Anadolu’daki adını taşıyan merkezi; 19. yy Çerkes (Sorgun/Çekerek) ve 93 Harbi muhacir köyleri.', 'BOA katalogunda "Bozok", "Yozgad", "Sorgun" (Köhne), "Boğazlıyan" ve "Akdağmadeni" adlarıyla NFS.d fonunu tarayın.'],
+  ['67', 'Zonguldak', 'Kastamonu Vilayeti / Bolu Sancağı (Ereğli ve Devrek Kazaları)', 'Anadolu Eyaleti', '1530 (438 Numaralı Anadolu Defteri — Ereğli, Devrek, Çaycuma/Çarşamba kayıtlı)', '1831 Nüfus Sayımı Ereğli ve Devrek kazalarında mevcuttur; 1848 sonrası Ereğli Kömür Havzası (Dilaver Paşa Nizamnamesi) işçi/mükellefiyet defterleri eşsizdir.', 'Batı Karadeniz’in kadim Oğuz-Türkmen orman köyleri ile 19. yy ikinci yarısında kömür madenleri etrafında Trabzon, Rize, Bartın ve Kastamonu’dan gelen madenci aileler.', 'BOA katalogunda "Ereğli-i Bahr-i Siyah", "Devrek", "Çarşamba" (Çaycuma), "Zonguldak" ve "Maadin-i Hümayun" fonlarını inceleyin.'],
+  ['68', 'Aksaray', 'Konya Vilayeti / Niğde Sancağı (Aksaray Kazası)', 'Karaman Eyaleti', '1530 (387 Numaralı Karaman ve Rûm Defteri — Aksaray ve Eyübili/Eskil eksiksiz)', '1831 Nüfus Sayımı ve 1844 Temettüat defterleri Aksaray’da yüksek bütünlükle mevcuttur.', 'Anadolu Selçuklu ve Karamanoğulları mirası; Boynuinceli, Bekdik, Bozulus ve Turgutlu Türkmen aşiretleri ile Tuz Gölü çevresi yerleşimleri.', 'BOA katalogunda "Aksaray", "Eyübili", "Koçhisar" ve "Ortaköy" adlarıyla NFS.d ve ML.VRD.TMT.d kayıtlarını tarayın.'],
+  ['69', 'Bayburt', 'Erzurum Vilayeti / Erzurum Sancağı (Bayburt Kazası)', 'Erzurum Eyaleti', '1516–1530 (387 Numaralı Rûm Defteri — Bayburt Livası eksiksiz kayıtlı)', '1835 Erzurum-Bayburt Nüfus Sayımı (NFS.d) çok zengindir; Çoruh vadisi köyleri hane ve lakap bazlı kayıtlıdır.', 'Dede Korkut anlatılarının kadim yurdu; Saltuklu-Akkoyunlu Oğuz-Türkmen mirası, 1828–1829 ve 1916 işgal/muhaceret hareketleri.', 'BOA 1835 NFS.d ve 1516–1530 Tahrir defterlerinde "Bayburd", "Hart" (Aydıntepe) ve "Pulur" (Gökçedere/Demirözü) eski adlarını kullanın.'],
+  ['70', 'Karaman', 'Konya Vilayeti / Konya Sancağı (Larende/Karaman & Ermenek Kazaları)', 'Karaman Eyaleti', '1530 (387 Numaralı Karaman ve Rûm Defteri — Larende, Ermenek, Gaferyat/Kazımkarabekir eksiksiz)', '1831 Nüfus Sayımı Larende (Karaman) ve Ermenek’te eksiksizdir.', 'Karamanoğulları Beyliği’nin başkenti ve Türkçenin resmî dil ilan edildiği merkez; Avşar, Bayburtlu, Hotamış ve Toros Yörük-Türkmen oymakları.', 'BOA katalogunda "Larende" (Karaman’ın Osmanlıca adı), "Ermenek", "Gaferyat" (Kazımkarabekir) ve "Ayrancı" adlarıyla sorgulayın.'],
+  ['71', 'Kırıkkale', 'Ankara Vilayeti / Ankara & Kırşehir Sancakları (Keskin ve Balışeyh Kazaları)', 'Anadolu / Rum Eyaleti', '1530 (438 ve 387 Numaralı Defterler — Keskin, Denekmadeni, Kırıkköy havzası kayıtlı)', '1831 Nüfus Sayımı Keskin ve Kalecik kazalarında eksiksizdir.', 'Kızılırmak kavsindeki köklü Oğuz-Türkmen (Bozulus, Karakeçili, Çelebi, Cerit) yerleşimleri ve Cumhuriyet dönemi savunma sanayii göçleri.', 'BOA aramalarında "Keskin", "Denekmadeni", "Kalecik" ve "Sulakyurt" (Konur) eski idari adlarını kullanın.'],
+  ['72', 'Batman', 'Diyarbekir & Bitlis Vilayetleri / Siirt & Mardin Sancakları (Beşiri, Garzan, Sason)', 'Diyarbekir Eyaleti', '1530 sonrası (Hasankeyf ve Garzan tahrirleri temeldir)', '1831 sayımı sınırlıdır; 1880 sonrası Siirt/Diyarbekir nüfus kayıtları ve 1950’ler petrol sonrası kütük nakilleri incelenmelidir.', 'Artuklu-Eyyubi başkenti Hasankeyf mirası, Garzan ve Raman havzası Kürt aşiret yerleşimleri ile 1950 sonrası hızlı şehirleşme.', 'BOA katalogunda "İluh" (Batman’ın eski köy adı), "Beşiri", "Hasankeyf", "Garzan" ve "Sason" adlarıyla arama yapın.'],
+  ['73', 'Şırnak', 'Diyarbekir & Van Vilayetleri / Mardin & Hakkâri Sancakları (Cizre, Şırnak)', 'Diyarbekir / Van Eyaleti', '1530 sonrası (Cizre beyliği ve 19. yy Tanzimat sonrası kayıtlar esastır)', '1831 sayımı yapılmamıştır; 1847 sonrası Cizre/Mardin nüfus ve salname belgeleri başvuru kaynağıdır.', 'Cudi-Dicle kuşağı, tarihî Cizre (Cezire-i İbn Ömer) yerleşimi ve bölgenin kadim aşiret dokusu.', 'BOA katalogunda "Cizre" (Cezire-i İbn Ömer), "Şırnak", "Beytüşşebab", "İdil" (Hazak) ve "Silopi" adlarını kullanın.'],
+  ['74', 'Bartın', 'Kastamonu Vilayeti / Bolu Sancağı (Bartın ve Amasra Kazaları)', 'Anadolu Eyaleti', '1530 (438 Numaralı Anadolu Defteri — Bartın, Amasra, Ulus kayıtlı)', '1831 Nüfus Sayımı Bartın ve Ulus kazalarında eksiksiz ve ayrıntılıdır.', 'Candaroğulları mirası, Batı Karadeniz ahşap gemi yapımcılığı ve ticaret geleneği, kadim Oğuz-Türkmen köyleri ve 19. yy Kafkas/Kırım sahil yerleşimleri.', 'BOA NFS.d ve Temettüat defterlerinde "Bartın", "Amasra", "Ulus" ve "Kurucaşile" adlarını tarayın.'],
+  ['75', 'Ardahan', 'Erzurum Vilayeti / Çıldır & Kars Sancakları (1878–1918 Rus İdaresi)', 'Çıldır Eyaleti', '1595 Defter-i Mufassal-ı Vilâyet-i Gürcistan (Ardahan-ı Büzürg, Posof, Çıldır, Göle eksiksiz kayıtlı!)', '1835 Çıldır/Ardahan nüfus yoklaması ile 1878 sonrası 93 Harbi muhacir listeleri ve 1886 Rus aile sayımları çok değerlidir.', 'Kıpçak-Atabekler ve Çıldır Eyaleti Türkmen/Karapapak/Terekeme yerleşimleri; 1878 sonrası Batı ve İç Anadolu’ya yoğun muhaceret.', 'BOA katalogunda "Ardahan", "Göle", "Posof" (Poshov), "Çıldır", "Hanak" ve "93 Harbi Muhacirleri" anahtar kelimelerini arayın.'],
+  ['76', 'Iğdır', 'Erivan Hanlığı / 1828–1917 Rus Sürmeli Uyezdi (1920’de Türkiye’ye katıldı)', 'Revan / Kars Serhat Hattı', '1590 ve 1728 Revan Eyaleti Mufassal Tahrir Defterleri (Iğdır/Sürmeli kayıtlıdır).', '1828 Türkmençay sonrası Osmanlı 1831 sayımına girmedi; 1831/1842/1886 Rus Sürmeli (Surmali) kameral sayımları ve 1920 sonrası T.C. kütükleri esastır.', 'Oğuzların Üçok kolundan Iğdır boyunun adını taşıyan Aras ovası; Azerbaycan Türkleri, Karapapak/Terekeme ve Doğu Anadolu Kürt yerleşimleri.', 'BOA’da 1728 Revan Tahriri ile "Sürmeli", "Tuzluca" (Kulp), "Aralık" (Başköy) ve 1920 sonrası Cumhuriyet Arşivi iskân belgelerine bakın.'],
+  ['77', 'Yalova', 'İzmit Müstakil Sancağı & Hüdavendigâr Vilayeti (Yalakabad Kazası)', 'Anadolu Eyaleti', '1530 (438 Numaralı Anadolu Defteri — Yalakabad ve Armutlu kayıtlı)', '1831 Nüfus Sayımı Yalakabad (Yalova) kazasında mevcuttur; 1878–1912 muhacir kayıtları çok yoğundur.', 'Osmanlı kuruluş dönemi Manav köyleri üzerine 19. yüzyıl sonu Kafkasya (Çerkes, Gürcü, Laz, Dağıstan) ve Balkan/Rumeli muhacir yerleşimleri.', 'BOA katalogunda "Yalakabad" (Yalova’nın eski adı), "Karamürsel", "Armutlu" ve Muhacirin İskân defterlerini tarayın.'],
+  ['78', 'Karabük', 'Kastamonu Vilayeti / Kastamonu & Bolu Sancakları (Safranbolu, Eflani, Yenice, Eskipazar)', 'Anadolu Eyaleti', '1530 (438 Numaralı Anadolu Defteri — Taraklıborlu/Safranbolu, Eflani, Viranşehir eksiksiz)', '1831 Nüfus Sayımı Safranbolu ve Eflani’de son derece eksiksizdir.', 'Candaroğulları mirası Safranbolu’nun köklü ahilik-lonca ve Oğuz-Türkmen köy dokusu ile 1937 Demir-Çelik sonrası Anadolu’nun her yanından gelen sanayi göçü.', 'BOA katalogunda "Zağferanborlu" / "Taraklıborlu" (Safranbolu), "Eflani", "Viranşehir" (Eskipazar) ve "Ovacık" adlarını kullanın.'],
+  ['79', 'Kilis', 'Halep Vilayeti / Halep Sancağı (Kilis Kazası)', 'Halep Eyaleti', '1530 (998 Numaralı Defter — Kilis ve Azaz kazaları çok detaylı kayıtlı)', '1831–1835 kayıtları kısmi olmakla birlikte 19. yy Halep Vilayeti Kilis nüfus defterleri ve şer’iyye sicilleri zengindir.', 'Canbolatoğulları mirası, Barak/Bayat/Beydili Türkmen oymakları, Halep-Antep ticaret hattının köklü şehir ve sınır köyleri.', 'BOA katalogunda "Kilis", "Azaz", "Polateli" ve "Halep Vilayeti" fonlarını birlikte tarayın.'],
+  ['80', 'Osmaniye', 'Adana Vilayeti / Cebel-i Bereket Sancağı', 'Adana / Dulkadir Eyaleti', '1530 (998 Numaralı Defter — Kınık, Haruniye, Bahçe havzası kayıtlı)', '1831 kayıtları kısmi; 1865 Fırka-i Islahiye sonrası kurulan "Cebel-i Bereket" (Osmaniye/Yarpuz) sancağı iskân ve nüfus defterleri olağanüstü zengindir.', 'Oğuzların Kınık, Ulaşlı, Tecirli, Cerit ve Avşar Türkmen aşiretlerinin 1865’te yerleşik hayata geçirildiği Çukurova–Amanos geçiş kuşağı.', 'BOA katalogunda "Cebel-i Bereket", "Yarpuz", "Haruniye" (Düziçi), "Kadirli" (Kars-ı Zülkadriye) ve "Fırka-i Islahiye" terimlerini arayın.'],
+  ['81', 'Düzce', 'Kastamonu Vilayeti / Bolu Sancağı (Üskübü / Konuralp & Düzce Kazası)', 'Anadolu Eyaleti', '1530 (438 Numaralı Anadolu Defteri — Konrapa/Üskübü, Akçaşehir/Akçakoca kayıtlı)', '1831 Nüfus Sayımı Üskübü (Konuralp) ve Akçakoca’da mevcut; 1864–1880 Kafkas/Balkan Muhacirin İskân defterleri Düzce’nin ana omurgasını oluşturur.', 'Konuralp Bey döneminden kalan Manav köyleri üzerine 1864 sonrası Çerkes, Abaza, Gürcü, Laz, Hemşin, Ordulu ve Balkan muhacirlerinin yerleştiği çok kültürlü Batı Karadeniz ovası.', 'BOA katalogunda "Üskübü" (Konuralp), "Düzce", "Akçaşehir" (Akçakoca), "Gölyaka" ve Muhacirin İskân kayıtlarını sorgulayın.']
+];
+
+const PROVINCES = PROVINCES_RAW.map(p => ({
+  plate: p[0],
+  name: p[1],
+  ottomanAdmin: p[2],
+  eyalet: p[3],
+  tahrir1530: p[4],
+  nufus1831: p[5],
+  migrationLayers: p[6],
+  archiveTip: p[7]
+}));
+
+const PROVINCE_MAP = new Map();
+for (const prov of PROVINCES) {
+  PROVINCE_MAP.set(normalizeAsciiFold(prov.name), prov);
+  PROVINCE_MAP.set(prov.plate, prov);
+}
+
+function findProvince(input) {
+  if (!input) return null;
+  const raw = String(input).trim();
+  const byExact = PROVINCE_MAP.get(normalizeAsciiFold(raw));
+  if (byExact) return byExact;
+  // Try stripping plate prefix like "25 - Erzurum"
+  const cleaned = raw.replace(/^\d{1,2}\s*[-–·:\s]+\s*/, '');
+  const byClean = PROVINCE_MAP.get(normalizeAsciiFold(cleaned));
+  if (byClean) return byClean;
+  // Partial match
+  const norm = normalizeAsciiFold(cleaned);
+  for (const prov of PROVINCES) {
+    if (normalizeAsciiFold(prov.name).includes(norm) || norm.includes(normalizeAsciiFold(prov.name))) {
+      return prov;
+    }
+  }
+  return null;
+}
+
+// ============================================================================
+// 2. TÜRKÇE SOYADI MORFOLOJİ & KÖK VERİTABANI (95+ KÖK & EK)
+// ============================================================================
+const SUFFIX_RULES = [
+  {
+    pattern: /(oğlu|oğulları)$/i,
+    label: '-oğlu / -oğulları',
+    category: 'Soy Bağı & Sülale Lakabı (Patronymic)',
+    law1934Class: '1934 Soyadı Kanunu öncesi Osmanlı sülale lakabının ("...zâde" veya "...oğlu") doğrudan ya da sadeleştirilerek resmîleştirilmesi',
+    explanation: 'Türkçe soyadlarında en kadim kalıptır. 1831 ve 1835 Osmanlı nüfus defterlerinde aileler genellikle "Filanoğlu" veya "...zâde" biçiminde kaydedildiğinden, 1934 sonrası bu kalıbı koruyan soyadları arşiv taramasında doğrudan hane/sülale lakabına bağlanma şansı en yüksek gruplardandır.'
+  },
+  {
+    pattern: /(giller|gil)$/i,
+    label: '-gil / -giller',
+    category: 'Aile Topluluğu & Ağız Geleneği',
+    law1934Class: 'Anadolu yerel ağızlarındaki aile/ocak topluluk ekinin 1934’te resmî soyadına dönüşmesi',
+    explanation: 'Anadolu Türkçesinde "-gil / -giller" eki belirli bir hane reisine veya ocağa mensubiyeti ("...lerin evi / sülalesi") ifade eder; 2525 Sayılı Kanun’da yasaklanan aşiret/yabancı ırk adlarından ayrışarak yerli aile mensubiyeti kalıbı olarak tescil edilmiştir.'
+  },
+  {
+    pattern: /(çek|çik|çık|çuk|çük|cek|cik|cık|cuk|cük)$/i,
+    label: '-çek / -çik / -cek / -cik',
+    category: 'Küçültme, Sevgi, Ağız Varyantı veya Nitelik Eki',
+    law1934Class: '1934 Soyadı Kanunu — Kişisel Lakap, Nitelik veya Yerel Ağız Biçiminin Tescili',
+    explanation: 'Türkçede "-çik / -cik / -çek / -cek" ekleri hem küçültme/sevgi/benzerlik anlamı taşır hem de özellikle Doğu ve Kuzeydoğu Anadolu ağızlarında (Erzurum, Kars, Bayburt, Erzincan) meslek, unvan veya fiziksel özellik bildiren lakaplara ("küçük pir / genç usta / ince yapılı / belirli bir nitelik taşıyan") eklenerek kalıplaşır. Ayrıca bazı durumlarda askerlik veya nüfus kaydı sırasında söylenişin yerel ağızla yazıya geçmesiyle (ör. -çik → -çek) kalıcı hâle gelmiştir.'
+  },
+  {
+    pattern: /(cı|ci|cu|cü|çı|çi|çu|çü)$/i,
+    label: '-cı / -ci / -çı / -çi',
+    category: 'Meslek, Zanaat & Uğraş Bildiren Yapım Eki',
+    law1934Class: '1934 Soyadı Kanunu — Meslek ve Zanaat Kökenli Soyadı Sınıfı',
+    explanation: 'Türkçenin en işlevsel meslek yapım ekidir. 1844–1845 Osmanlı Temettüat (gelir/vergi) defterlerinde hane reislerinin geçim kaynağı ve esnaf loncası bu ekle kaydedildiği için, aile büyüklerinin 19. yüzyıldaki mesleki geçmişini doğrulamada güçlü bir dilbilimsel ipucu verir.'
+  },
+  {
+    pattern: /(lı|li|lu|lü)$/i,
+    label: '-lı / -li / -lu / -lü',
+    category: 'Coğrafi Köken, Memleket veya Nitelik Eki',
+    law1934Class: '1934 Soyadı Kanunu — Coğrafi Köken / Sıfat Sınıfı',
+    explanation: 'Bir köye, kasabaya, coğrafi bölgeye veya belirgin bir niteliğe aidiyet bildirir. 1934 sonrasında göçmen (muhacir) veya başka bir vilayetten göçmüş ailelerin geldikleri eski yerleşimi yaşatmak amacıyla sıkça seçtikleri bir kalıptır.'
+  },
+  {
+    pattern: /(er|eri)$/i,
+    label: '-er',
+    category: 'Yiğitlik, Askerlik & İnsan Unsuru Kökü',
+    law1934Class: '1934 Soyadı Kanunu — Millî / Askerî ve Karakter Nitelikli Soyadı Sınıfı',
+    explanation: 'Eski Türkçeden beri "yiğit, asker, olgun insan" anlamına gelen "-er" unsuru, 1934 Soyadı Kanunu sonrası nüfus memurları ve askerlik şubeleri tarafından verilen/önerilen soyadlarında en sık kullanılan Cumhuriyet dönemi yapılarından biridir.'
+  },
+  {
+    pattern: /(kaya|taş|dağ|tepe|ova|dere|pınar|su|ırmak|çay|göl|deniz|orman|bağ|yurt|alan|köy|kale)$/i,
+    label: 'Doğa & Coğrafya Unsuru',
+    category: 'Tabiat, Dayanıklılık & Coğrafi Yerleşim Kalıbı',
+    law1934Class: '1934 Soyadı Kanunu — Doğa ve Coğrafya Sembolizmi Sınıfı',
+    explanation: '24 Aralık 1934 tarihli Soyadı Nizamnamesi sonrasında en çok tercih edilen kategoridir. Hem köy/yayla coğrafyasından (ör. Ballıtaş, Kayadibi, Akpınar) esinlenilerek hem de dayanıklılık ve köklülük sembolü olarak seçilmiştir.'
+  },
+  {
+    pattern: /(demir|çelik|polat|tunç|altın|gümüş|bakır|kılıç|ok|yay|kalkan|süngü)$/i,
+    label: 'Maden & Savunma Sembolizmi',
+    category: 'Sağlamlık, Zanaat & Askerî Metafor',
+    law1934Class: '1934 Soyadı Kanunu — Metanet ve Maden/Zanaat Sembolizmi',
+    explanation: 'Demir, çelik ve polat gibi unsurlar hem Türk destan geleneğindeki sağlamlık simgesini hem de demircilik/madencilik zanaatlarını ya da askerlik hatıralarını yansıtır.'
+  },
+  {
+    pattern: /(yılmaz|korkmaz|sönmez|dönmez|solmaz|şaşmaz|durmaz|ölmez|yorulmaz|bükülmez|eğilmez|yenilmez|almaz|vermez|tutmaz|bilmez)$/i,
+    label: '-maz / -mez (Geniş Zaman Olumsuz Sıfat-Fiil)',
+    category: 'Karakter, Direnç & Cumhuriyet Dönemi İdealizmi',
+    law1934Class: '1934 Soyadı Kanunu — Karakter ve Metanet Bildiren Öz Türkçe Sınıfı',
+    explanation: 'Türkçeye özgü geniş zaman olumsuz sıfat-fiil kalıbıyla türetilen bu soyadları, 1934–1936 döneminde özellikle Millî Mücadele ve Birinci Dünya Savaşı kuşağının direncini vurgulamak üzere yaygın biçimde benimsenmiştir.'
+  },
+  {
+    pattern: /(soy|kan|türk|alp|han|bay|bey|tekin|turan|oğuz|boz)$/i,
+    label: '-soy / -kan / -türk / -alp / -han / -bay / -tekin',
+    category: 'Eski Türkçe Unvan & Tarihsel Köken Yankısı',
+    law1934Class: '1934 Soyadı Kanunu — Tarihsel & Öz Türkçe İhya Sınıfı',
+    explanation: '1934 Soyadı Kanunu ile rütbe/imtiyaz bildiren eski unvanlar (Paşa, Bey, Efendi, Ağa) resmî sıfat olarak kaldırılırken, Türk Dil Kurumu’nun da etkisiyle Eski Türkçe ve Orhun/Oğuz geleneğinden gelen "-soy, -kan, -alp, -tekin, -han, -türk" unsurları yeni soyadlarında yoğun biçimde kullanılmıştır.'
+  },
+  {
+    pattern: /(man|men)$/i,
+    label: '-man / -men',
+    category: 'Nitelik, Büyüklük veya Türkmen Geleneği Eki',
+    law1934Class: '1934 Soyadı Kanunu — Nitelik / Tarihsel Köken Sınıfı',
+    explanation: 'Türkçede "-man / -men" eki (Türkmen, Karaman, Kocaman, Şişman, Düşman, Akman) hem belirgin bir niteliği pekiştirir hem de tarihsel Anadolu beylik ve boy adlandırmalarında sıkça görülür.'
+  },
+  {
+    pattern: /(ar|er|ır|ir|ur|ür)$/i,
+    label: 'Fiil Köklü Geniş Zaman / Ortaç Yapısı',
+    category: 'Eylem ve Süreklilik Bildiren Soyadı',
+    law1934Class: '1934 Soyadı Kanunu — Öz Türkçe Eylem/Dilek Sınıfı',
+    explanation: 'Türkçe fiil köklerinden türeyen (Yaşar, Bakar, Akar, Koşar, Uçar, Çakar, Sever) soyadları, 1934 döneminde hem sade Türkçe üretkenliğini hem de aileye dair temenni veya belirgin bir huyu yansıtır.'
+  }
+];
+
+const ROOT_LEXICON = [
+  // Manevi, Unvan, Tarihsel & Ağız Kökleri (Pir dahil!)
+  { key: 'pir', display: 'Pir / Pîr', origin: 'Farsça kökenli olup Anadolu Türkçesine Selçuklu döneminden beri tamamen yerleşmiş tarihî sözcük', meaning: 'Yaşlı bilge, ocak/tarikat kurucusu, bir zanaatın (loncanın) en kıdemli ustası, saygın büyük; Anadolu ağızlarında ayrıca "pirçek / perçem" (alın saçı, zülüf) kelimesiyle fonetik/ağız etkileşimi de görülür.', layer: 'Lonca/Ahilik ustalığı, ocak/manevi saygınlık veya Doğu Anadolu ağızlarında "pirçek/perçem" (alın saçı, saç tutamı) lakabı.' },
+  { key: 'pirçek', display: 'Pirçek (Perçem / Ağız Varyantı)', origin: 'Anadolu & Doğu Anadolu Türkçesi ağız sözlüğü (TDK Derleme Sözlüğü)', meaning: 'Doğu Anadolu (özellikle Erzurum, Erzincan, Kars, Bayburt, Sivas, Elazığ) ve Azerbaycan Türkçesinde "pirçek / pürçek / birçek" sözcüğü "saç tutamı, perçem, zülüf, alın saçı, püskül" anlamına gelir; aynı zamanda "pir" (usta/bilge) + "-çek" (küçültme/nitelik) morfolojisiyle de çift katmanlı okunabilir.', layer: 'TDK Derleme Sözlüğü’nde özellikle Erzurum ve Doğu Anadolu’da canlı olarak belgelenen özgün yerel sözcük/lakap; askerlikte veya 1934 kaydında fiziksel bir özellikten (saç/perçem) ya da aile lakabından verilmiş olması dilbilimsel olarak çok güçlü bir olasılıktır.' },
+  { key: 'perçem', display: 'Perçem', origin: 'Farsça → Osmanlı Türkçesi', meaning: 'Alın üzerine düşen saç tutamı, tuğ püskülü.', layer: 'Fiziksel lakap veya tuğ/sancak geleneği yankısı.' },
+  { key: 'dede', display: 'Dede', origin: 'Eski Türkçe (dede/ata)', meaning: 'Aile büyüğü, saygın yaşlı, ocak lideri.', layer: 'Aile içi saygınlık lakabı veya Alevi-Bektaşi/Ahilik geleneği.' },
+  { key: 'baba', display: 'Baba', origin: 'Türkçe', meaning: 'Ata, koruyucu, tekke büyüğü.', layer: 'Tarihsel lakap ve saygı unvanı.' },
+  { key: 'hacı', display: 'Hacı', origin: 'Arapça → Osmanlı Türkçesi', meaning: 'Hac ibadetini yerine getirmiş kişi; 19. yy Osmanlı defterlerinde çok sık görülen hane ön adı.', layer: 'Osmanlı nüfus ve temettüat defterlerinde aile kolunu ayıran en güçlü ön-lakap işaretlerinden biri.' },
+  { key: 'molla', display: 'Molla', origin: 'Arapça (mevlâ) → Osmanlı Türkçesi', meaning: 'Medrese eğitimi görmüş kişi, hukuk/din bilgini, köy okuryazarı.', layer: 'Osmanlı köy ve kasabalarında okuryazarlık ve ilmiye sınıfı lakabı.' },
+  { key: 'hoca', display: 'Hoca', origin: 'Farsça (hâce) → Osmanlı Türkçesi', meaning: 'Öğretmen, bilgin, tüccar büyüğü.', layer: 'Eğitim ve meslek kökenli aile lakabı.' },
+  { key: 'kadı', display: 'Kadı', origin: 'Arapça → Osmanlı Hukuk Terimi', meaning: 'Osmanlı kazasının yargıcı ve idari amiri.', layer: 'İlmiye/yargı görevi kökenli tarihsel sülale lakabı.' },
+  { key: 'imam', display: 'İmam', origin: 'Arapça → Osmanlı Türkçesi', meaning: 'Cemaat önderi, mahalle/köy temsilcisi (Osmanlı’da muhtarlık öncesi mahalle kaydı tutan görevli).', layer: 'Mahalle ve köy idaresi geleneği.' },
+  { key: 'seyit', display: 'Seyit / Seyyid', origin: 'Arapça → Osmanlı Türkçesi', meaning: 'Saygın önder, nakibüleşraf kayıtlarıyla ilişkili tarihî unvan.', layer: 'Tarihsel saygı ve şecere geleneği.' },
+  { key: 'eren', display: 'Eren', origin: 'Eski Türkçe (er- fiilinden)', meaning: 'Olgunlaşmış kişi, gönül eri, alp-eren.', layer: 'Anadolu’nun yerleşim ve manevi tarihinden gelen öz Türkçe kök.' },
+  { key: 'abdal', display: 'Abdal', origin: 'Arapça → Anadolu Tasavvuf & Folklor Geleneği', meaning: 'Derviş, gezgin ozan, gönül eri.', layer: 'Anadolu müzik, ozanlık ve tasavvuf geleneği.' },
+  { key: 'gazi', display: 'Gazi', origin: 'Arapça → Osmanlı Askerî Geleneği', meaning: 'Savaştan sağ dönen muharip, kahraman.', layer: '1877–1922 arası savaşlarda cephe görmüş dedelere verilen onur lakabı.' },
+  { key: 'çavuş', display: 'Çavuş', origin: 'Eski Türkçe (çavuş — habercilik/komuta)', meaning: 'Askerî astsubay rütbesi, Osmanlı divan görevlisi.', layer: 'Askerlik hizmeti veya Osmanlı teşkilat görevinden kalma lakap.' },
+  { key: 'onbaşı', display: 'Onbaşı', origin: 'Türkçe (on + başı)', meaning: 'On askerden sorumlu manga komutanı.', layer: 'Askerî hizmet kökenli aile lakabı.' },
+  { key: 'yüzbaşı', display: 'Yüzbaşı', origin: 'Türkçe (yüz + başı)', meaning: 'Bölük komutanı.', layer: 'Askerî rütbe kökenli sülale lakabı.' },
+  { key: 'ağa', display: 'Ağa', origin: 'Eski Türkçe (aka/ağa)', meaning: 'Büyük kardeş, yerel eşraf, askeri birlik amiri.', layer: '1934’te resmî unvan olarak kaldırıldığı için sıklıkla bileşik soyadları içinde yaşatılmıştır.' },
+  { key: 'paşa', display: 'Paşa', origin: 'Türkçe (baş ağa / beşe)', meaning: 'Üst düzey Osmanlı askerî/mülkî unvanı.', layer: 'Tarihsel rütbe veya halk arasında saygı/fiziksel lakap.' },
+  { key: 'bey', display: 'Bey / Beg', origin: 'Eski Türkçe (beg)', meaning: 'Boy lideri, yönetici, saygın kişi.', layer: 'Eski Türkçe yönetim geleneği.' },
+  // Renkler & Yön Sembolizmi (Türk kozmolojisi!)
+  { key: 'kara', display: 'Kara', origin: 'Eski Türkçe', meaning: 'Siyah rengin ötesinde Türk kültüründe "büyük, güçlü, kuzey, kara toprağa ait, köklü" anlamlarını taşır (ör. Karahanlı, Karakeçili, Karamanoğlu).', layer: 'Eski Türk yön-renk kozmolojisi ve fiziksel/karakter lakabı.' },
+  { key: 'ak', display: 'Ak', origin: 'Eski Türkçe', meaning: 'Beyaz, temiz, dürüst, batı yönü (ör. Akkoyunlu, Akdeniz).', layer: 'Eski Türk renk kozmolojisi ve dürüstlük/saflık vurgusu.' },
+  { key: 'kızıl', display: 'Kızıl', origin: 'Eski Türkçe', meaning: 'Kırmızı, güney yönü, demir/toprak rengi (ör. Kızılırmak, Kızılcahamam).', layer: 'Coğrafi yer adları ve Oğuz yerleşim izleri.' },
+  { key: 'sarı', display: 'Sarı', origin: 'Eski Türkçe (sarığ)', meaning: 'Sarı renk, merkez yönü, sarışın fiziksel özellik (ör. Sarıkeçili).', layer: 'Fiziksel lakap veya Yörük aşiret/yer adı yankısı.' },
+  { key: 'gök', display: 'Gök', origin: 'Eski Türkçe (kök)', meaning: 'Gökyüzü, mavi, doğu yönü, yücelik (ör. Göktürk, Göksu).', layer: 'Eski Türk kozmolojisi ve tabiat sembolizmi.' },
+  { key: 'boz', display: 'Boz', origin: 'Eski Türkçe', meaning: 'Kül rengi, bozkır toprağı, işlenmemiş tabiat (ör. Bozok, Bozulus).', layer: 'Bozkır kültürü ve Oğuz Bozok kolu yankısı.' },
+  { key: 'al', display: 'Al', origin: 'Eski Türkçe', meaning: 'Parlak kırmızı, sancak rengi, seçkinlik.', layer: 'Sancak ve renk sembolizmi.' },
+  { key: 'yeşil', display: 'Yeşil', origin: 'Eski Türkçe (yaşıl)', meaning: 'Doğa, bereket, yayla ve orman.', layer: 'Tabiat ve coğrafya sembolizmi.' },
+  // Hayvan / Totem / Doğa Sembolleri
+  { key: 'kurt', display: 'Kurt', origin: 'Eski Türkçe', meaning: 'Türk destan geleneğinin yol gösterici ve direnç sembolü (Bozkurt).', layer: 'Destansı sembolizm ve yiğitlik vurgusu.' },
+  { key: 'aslan', display: 'Aslan / Arslan', origin: 'Eski Türkçe (arslan)', meaning: 'Güç, cesaret, Selçuklu hükümdarlık unvanı (Alp Arslan).', layer: 'Tarihsel unvan ve cesaret sembolizmi.' },
+  { key: 'arslan', display: 'Arslan', origin: 'Eski Türkçe', meaning: 'Aslan’ın tarihî ve edebi biçimi; Selçuklu/Oğuz geleneğinde hükümdar ve alp unvanı.', layer: 'Klasik Türk onomastiğinin en köklü unsurlarından biri.' },
+  { key: 'şahin', display: 'Şahin', origin: 'Farsça → Osmanlı Türkçesi', meaning: 'Yırtıcı kuş, keskin görüş, hız; Oğuz boy ongun (totem) geleneğiyle örtüşen yırtıcı kuş sembolizmi.', layer: 'Ongun/yırtıcı kuş sembolizmi ve cesaret metaforu.' },
+  { key: 'doğan', display: 'Doğan', origin: 'Eski Türkçe (toğan)', meaning: 'Avcı yırtıcı kuş (Oğuz boy ongun geleneği) ve "güneş gibi doğan".', layer: 'Eski Türk yırtıcı kuş adlandırması.' },
+  { key: 'kartal', display: 'Kartal', origin: 'Eski Türkçe', meaning: 'Yükseklik, hâkimiyet, Selçuklu çift başlı kartal sembolü.', layer: 'Hâkimiyet ve tabiat sembolizmi.' },
+  { key: 'koç', display: 'Koç', origin: 'Eski Türkçe', meaning: 'Yiğit, önder, hayvancılık ve Akkoyunlu/Karakoyunlu koçbaşı mezar taşı geleneği.', layer: 'Yiğitlik ve konar-göçer yayla kültürü.' },
+  { key: 'kaplan', display: 'Kaplan', origin: 'Eski Türkçe', meaning: 'Çeviklik, güç, cesaret.', layer: 'Yiğitlik ve doğa sembolizmi.' },
+  { key: 'boğa', display: 'Boğa / Buga', origin: 'Eski Türkçe (buka)', meaning: 'Güç, dayanıklılık; Dede Korkut geleneğinde yiğitlik unvanı (Boğaç Han).', layer: 'Destansı güç ve kırsal üretim kültürü.' },
+  { key: 'ceyhan', display: 'Ceyhan', origin: 'Coğrafi nehir adı', meaning: 'Çukurova’nın büyük nehri.', layer: 'Coğrafi/bölgesel aidiyet.' },
+  { key: 'turna', display: 'Turna', origin: 'Eski Türkçe', meaning: 'Anadolu türkülerinde ve Alevi-Bektaşi geleneğinde haberci, zarafet ve göç kuşu.', layer: 'Anadolu halk kültürü ve folklor mirası.' },
+  // Meslek & Zanaat Kökleri
+  { key: 'demirci', display: 'Demirci', origin: 'Türkçe (demir + -ci)', meaning: 'Demir işleyen usta; geleneksel Türk toplumunda stratejik zanaat.', layer: '1844 Temettüat defterlerinde doğrudan takip edilebilen meslek sülalesi.' },
+  { key: 'demir', display: 'Demir', origin: 'Eski Türkçe (temür)', meaning: 'Sağlamlık, direnç, demir işleme zanaatı.', layer: 'Metanet ve zanaat sembolizmi.' },
+  { key: 'çelik', display: 'Çelik', origin: 'Türkçe', meaning: 'Sertleştirilmiş demir, dayanıklılık.', layer: '1934 sonrası en sık seçilen sağlamlık soyadlarından biri.' },
+  { key: 'polat', display: 'Polat', origin: 'Farsça (pûlâd) → Anadolu Türkçesi', meaning: 'Su verilmiş sert çelik; Doğu Anadolu ve halk hikâyelerinde yiğitlik simgesi.', layer: 'Dayanıklılık ve destansı güç.' },
+  { key: 'çiftçi', display: 'Çiftçi', origin: 'Farsça-Türkçe (çift + -çi)', meaning: 'Toprak işleyen rençber, köy ekonomisinin omurgası.', layer: '19. yy Temettüat defterlerinde "erbâb-ı ziraat" kaydıyla örtüşen meslek soyadı.' },
+  { key: 'çoban', display: 'Çoban', origin: 'Farsça → Anadolu Türkçesi', meaning: 'Sürü güden, yayla ve hayvancılık kültürünün taşıyıcısı.', layer: 'Yaylacılık/Yörük ekonomisi ve dürüstlük metaforu.' },
+  { key: 'avcı', display: 'Avcı', origin: 'Türkçe (av + -cı)', meaning: 'Avcılık yapan, nişancı; Osmanlı’da avcı birlikleri (şikâr) geleneği.', layer: 'Meslek, nişancılık veya askerî birlik hatırası.' },
+  { key: 'balcı', display: 'Balcı', origin: 'Türkçe (bal + -cı)', meaning: 'Arıcılık ve bal ticaretiyle uğraşan aile.', layer: 'Kırsal üretim ve zanaat geçmişi.' },
+  { key: 'bakırcı', display: 'Bakırcı', origin: 'Türkçe (bakır + -cı)', meaning: 'Bakır kap işleyen şehir/çarşı esnafı.', layer: 'Osmanlı lonca zanaatı.' },
+  { key: 'kalaycı', display: 'Kalaycı', origin: 'Türkçe', meaning: 'Bakır kapları kalaylayan zanaatkâr.', layer: 'Gezici veya çarşı esnafı geleneği.' },
+  { key: 'terzi', display: 'Terzi', origin: 'Farsça (derzî) → Osmanlı Türkçesi', meaning: 'Giysi diken esnaf.', layer: 'Şehir ve kasaba zanaat loncası.' },
+  { key: 'berber', display: 'Berber', origin: 'İtalyanca → Osmanlı Türkçesi', meaning: 'Saç-sakal kesen, eski dönemlerde küçük cerrahi/sülük işlemi de yapan esnaf.', layer: 'Osmanlı çarşı esnafı geleneği.' },
+  { key: 'ekmekçi', display: 'Ekmekçi', origin: 'Türkçe', meaning: 'Fırıncı, ekmek üreten esnaf.', layer: 'Temel gıda loncası.' },
+  { key: 'kasap', display: 'Kasap', origin: 'Arapça → Osmanlı Türkçesi', meaning: 'Et ticareti yapan esnaf.', layer: 'Osmanlı celebkeşan ve çarşı esnafı.' },
+  { key: 'değirmenci', display: 'Değirmenci', origin: 'Türkçe', meaning: 'Su veya yel değirmeni işleten usta.', layer: '1530 Tahrir ve 1844 Temettüat’ta vergi kalemi olarak kayıtlı (âsiyâb) meslek.' },
+  { key: 'marangoz', display: 'Marangoz', origin: 'İtalyanca → Osmanlı Türkçesi', meaning: 'Ahşap ustası, dülger.', layer: 'Zanaat ve yapı ustalığı.' },
+  { key: 'dülger', display: 'Dülger', origin: 'Farsça → Osmanlı Türkçesi', meaning: 'Ahşap ev ve çatı ustası.', layer: 'Geleneksel Anadolu yapı ustalığı.' },
+  { key: 'nalbant', display: 'Nalbant', origin: 'Arapça-Farsça → Osmanlı Türkçesi', meaning: 'At ve binek hayvanlarına nal çakan usta.', layer: 'Osmanlı menzil ve ulaşım ağının vazgeçilmez zanaatı.' },
+  { key: 'semerci', display: 'Semerci', origin: 'Türkçe', meaning: 'Yük hayvanlarına semer yapan esnaf.', layer: 'Kervan ve kasaba ticaret geleneği.' },
+  { key: 'tüfekçi', display: 'Tüfekçi', origin: 'Türkçe', meaning: 'Silah ustası veya Osmanlı saray/taşra tüfekçi muhafızı.', layer: 'Zanaat veya güvenlik görevi kökeni.' },
+  { key: 'katip', display: 'Kâtip / Katip', origin: 'Arapça → Osmanlı Bürokrasi Terimi', meaning: 'Yazıcı, mahkeme/devlet dairesi kâtibi.', layer: 'Okuryazar bürokrasi ailesi.' },
+  { key: 'yazıcı', display: 'Yazıcı', origin: 'Türkçe', meaning: 'Kâtip, defter tutucu; özellikle Karadeniz ve Anadolu’da köklü sülale lakabı.', layer: 'Okuryazarlık ve defter kâtipliği geleneği.' },
+  { key: 'kuyumcu', display: 'Kuyumcu', origin: 'Türkçe (kuy- eritmek)', meaning: 'Altın ve gümüş işleyen usta.', layer: 'Şehir lonca esnafı.' },
+  // Doğa, Kozmoloji & Coğrafya Kökleri
+  { key: 'kaya', display: 'Kaya', origin: 'Eski Türkçe', meaning: 'Sert, yıkılmaz taş kütlesi; dayanıklılık simgesi.', layer: 'Türkiye’nin en yaygın öz Türkçe doğa soyadlarından biri.' },
+  { key: 'taş', display: 'Taş', origin: 'Eski Türkçe (tâş)', meaning: 'Sağlamlık, kalıcılık, taş ustalığı veya taşlı coğrafya (ör. Ballıtaş, Aktaş).', layer: 'Coğrafya ve sağlamlık sembolizmi.' },
+  { key: 'dağ', display: 'Dağ', origin: 'Eski Türkçe (tağ)', meaning: 'Yücelik, sığınak, yayla kültürü.', layer: 'Anadolu’nun dağ-yayla coğrafyası.' },
+  { key: 'yıldız', display: 'Yıldız', origin: 'Eski Türkçe (yultuz)', meaning: 'Göksel ışık, rehberlik, bayrak sembolü.', layer: 'Kozmolojik ve millî sembolizm.' },
+  { key: 'ay', display: 'Ay', origin: 'Eski Türkçe', meaning: 'Aydınlık, güzellik, hilal sembolü.', layer: 'Kozmolojik ve Cumhuriyet dönemi idealizmi.' },
+  { key: 'güneş', display: 'Güneş', origin: 'Eski Türkçe (kün)', meaning: 'Işık, sıcaklık, dirilik.', layer: 'Tabiat ve aydınlık sembolizmi.' },
+  { key: 'aydın', display: 'Aydın', origin: 'Türkçe', meaning: 'Işıklı, bilgili, açık görüşlü; ayrıca Ege’de Aydınoğulları/Aydın vilayeti adı.', layer: 'Aydınlanma ideali veya coğrafi/tarihsel yankı.' },
+  { key: 'yıldırım', display: 'Yıldırım', origin: 'Türkçe', meaning: 'Hız, çarpıcı güç; Osmanlı tarihinde Yıldırım Bayezid anımsatması.', layer: 'Doğa gücü ve tarihî çağrışım.' },
+  { key: 'şimşek', display: 'Şimşek', origin: 'Türkçe', meaning: 'Anî parıltı, hız ve enerji.', layer: 'Doğa olayı sembolizmi.' },
+  { key: 'bulut', display: 'Bulut', origin: 'Eski Türkçe', meaning: 'Bereket, gökyüzü, yükseklik.', layer: 'Doğa sembolizmi.' },
+  { key: 'toprak', display: 'Toprak', origin: 'Eski Türkçe', meaning: 'Vatan, bereket, köklülük.', layer: 'Kırsal aidiyet ve vatan sembolizmi.' },
+  { key: 'deniz', display: 'Deniz', origin: 'Eski Türkçe (tengiz)', meaning: 'Enginlik, bereket, sahil kültürü.', layer: 'Tabiat ve enginlik metaforu.' },
+  { key: 'pınar', display: 'Pınar', origin: 'Türkçe (bıngar)', meaning: 'Kaynak suyu, hayat kaynağı.', layer: 'Köy/yayla coğrafyası ve bereket sembolü.' },
+  { key: 'ateş', display: 'Ateş', origin: 'Farsça → Anadolu Türkçesi', meaning: 'Ocak ateşi, canlılık, enerji.', layer: 'Ocak ve dinamizm sembolizmi.' },
+  { key: 'ışık', display: 'Işık', origin: 'Eski Türkçe (yaşuk)', meaning: 'Aydınlık, bilgi, yol göstericilik.', layer: 'Cumhuriyet dönemi aydınlanma teması.' },
+  { key: 'gül', display: 'Gül', origin: 'Farsça → Osmanlı Türkçesi', meaning: 'Çiçek, zarafet, Anadolu edebiyatında gönül sembolü.', layer: 'Estetik ve kültürel sembolizm.' },
+  { key: 'çiçek', display: 'Çiçek', origin: 'Eski Türkçe (çeçek)', meaning: 'Bahar, tazelik, güzellik.', layer: 'Tabiat ve zarafet.' },
+  { key: 'can', display: 'Can', origin: 'Farsça → Anadolu Türkçesi', meaning: 'Yaşam, ruh, samimiyet.', layer: 'İnsani sıcaklık ve tasavvufi yankı.' },
+  // Karakter, Fiziksel Lakap & Boy/Tarih Kökleri
+  { key: 'yılmaz', display: 'Yılmaz', origin: 'Türkçe (yıl- + -maz)', meaning: 'Geri adım atmayan, cesur, dirençli.', layer: 'Türkiye’nin en yaygın Cumhuriyet dönemi karakter soyadı.' },
+  { key: 'çetin', display: 'Çetin', origin: 'Türkçe', meaning: 'Zorlu, sağlam, kolay eğilmeyen.', layer: 'Karakter dayanıklılığı.' },
+  { key: 'sağlam', display: 'Sağlam', origin: 'Türkçe', meaning: 'Güçlü, güvenilir, sarsılmaz.', layer: 'Karakter ve güven sembolü.' },
+  { key: 'keskin', display: 'Keskin', origin: 'Türkçe', meaning: 'Net, hızlı, zeki; ayrıca İç Anadolu’da tarihî Keskin kazası adı.', layer: 'Karakter niteliği veya coğrafi köken.' },
+  { key: 'yücel', display: 'Yücel', origin: 'Türkçe (yüce + -l)', meaning: 'Yükselmek, değer kazanmak.', layer: '1934 öz Türkçe temenni soyadı.' },
+  { key: 'uzun', display: 'Uzun', origin: 'Eski Türkçe', meaning: 'Uzun boylu (fiziksel lakap); ayrıca Akkoyunlu hükümdarı Uzun Hasan gibi tarihî kullanım.', layer: 'Fiziksel özellik kökenli en yaygın Osmanlı lakaplarından biri.' },
+  { key: 'küçük', display: 'Küçük', origin: 'Eski Türkçe (kiçig)', meaning: 'Yaşça veya boyca küçük, ailenin genç kolu.', layer: 'Osmanlı nüfus kayıtlarında aynı köyden iki kolu ayırmak için sık kullanılan lakap.' },
+  { key: 'büyük', display: 'Büyük', origin: 'Eski Türkçe (bedük)', meaning: 'Ailenin büyük kolu, kıdemli hane.', layer: 'Hane kolu ayrımı ve fiziksel lakap.' },
+  { key: 'genç', display: 'Genç', origin: 'Türkçe', meaning: 'Dinç, taze; ayrıca Bingöl’de tarihî Genç sancağı adı.', layer: 'Nitelik veya coğrafi yankı.' },
+  { key: 'yaşar', display: 'Yaşar', origin: 'Türkçe (yaşa- + -r)', meaning: 'Uzun ömürlü olsun temennisiyle konulan geleneksel ad/soyadı.', layer: 'Geleneksel Türk koruyucu adlandırma kültürü.' },
+  { key: 'duran', display: 'Duran', origin: 'Türkçe (dur- + -an)', meaning: 'Hayatta kalan, sebat eden, yerleşik kalan.', layer: 'Koruyucu adlandırma ve yerleşiklik.' },
+  { key: 'kılıç', display: 'Kılıç', origin: 'Eski Türkçe (kılınç)', meaning: 'Keskinlik, adalet, muhariplik.', layer: 'Askerî/tarihsel sembolizm.' },
+  { key: 'türk', display: 'Türk', origin: 'Eski Türkçe (türük — güçlü/töreli)', meaning: 'Millî kimlik ve 1934 Soyadı Kanunu’nun en yoğun benimsenen köklerinden biri.', layer: 'Cumhuriyet dönemi kimlik vurgusu.' },
+  { key: 'oğuz', display: 'Oğuz', origin: 'Eski Türkçe (ok + -uz)', meaning: 'Anadolu’yu yurt tutan 24 boyluk tarihsel Türkmen federasyonunun adı.', layer: 'Tarihsel boy ve kimlik bilinci.' },
+  { key: 'kayı', display: 'Kayı', origin: 'Eski Türkçe (sağlam/güçlü)', meaning: '24 Oğuz boyundan Bozok koluna bağlı boy; Anadolu’da çok sayıda köy adına yansımıştır.', layer: 'Oğuz boy adı yankısı (bireysel boy kanıtı değil, tarihsel/onomastik bağlam).' },
+  { key: 'avşar', display: 'Avşar / Afşar', origin: 'Eski Türkçe (çevik/avcı)', meaning: '24 Oğuz boyundan biri; özellikle Orta Anadolu, Toroslar ve Çukurova’da yoğun yerleşim izi taşır.', layer: 'Oğuz boy adı / tarihsel yerleşim yankısı.' },
+  { key: 'bayat', display: 'Bayat', origin: 'Eski Türkçe (devletli/nimeti bol)', meaning: '24 Oğuz boyundan biri; Anadolu’da en fazla köy adına sahip Oğuz boylarındandır.', layer: 'Oğuz boy adı / coğrafi yerleşim yankısı.' },
+  { key: 'çepni', display: 'Çepni', origin: 'Eski Türkçe (düşmanla savaşan yiğit)', meaning: '24 Oğuz boyundan Üçok koluna bağlı boy; Doğu Karadeniz’den Ege’ye geniş tarihî yayılım gösterir.', layer: 'Oğuz boy adı / bölgesel tarih yankısı.' },
+  { key: 'yörük', display: 'Yörük', origin: 'Türkçe (yürü- + -k)', meaning: 'Anadolu ve Rumeli’de konar-göçer yaylak-kışlak hayatı süren Oğuz-Türkmen toplulukları.', layer: 'Konar-göçer Türkmen kültürü.' },
+  { key: 'türkmen', display: 'Türkmen', origin: 'Eski Türkçe', meaning: 'İslamiyet sonrası Oğuz boylarının tarihî adı.', layer: 'Tarihsel kimlik ve yerleşim mirası.' },
+  { key: 'turan', display: 'Turan', origin: 'Tarihsel coğrafya terimi', meaning: 'Orta Asya Türk yurtlarını ifade eden klasik adlandırma.', layer: '1934 sonrası tarihî/kültürel idealizm.' },
+  { key: 'şeker', display: 'Şeker', origin: 'Farsça → Osmanlı Türkçesi', meaning: 'Tatlı dilli, güler yüzlü lakap veya şekerleme esnaflığı.', layer: 'Karakter lakabı veya zanaat.' },
+  { key: 'bal', display: 'Bal', origin: 'Eski Türkçe', meaning: 'Tatlılık, bereket, arıcılık.', layer: 'Bereket ve kırsal üretim.' },
+  { key: 'öz', display: 'Öz', origin: 'Eski Türkçe', meaning: 'Asıl, saf, içten, kendi özü; ayrıca Anadolu’da "vadi/dere yatağı" anlamında yer adlarında geçer.', layer: '1934 Soyadı Kanunu’nun en üretken öz Türkçe ön-eki (Öztürk, Özdemir, Özkan).' },
+  { key: 'tunc', display: 'Tunç', origin: 'Türkçe', meaning: 'Bakır-kalay alaşımı, dayanıklılık.', layer: 'Maden ve sağlamlık sembolizmi.' },
+  { key: 'tunç', display: 'Tunç', origin: 'Türkçe', meaning: 'Bakır-kalay alaşımı, dayanıklılık.', layer: 'Maden ve sağlamlık sembolizmi.' }
+];
+
+// ============================================================================
+// 3. AİLE NOTU / GÖÇ BİLGİSİ ANALİZ MOTORU
+// ============================================================================
+const FAMILY_NOTE_PATTERNS = [
+  {
+    id: 'military',
+    regex: /(asker|askerlik|seferberlik|çanakkale|savaş|harb|cephe|gazi|şehit|yedek|terhis|komutan|kışla)/i,
+    badge: 'Askerî Kayıt & Seferberlik İzleği',
+    title: 'Askerlikte Verilen Soyadı / Askerî Arşiv İpucu',
+    insight: '1934 Soyadı Kanunu yürürlüğe girdiğinde (2 Ocak 1935) askerde bulunan veya 1914–1922 seferberlik döneminden kalma lakaplarla anılan pek çok yurttaşın soyadı, birlik yazıcıları ya da askerlik şubesi kayıtları üzerinden nüfusa tescil edilmiştir. Bu nedenle aynı köyden kardeşlerin bile farklı soyadları taşıdığı ("kardeş soyadı ayrışması") sıkça görülür.',
+    actionStep: 'e-Devlet’te dedenizin baba adı ve doğum yılını teyit ettikten sonra, aynı köyde aynı baba adına kayıtlı diğer kardeş/amca kollarının farklı bir soyadı alıp almadığını kontrol edin; ayrıca MSB Arşiv ve Askerî Tarih Daire Başkanlığı (msb.gov.tr) şehit/gazi/seferberlik sorgusunu tarayın.'
+  },
+  {
+    id: 'mubadele',
+    regex: /(mübadele|1924|1923|selanik|drama|kavala|girit|yanya|kesriye|serez|vodina|florina|karacaova|midilli|lazan|lozan)/i,
+    badge: '1923–1924 Mübadele Arşivi',
+    title: 'Lozan Mübadelesi & Tasfiye Talepnamesi İpucu',
+    insight: '1923–1924 Türk-Yunan Nüfus Mübadelesi ile gelen aileler, yalnızca normal nüfus kütüklerinde değil, Devlet Arşivleri Cumhuriyet Arşivi’ndeki "Toprak ve İskân Genel Müdürlüğü (272.0.0.2)" fonu ve "Tasfiye Talepnameleri" içinde geldikleri köy, bıraktıkları mülk ve gemi/vapur listeleriyle ayrıntılı biçimde kayıtlıdır.',
+    actionStep: 'katalog.devletarsivleri.gov.tr üzerinde "Cumhuriyet Arşivi" sekmesini seçip dedenizin adı + geldiği kaza/köy adı + "mübadil" veya "tasfiye talepnamesi" kelimeleriyle tarama yapın.'
+  },
+  {
+    id: 'balkan',
+    regex: /(balkan|rumeli|bulgar|bulgaristan|makedon|makedonya|bosna|arnavut|kosova|prizren|üsküp|filibe|şumnu|razgrad|kırcaali|deliorman|dobruca|romanya|yugoslav|93 harbi|1877|1912|muhacir|macır|göçmen)/i,
+    badge: 'Rumeli & Balkan Muhaceret İzleği',
+    title: 'Balkan Muhacirleri & İskân Defterleri İpucu',
+    insight: '1877–1878 (93 Harbi), 1912–1913 Balkan Savaşları ve Cumhuriyet dönemi Balkan göçleri sırasında gelen ailelerin büyük bölümü Osmanlı Muhacirin Komisyonu defterlerine ve iskân edildikleri vilayetlerin yeni kurulan muhacir köylerine kaydedilmiştir.',
+    actionStep: 'BOA katalogunda "Muhacirin Komisyonu (A.MKT.MHM / DH.MKT / İ.DH)" fonlarında göç edilen eski Balkan kazası ve yeni yerleşilen Anadolu köyünün adını birlikte arayın.'
+  },
+  {
+    id: 'caucasus',
+    regex: /(kafkas|çerkes|abaza|gürcü|batum|artvin|ahıska|karapapak|terekeme|dağıstan|çeçen|oset|laz|kırım|tatar|nogay|1864|1878|azerbaycan|revan|erivan)/i,
+    badge: 'Kafkasya & Kırım Muhaceret İzleği',
+    title: 'Kafkas / 93 Harbi / Kırım Muhacir Kayıtları İpucu',
+    insight: '1864 Büyük Kafkas Sürgünü ve 1877–1878 (93 Harbi) Batum-Kars-Ardahan muhacereti sonrasında Anadolu’ya yerleşen aileler, çoğu zaman eski memleket veya kabile/vadi adlarını mahalle/köy kayıtlarına taşımıştır. e-Devlet kayıtları bu ailelerde genellikle 1880’lerdeki ilk Anadolu iskânında başlar.',
+    actionStep: 'BOA katalogunda "Muhacir" + iskân edilen köy/kaza adı ile tarama yapın; 1878 sonrası Batum/Kars/Ardahan kökenliyseniz 1835 Çıldır/Erzurum NFS.d defterlerini de kontrol edin.'
+  },
+  {
+    id: 'village',
+    regex: /(köy|köyü|mahalle|yayla|mezra|oba|bucak|nahiye)/i,
+    badge: 'Yerel Köy & Toponimi (Yer Adı) İzleği',
+    title: 'Köy Adı Değişiklikleri & Eski Ad Eşleştirmesi',
+    insight: 'Türkiye’de 1940–1980 yılları arasında binlerce köyün adı değiştirildiğinden, bugünkü köy adıyla 1831/1835 Osmanlı defterlerinde doğrudan sonuç çıkmayabilir. Eski ad (karye adı) tespit edilmeden yapılan BOA aramaları eksik kalır.',
+    actionStep: 'İlk adım olarak Nişanyan Yeradları (nisanyanyeradlari.com) üzerinden köyünüzün 1928 "Son Teşkilât-ı Mülkiyede Köylerimizin Adları" listesindeki ve 16.–19. yüzyıl Osmanlı tahrirlerindeki eski adını (karye adını) doğrulayın.'
+  },
+  {
+    id: 'nomad',
+    regex: /(yörük|türkmen|aşiret|oymak|avşar|çepni|kayı|bayat|karakeçili|sarıkeçili|konar|göçer|iskân|iskan)/i,
+    badge: 'Konar-Göçer & Aşiret İskân İzleği',
+    title: 'Yörük / Türkmen Aşiret & İskân Kayıtları İpucu',
+    insight: 'Konar-göçer Yörük ve Türkmen toplulukları 1831 sayımında çoğu zaman köy defterlerinden ayrı olarak "Aşair / Yörükân" defterlerine kaydedilmiş, 1865 Fırka-i Islahiye ve 19. yüzyıl sonu iskânlarıyla belirli köylere bağlanmıştır.',
+    actionStep: 'BOA NFS.d taramasında yalnızca köy adıyla değil, bölgedeki "Aşiret / Cemaat / Yörükân" başlıklarıyla da sorgulama yapın.'
+  }
+];
+
+function detectFamilyNoteInsights(familyNote, district) {
+  const combined = `${familyNote || ''} ${district || ''}`.trim();
+  const matched = [];
+  if (combined) {
+    for (const pat of FAMILY_NOTE_PATTERNS) {
+      if (pat.regex.test(combined)) {
+        matched.push({
+          id: pat.id,
+          badge: pat.badge,
+          title: pat.title,
+          insight: pat.insight,
+          actionStep: pat.actionStep
+        });
+      }
+    }
+  }
+  if (matched.length === 0) {
+    matched.push({
+      id: 'general',
+      badge: 'Standart Osmanlı → Cumhuriyet Arşiv İzleği',
+      title: '1934 Öncesi Lakap Köprüsü Kurma Stratejisi',
+      insight: 'Osmanlı nüfus ve temettüat kayıtlarında bugünkü Cumhuriyet soyadları yer almaz; aileler "Baba Adı + Hane Lakabı + Köy/Mahalle" üçlüsüyle takip edilir. Bu nedenle 1934’te alınan soyadının arkasındaki eski aile lakabını yaşlı kuşaktan veya e-Devlet notlarından tespit etmek en kritik adımdır.',
+      actionStep: 'e-Devlet Alt-Üst Soy Belgesindeki en eski doğum kaydının (genellikle 1840–1885 arası) ilçe, köy, cilt/hane numarası ve baba adını çalışma tablosuna aktararak BOA araştırmasına başlayın.'
+    });
+  }
+  return matched;
+}
+
+// ============================================================================
+// 4. ANA ANALİZ FONKSİYONU: analyzeSurname()
+// ============================================================================
+function analyzeSurname(surnameInput, provinceInput, districtInput = '', familyNoteInput = '') {
+  const rawSurname = String(surnameInput || '').trim();
+  const cleanSurname = rawSurname.replace(/[^\p{L}\s'-]/gu, '').replace(/\s+/g, ' ').trim();
+  if (!cleanSurname || cleanSurname.length < 2) {
+    throw new Error('Geçerli bir soyadı giriniz (en az 2 harf).');
+  }
+
+  const prov = findProvince(provinceInput);
+  if (!prov) {
+    throw new Error('Lütfen 81 ilden geçerli bir il seçiniz.');
+  }
+
+  const surnameTitle = toTrTitle(cleanSurname);
+  const surnameUpper = toTrUpper(cleanSurname);
+  const surnameLower = toTrLower(cleanSurname);
+  const surnameAscii = normalizeAsciiFold(cleanSurname);
+  const districtClean = toTrTitle(String(districtInput || '').trim().slice(0, 80));
+  const familyNoteClean = String(familyNoteInput || '').trim().slice(0, 280);
+
+  // 1) Exact or sub-root matching
+  const matchedRoots = [];
+  const exactRoot = ROOT_LEXICON.find(r => toTrLower(r.key) === surnameLower || normalizeAsciiFold(r.key) === surnameAscii);
+  if (exactRoot) {
+    matchedRoots.push({ ...exactRoot, matchType: 'Tam Kök / Yerel Sözcük Eşleşmesi' });
+  }
+
+  // Sort by key length descending to match longest stems first
+  const sortedLexicon = [...ROOT_LEXICON].sort((a, b) => b.key.length - a.key.length);
+  for (const item of sortedLexicon) {
+    if (exactRoot && item.key === exactRoot.key) continue;
+    const itemLower = toTrLower(item.key);
+    const itemAscii = normalizeAsciiFold(item.key);
+    if (itemLower.length < 2) continue;
+    // Match prefix or suffix or clear component (avoid tiny 2-letter false hits in middle)
+    const startsWith = surnameLower.startsWith(itemLower) || surnameAscii.startsWith(itemAscii);
+    const endsWith = surnameLower.endsWith(itemLower) || surnameAscii.endsWith(itemAscii);
+    const containsLong = itemLower.length >= 4 && (surnameLower.includes(itemLower) || surnameAscii.includes(itemAscii));
+    if ((startsWith && (itemLower.length >= 3 || surnameLower.length <= 5)) || (endsWith && itemLower.length >= 3) || containsLong) {
+      if (!matchedRoots.some(m => m.display === item.display)) {
+        matchedRoots.push({
+          ...item,
+          matchType: startsWith ? 'Ön Kök / Gövde Eşleşmesi' : endsWith ? 'Son Bileşen Eşleşmesi' : 'İç Kök Bileşeni'
+        });
+      }
+    }
+    if (matchedRoots.length >= 3) break;
+  }
+
+  // 2) Suffix matching
+  let matchedSuffix = null;
+  for (const rule of SUFFIX_RULES) {
+    if (rule.pattern.test(surnameLower)) {
+      matchedSuffix = {
+        label: rule.label,
+        category: rule.category,
+        law1934Class: rule.law1934Class,
+        explanation: rule.explanation
+      };
+      break;
+    }
+  }
+
+  // 3) Morphological segmentation for visual diagram
+  let stemPart = surnameUpper;
+  let suffixPart = '';
+  if (matchedSuffix) {
+    const m = surnameLower.match(
+      SUFFIX_RULES.find(r => r.label === matchedSuffix.label).pattern
+    );
+    if (m && m[0] && m[0].length < surnameLower.length - 1) {
+      const cutIdx = surnameLower.length - m[0].length;
+      stemPart = toTrUpper(cleanSurname.slice(0, cutIdx));
+      suffixPart = '-' + toTrUpper(cleanSurname.slice(cutIdx));
+    }
+  }
+
+  // Vowel harmony & phonological fingerprint
+  const backVowels = (surnameLower.match(/[aıou]/g) || []).length;
+  const frontVowels = (surnameLower.match(/[eiöü]/g) || []).length;
+  let phonologyNote = '';
+  if (backVowels > 0 && frontVowels === 0) {
+    phonologyNote = 'Kalın ünlülerle (a, ı, o, u) kurulmuş olup Büyük Ünlü Uyumuna tam uyar; tipik Türkçe/Anadolu ses yapısını yansıtır.';
+  } else if (frontVowels > 0 && backVowels === 0) {
+    phonologyNote = 'İnce ünlülerle (e, i, ö, ü) kurulmuş olup Büyük Ünlü Uyumuna tam uyar; sade ve akıcı Türkçe/Anadolu ağız ses yapısını taşır.';
+  } else if (backVowels > 0 && frontVowels > 0) {
+    phonologyNote = 'İnce ve kalın ünlüleri bir arada barındırır; bu durum bileşik bir yapıya (iki ayrı sözcüğün birleşimi), yerel ağız ses değişimine veya Osmanlı Türkçesinde yerleşmiş tarihî bir kök sözcüğe işaret eder.';
+  } else {
+    phonologyNote = 'Kısa ve vurgulu ünsüz ağırlıklı bir yapıya sahiptir.';
+  }
+
+  // Build scholarly narrative synthesis
+  let primaryOriginSummary = '';
+  let law1934Category = '';
+  let morphologyDetail = '';
+
+  if (matchedRoots.length > 0 && matchedSuffix) {
+    const r0 = matchedRoots[0];
+    primaryOriginSummary = `"${surnameTitle}" soyadı morfolojik olarak "${r0.display}" kök/sözcük katmanı ile "${matchedSuffix.label}" ekinin birleşimi veya yerel ağızda kalıplaşmış bir biçimi olarak okunur. ${r0.meaning}`;
+    law1934Category = matchedSuffix.law1934Class;
+    morphologyDetail = matchedSuffix.explanation;
+  } else if (matchedRoots.length > 0) {
+    const r0 = matchedRoots[0];
+    primaryOriginSummary = `"${surnameTitle}" soyadı, Türk onomastiğinde "${r0.display}" kök katmanıyla doğrudan bağlantılıdır (${r0.origin}). ${r0.meaning}`;
+    law1934Category = `1934 Soyadı Kanunu (2525 Sayılı Kanun) — ${r0.layer}`;
+    morphologyDetail = `Bu kök, 21 Haziran 1934 tarihli ve 2525 Sayılı Soyadı Kanunu’nun yürürlüğe girdiği dönemde (1935–1936) Anadolu’da ailelerin hem geleneksel lakaplarını hem de kültürel değerlerini sade Türkçeyle tescil etme eğilimini yansıtır.`;
+  } else if (matchedSuffix) {
+    primaryOriginSummary = `"${surnameTitle}" soyadı, kök yapısında yerel bir aile lakabı, yer adı (toponim) veya eski Anadolu ağız sözcüğünü barındırırken, sonundaki "${matchedSuffix.label}" ekiyle "${matchedSuffix.category}" sınıfına yerleşmektedir.`;
+    law1934Category = matchedSuffix.law1934Class;
+    morphologyDetail = matchedSuffix.explanation;
+  } else {
+    primaryOriginSummary = `"${surnameTitle}" soyadı, standart büyük şehir kalıplarından ziyade yerel bir aile lakabına, köy/mezra yer adına (toponim), eski Anadolu ağız sözcüğüne veya 1934–1936 tescili sırasında nüfus memuru/askerlik kaydıyla kalıplaşmış özgün bir kök biçimine işaret etmektedir.`;
+    law1934Category = '1934 Soyadı Kanunu (2525 Sayılı Kanun) — Özgün Yerel Lakap / Toponim / Ağız Biçimi Sınıfı';
+    morphologyDetail = 'Türkiye’deki soyadlarının önemli bir bölümü büyük sözlüklerdeki standart kelimelerden değil, TDK Derleme Sözlüğü’nde yer alan yerel ağız kelimelerinden, köy içi lakaplardan veya 1934’te aile büyüğünün/memurun seçtiği nadir Türkçe bileşimlerden doğmuştur. Bu nadirlik, aynı soyadının belirli bir ilçe/köy havzasında kümelenmesini sağladığı için arşiv taramasında aslında bir avantajdır.';
+  }
+
+  // Family note insights
+  const familyInsights = detectFamilyNoteInsights(familyNoteClean, districtClean);
+
+  // Build customized BOA search keywords
+  const locationLabel = districtClean ? `${prov.name} · ${districtClean}` : prov.name;
+  const boaKeywords = [
+    `${prov.name} NFS.d`,
+    `${prov.ottomanAdmin.split('/')[0].trim()}`,
+    districtClean ? `${districtClean} nüfus defteri` : `${prov.name} temettüat`,
+    districtClean ? `${districtClean} karye` : `${prov.name} 1831 nüfus`
+  ];
+  if (familyNoteClean) {
+    // Extract potential village word from familyNote if present
+    const vMatch = familyNoteClean.match(/([A-ZÇĞİÖŞÜa-zçğıöşü]{3,})\s+köy/i);
+    if (vMatch && vMatch[1]) {
+      boaKeywords.push(`${toTrTitle(vMatch[1])} karyesi`);
+    }
+  }
+
+  // Deterministic Archive Reference Code
+  const now = new Date();
+  const dateIso = now.toISOString().slice(0, 10);
+  const hashSeed = `${surnameAscii}-${prov.plate}-${districtClean.toLowerCase()}-${dateIso}`;
+  let h = 2166136261;
+  for (let i = 0; i < hashSeed.length; i++) {
+    h ^= hashSeed.charCodeAt(i);
+    h = Math.imul(h, 16777619);
+  }
+  const refSuffix = Math.abs(h).toString(36).toUpperCase().slice(0, 6).padStart(6, '0');
+  const archiveRef = `OGZ-${prov.plate}-${refSuffix}`;
+
+  const trMonths = [
+    'Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran',
+    'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'
+  ];
+  const generatedDateTr = `${now.getDate()} ${trMonths[now.getMonth()]} ${now.getFullYear()}`;
+
+  return {
+    meta: {
+      archiveRef,
+      generatedDateTr,
+      generatedDateIso: dateIso,
+      channel: '@OguzDamgasi'
+    },
+    input: {
+      surname: surnameTitle,
+      surnameUpper,
+      province: prov.name,
+      provinceUpper: toTrUpper(prov.name),
+      plate: prov.plate,
+      district: districtClean,
+      districtUpper: districtClean ? toTrUpper(districtClean) : '',
+      locationLabel,
+      locationUpper: toTrUpper(locationLabel),
+      familyNote: familyNoteClean
+    },
+    morphology: {
+      stemPart,
+      suffixPart,
+      matchedRoots,
+      matchedSuffix,
+      phonologyNote,
+      primaryOriginSummary,
+      law1934Category,
+      morphologyDetail
+    },
+    region: prov,
+    familyInsights,
+    boaKeywords,
+    // 3-point concise preview for Step 1 card
+    previewPoints: [
+      {
+        badge: '1 · SOYADI MORFOLOJİSİ & 1934 SINIFI',
+        title: `${surnameUpper} — ${matchedSuffix ? matchedSuffix.category : (matchedRoots[0] ? matchedRoots[0].display : 'Özgün Yerel Lakap / Ağız Yapısı')}`,
+        body: primaryOriginSummary
+      },
+      {
+        badge: `2 · ${toTrUpper(prov.name)} OSMANLI ARŞİV HARİTASI`,
+        title: prov.ottomanAdmin,
+        body: `${prov.nufus1831} Bölgesel katman: ${prov.migrationLayers}`
+      },
+      {
+        badge: '3 · KİŞİSELLEŞTİRİLMİŞ ARŞİV BAŞLANGIÇ İPUCU',
+        title: familyInsights[0].title,
+        body: `${familyInsights[0].insight} ${prov.archiveTip}`
+      }
+    ]
+  };
+}
+
+
+
+global.OguzDB = {
+  PROVINCES,
+  findProvince,
+  analyzeSurname,
+  toTrUpper,
+  toTrLower,
+  toTrTitle
+};
+})(typeof window !== 'undefined' ? window : globalThis);
+
+
+/* === dossier_builder.js === */
+(function (global) {
+'use strict';
+
+function escHtml(str) {
+  return String(str == null ? '' : str)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
+function buildDossierHtml(analysis) {
+  const { meta, input, morphology, region, familyInsights, boaKeywords } = analysis;
+
+  const rootCardsHtml = (morphology.matchedRoots.length > 0
+    ? morphology.matchedRoots.slice(0, 2)
+    : [{
+        display: input.surname,
+        matchType: 'Yerel Lakap / Özgün Anadolu Kökü',
+        origin: 'Yerel Anadolu Ağız Sözlüğü / Toponim / 1934 Tescil Kaydı',
+        meaning: `"${input.surname}" biçimi standart büyük sözlük köklerinden ziyade, bölgesel ağız sözlüğüne (TDK Derleme Sözlüğü), yerel bir köy/yayla adına veya aile içi lakaba dayanan özgün bir soyadı profili sergilemektedir.`,
+        layer: 'Bölgesel nadirlik sayesinde ilçe/köy bazlı nüfus defteri taramalarında aile kollarını ayırt etmeyi kolaylaştırır.'
+      }]
+  ).map(r => `
+    <div class="card-parchment compact-card">
+      <div class="card-kicker">${escHtml(r.matchType)}</div>
+      <div class="card-title-sm">${escHtml(r.display)} <span class="muted-inline">· ${escHtml(r.origin)}</span></div>
+      <p class="body-xs" style="margin-bottom: 1.6mm;">${escHtml(r.meaning)}</p>
+      <div class="gold-note-inline compact-note"><strong>Tarihsel / Kültürel Katman:</strong> ${escHtml(r.layer)}</div>
+    </div>
+  `).join('');
+
+  const familyInsightBlocksHtml = familyInsights.slice(0, 2).map(fi => `
+    <div class="card-white-border compact-card">
+      <div class="pill-crimson">${escHtml(fi.badge)}</div>
+      <h3 class="h3-serif" style="margin-top: 1.4mm; margin-bottom: 1mm; font-size: 10.2pt;">${escHtml(fi.title)}</h3>
+      <p class="body-xs" style="margin-bottom: 1.6mm;">${escHtml(fi.insight)}</p>
+      <div class="action-callout compact-note">
+        <strong>Somut Araştırma Adımı:</strong> ${escHtml(fi.actionStep)}
+      </div>
+    </div>
+  `).join('');
+
+  const boaPillsHtml = boaKeywords.map(k => `<span class="kw-pill">${escHtml(k)}</span>`).join('');
+
+  const adminParts = region.ottomanAdmin.split('/').map(s => s.trim());
+  const vilayetName = adminParts[0] || region.ottomanAdmin;
+  const sancakName = adminParts[1] || `${region.name} Sancağı`;
+  const kazaName = input.district ? `${input.district} Kazası` : `${region.name} Merkez`;
+
+  function truncateClean(str, maxLen) {
+    const s = String(str || '').trim();
+    if (s.length <= maxLen) return s;
+    return s.slice(0, maxLen - 1).trimEnd() + '…';
+  }
+
+  const sealSvg = `
+    <svg width="86" height="86" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="50" cy="50" r="46" fill="#B83232" stroke="#D4A548" stroke-width="2.2"/>
+      <circle cx="50" cy="50" r="39" fill="none" stroke="#F7F1E3" stroke-width="0.9" stroke-dasharray="2.5 2"/>
+      <polygon points="50,18 54,28 65,28 56,34 59,44 50,38 41,44 44,34 35,28 46,28" fill="#D4A548" opacity="0.95"/>
+      <text x="50" y="59" text-anchor="middle" fill="#F7F1E3" font-family="Georgia, serif" font-size="9.5" font-weight="bold" letter-spacing="1.2">OĞUZ ARŞİV</text>
+      <text x="50" y="71" text-anchor="middle" fill="#E8C97E" font-family="Segoe UI, sans-serif" font-size="7.2" letter-spacing="0.8">1831 · 1934</text>
+      <text x="50" y="81" text-anchor="middle" fill="#F7F1E3" font-family="Segoe UI, sans-serif" font-size="6" letter-spacing="1">DOSSIER</text>
+    </svg>
+  `;
+
+  const coverOrnamentSvg = `
+    <svg width="100%" height="26" viewBox="0 0 560 26" xmlns="http://www.w3.org/2000/svg">
+      <line x1="0" y1="13" x2="230" y2="13" stroke="#D4A548" stroke-width="1" opacity="0.65"/>
+      <polygon points="280,3 292,13 280,23 268,13" fill="none" stroke="#D4A548" stroke-width="1.3"/>
+      <polygon points="280,7 286,13 280,19 274,13" fill="#D4A548"/>
+      <circle cx="248" cy="13" r="2.2" fill="#D4A548" opacity="0.8"/>
+      <circle cx="312" cy="13" r="2.2" fill="#D4A548" opacity="0.8"/>
+      <line x1="330" y1="13" x2="560" y2="13" stroke="#D4A548" stroke-width="1" opacity="0.65"/>
+    </svg>
+  `;
+
+  const hierarchySvg = `
+    <svg width="100%" height="94" viewBox="0 0 640 94" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="gObs" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#141A24"/>
+          <stop offset="100%" stop-color="#0E1218"/>
+        </linearGradient>
+      </defs>
+      <!-- Box 1 -->
+      <rect x="4" y="10" width="144" height="74" rx="6" fill="url(#gObs)" stroke="#D4A548" stroke-width="1.2"/>
+      <text x="76" y="29" text-anchor="middle" fill="#D4A548" font-family="Segoe UI, sans-serif" font-size="8.5" font-weight="700" letter-spacing="1">EYALET (16.–18. YY)</text>
+      <text x="76" y="51" text-anchor="middle" fill="#F7F1E3" font-family="Georgia, serif" font-size="10" font-weight="700">${escHtml(truncateClean(region.eyalet, 21))}</text>
+      <text x="76" y="68" text-anchor="middle" fill="#B6BDC8" font-family="Segoe UI, sans-serif" font-size="8">Tahrir &amp; Klasik Dönem</text>
+      <!-- Arrow 1 -->
+      <path d="M150 47 L166 47 M161 42 L166 47 L161 52" stroke="#B83232" stroke-width="1.8" fill="none"/>
+      <!-- Box 2 -->
+      <rect x="168" y="10" width="146" height="74" rx="6" fill="#FFFFFF" stroke="#D4A548" stroke-width="1.2"/>
+      <text x="241" y="29" text-anchor="middle" fill="#B83232" font-family="Segoe UI, sans-serif" font-size="8.5" font-weight="700" letter-spacing="1">VİLAYET (19. YY)</text>
+      <text x="241" y="51" text-anchor="middle" fill="#0E1218" font-family="Georgia, serif" font-size="10" font-weight="700">${escHtml(truncateClean(vilayetName, 21))}</text>
+      <text x="241" y="68" text-anchor="middle" fill="#5A6270" font-family="Segoe UI, sans-serif" font-size="8">Salname &amp; Vilayet Arşivi</text>
+      <!-- Arrow 2 -->
+      <path d="M316 47 L332 47 M327 42 L332 47 L327 52" stroke="#B83232" stroke-width="1.8" fill="none"/>
+      <!-- Box 3 -->
+      <rect x="334" y="10" width="144" height="74" rx="6" fill="#FFFFFF" stroke="#D4A548" stroke-width="1.2"/>
+      <text x="406" y="29" text-anchor="middle" fill="#B83232" font-family="Segoe UI, sans-serif" font-size="8.5" font-weight="700" letter-spacing="1">SANCAK / LİVA</text>
+      <text x="406" y="51" text-anchor="middle" fill="#0E1218" font-family="Georgia, serif" font-size="10" font-weight="700">${escHtml(truncateClean(sancakName, 21))}</text>
+      <text x="406" y="68" text-anchor="middle" fill="#5A6270" font-family="Segoe UI, sans-serif" font-size="8">NFS.d &amp; Temettüat</text>
+      <!-- Arrow 3 -->
+      <path d="M480 47 L496 47 M491 42 L496 47 L491 52" stroke="#B83232" stroke-width="1.8" fill="none"/>
+      <!-- Box 4 -->
+      <rect x="498" y="10" width="138" height="74" rx="6" fill="#FBF6EA" stroke="#B83232" stroke-width="1.4"/>
+      <text x="567" y="29" text-anchor="middle" fill="#B83232" font-family="Segoe UI, sans-serif" font-size="8.5" font-weight="700" letter-spacing="1">KAZA / KARYE</text>
+      <text x="567" y="51" text-anchor="middle" fill="#0E1218" font-family="Georgia, serif" font-size="10" font-weight="700">${escHtml(truncateClean(kazaName, 19))}</text>
+      <text x="567" y="68" text-anchor="middle" fill="#5A6270" font-family="Segoe UI, sans-serif" font-size="8">Plaka ${escHtml(region.plate)} · Hedef Saha</text>
+    </svg>
+  `;
+
+  function pageHeader(sectionTag, pageNum) {
+    return `
+      <div class="running-header">
+        <div class="rh-left"><span class="rh-dot"></span> OĞUZ ARŞİV · ${escHtml(input.surnameUpper)} AİLE DOSYASI</div>
+        <div class="rh-right">${escHtml(sectionTag)}</div>
+      </div>
+    `;
+  }
+
+  function pageFooter(pageNum) {
+    return `
+      <div class="running-footer">
+        <div>${escHtml(meta.archiveRef)} · ${escHtml(input.locationUpper)} · ${escHtml(meta.generatedDateTr)}</div>
+        <div>@OguzDamgasi · Sayfa <strong>${String(pageNum).padStart(2, '0')}</strong> / 10</div>
+      </div>
+    `;
+  }
+
+  return `<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>${escHtml(input.surnameUpper)} Aile &amp; Tarih Dosyası — Oğuz Arşiv</title>
+<style>
+  @page {
+    size: A4 portrait;
+    margin: 0;
+  }
+  * {
+    box-sizing: border-box;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #FFFFFF;
+    color: #1A1E26;
+    font-family: "Segoe UI", "DejaVu Sans", "Liberation Sans", Arial, sans-serif;
+    font-size: 9.8pt;
+    line-height: 1.5;
+  }
+  .page {
+    width: 210mm;
+    height: 297mm;
+    position: relative;
+    overflow: hidden;
+    page-break-after: always;
+    break-after: page;
+    background: #F7F1E3;
+    padding: 15mm 16mm 16mm 16mm;
+  }
+  .page:last-child {
+    page-break-after: auto;
+    break-after: auto;
+  }
+
+  /* COVER PAGE (PAGE 1) */
+  .page-cover {
+    background: radial-gradient(circle at 50% 24%, #1B2331 0%, #0E1218 68%, #090C11 100%);
+    color: #F7F1E3;
+    padding: 14mm;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .cover-frame {
+    border: 1.4pt solid rgba(212, 165, 72, 0.72);
+    width: 100%;
+    height: 100%;
+    padding: 14mm 15mm 12mm 15mm;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .cover-frame::before {
+    content: "";
+    position: absolute;
+    inset: 3.5mm;
+    border: 0.6pt solid rgba(212, 165, 72, 0.32);
+    pointer-events: none;
+  }
+  .cover-top {
+    text-align: center;
+    position: relative;
+    z-index: 2;
+  }
+  .cover-eyebrow {
+    font-size: 8.5pt;
+    letter-spacing: 3.2pt;
+    color: #D4A548;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 4mm;
+  }
+  .cover-brand {
+    font-family: "Palatino Linotype", "Book Antiqua", Georgia, "DejaVu Serif", serif;
+    font-size: 16pt;
+    letter-spacing: 2pt;
+    color: #F7F1E3;
+    margin: 0 0 2mm 0;
+  }
+  .cover-subbrand {
+    font-size: 8.8pt;
+    color: #B4BDCC;
+    letter-spacing: 0.8pt;
+  }
+  .cover-center {
+    text-align: center;
+    position: relative;
+    z-index: 2;
+    margin: 6mm 0;
+  }
+  .cover-kicker {
+    display: inline-block;
+    border: 0.8pt solid rgba(212, 165, 72, 0.65);
+    background: rgba(212, 165, 72, 0.12);
+    color: #EBD08A;
+    padding: 2mm 6mm;
+    font-size: 8.2pt;
+    letter-spacing: 2.2pt;
+    font-weight: 700;
+    border-radius: 2mm;
+    margin-bottom: 7mm;
+  }
+  .cover-surname {
+    font-family: "Palatino Linotype", "Book Antiqua", Georgia, "DejaVu Serif", serif;
+    font-size: 40pt;
+    line-height: 1.1;
+    color: #FFFFFF;
+    letter-spacing: 2.2pt;
+    margin: 0 0 3mm 0;
+    font-weight: 700;
+  }
+  .cover-subtitle {
+    font-family: "Palatino Linotype", "Book Antiqua", Georgia, "DejaVu Serif", serif;
+    font-size: 16.5pt;
+    color: #D4A548;
+    letter-spacing: 1.6pt;
+    margin: 0 0 7mm 0;
+    font-weight: 400;
+  }
+  .cover-location-box {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.05);
+    border-top: 1pt solid #D4A548;
+    border-bottom: 1pt solid #D4A548;
+    padding: 3.5mm 10mm;
+    margin: 2mm 0 7mm 0;
+  }
+  .cover-location-label {
+    font-size: 7.5pt;
+    letter-spacing: 2pt;
+    color: #D4A548;
+    text-transform: uppercase;
+    margin-bottom: 1mm;
+  }
+  .cover-location-val {
+    font-family: "Palatino Linotype", "Book Antiqua", Georgia, "DejaVu Serif", serif;
+    font-size: 15pt;
+    letter-spacing: 1.4pt;
+    color: #F7F1E3;
+    font-weight: 700;
+  }
+  .cover-note-box {
+    max-width: 138mm;
+    margin: 3mm auto 0 auto;
+    background: rgba(184, 50, 50, 0.14);
+    border-left: 2.5pt solid #B83232;
+    padding: 3.5mm 5mm;
+    text-align: left;
+    border-radius: 0 2mm 2mm 0;
+  }
+  .cover-note-label {
+    font-size: 7.5pt;
+    letter-spacing: 1.5pt;
+    color: #E8B8B8;
+    text-transform: uppercase;
+    font-weight: 700;
+    margin-bottom: 1mm;
+  }
+  .cover-note-text {
+    font-size: 9.2pt;
+    color: #F7F1E3;
+    font-style: italic;
+    margin: 0;
+  }
+  .cover-bottom {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    border-top: 0.8pt solid rgba(212, 165, 72, 0.45);
+    padding-top: 5mm;
+  }
+  .cover-meta-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3mm 9mm;
+    font-size: 8.4pt;
+  }
+  .cm-label {
+    color: #D4A548;
+    font-size: 7pt;
+    letter-spacing: 1.2pt;
+    text-transform: uppercase;
+    margin-bottom: 0.6mm;
+  }
+  .cm-val {
+    color: #F7F1E3;
+    font-weight: 600;
+    font-family: Consolas, "DejaVu Sans Mono", monospace;
+    font-size: 8.8pt;
+  }
+  .cm-val-sans {
+    color: #F7F1E3;
+    font-weight: 600;
+    font-size: 8.8pt;
+  }
+
+  /* RUNNING HEADER & FOOTER */
+  .running-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1pt solid #D4A548;
+    padding-bottom: 2.5mm;
+    margin-bottom: 5.5mm;
+    font-size: 7.8pt;
+    letter-spacing: 1.1pt;
+    text-transform: uppercase;
+    color: #5C5446;
+    font-weight: 700;
+  }
+  .rh-dot {
+    display: inline-block;
+    width: 2.2mm;
+    height: 2.2mm;
+    background: #B83232;
+    border-radius: 50%;
+    margin-right: 1.5mm;
+    vertical-align: middle;
+  }
+  .rh-right {
+    color: #8C6820;
+  }
+  .running-footer {
+    position: absolute;
+    left: 16mm;
+    right: 16mm;
+    bottom: 9mm;
+    border-top: 0.7pt solid rgba(140, 104, 32, 0.45);
+    padding-top: 2mm;
+    display: flex;
+    justify-content: space-between;
+    font-size: 7.8pt;
+    color: #6B6254;
+  }
+
+  /* TYPOGRAPHY & BLOCKS */
+  .sec-num {
+    font-size: 8pt;
+    letter-spacing: 2pt;
+    color: #B83232;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 1.2mm;
+  }
+  h1.page-title {
+    font-family: "Palatino Linotype", "Book Antiqua", Georgia, "DejaVu Serif", serif;
+    font-size: 19pt;
+    color: #0E1218;
+    margin: 0 0 2.5mm 0;
+    line-height: 1.18;
+  }
+  .page-lead {
+    font-size: 9.6pt;
+    color: #46423A;
+    margin: 0 0 5mm 0;
+    line-height: 1.48;
+  }
+  h2.h2-serif {
+    font-family: "Palatino Linotype", "Book Antiqua", Georgia, "DejaVu Serif", serif;
+    font-size: 12.6pt;
+    color: #0E1218;
+    margin: 0 0 2.5mm 0;
+    border-left: 3pt solid #D4A548;
+    padding-left: 3mm;
+  }
+  h3.h3-serif {
+    font-family: "Palatino Linotype", "Book Antiqua", Georgia, "DejaVu Serif", serif;
+    font-size: 11pt;
+    color: #0E1218;
+    margin: 0 0 1.8mm 0;
+  }
+  p.body-sm {
+    font-size: 9.1pt;
+    color: #2A2D34;
+    margin: 0 0 2.5mm 0;
+    line-height: 1.48;
+  }
+  p.body-xs {
+    font-size: 8.3pt;
+    color: #2A2D34;
+    margin: 0 0 1.8mm 0;
+    line-height: 1.38;
+  }
+  .compact-card {
+    padding: 3mm 4.2mm !important;
+    margin-bottom: 2.8mm !important;
+  }
+  .compact-note {
+    padding: 1.5mm 2.8mm !important;
+    font-size: 8pt !important;
+    line-height: 1.35 !important;
+  }
+
+  /* CARDS */
+  .stat-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3.5mm;
+    margin-bottom: 5mm;
+  }
+  .stat-card {
+    background: #0E1218;
+    color: #F7F1E3;
+    border-top: 2.2pt solid #D4A548;
+    border-radius: 2mm;
+    padding: 3.5mm 4mm;
+  }
+  .stat-k {
+    font-size: 7pt;
+    letter-spacing: 1.2pt;
+    color: #D4A548;
+    text-transform: uppercase;
+    font-weight: 700;
+    margin-bottom: 1.2mm;
+  }
+  .stat-v {
+    font-family: "Palatino Linotype", "Book Antiqua", Georgia, "DejaVu Serif", serif;
+    font-size: 11pt;
+    font-weight: 700;
+    color: #FFFFFF;
+    line-height: 1.25;
+  }
+  .card-white {
+    background: #FFFFFF;
+    border: 0.8pt solid #DFD3BC;
+    border-radius: 2.2mm;
+    padding: 4.5mm 5mm;
+    margin-bottom: 4.5mm;
+  }
+  .card-white-border {
+    background: #FFFFFF;
+    border: 0.8pt solid #DFD3BC;
+    border-left: 3pt solid #B83232;
+    border-radius: 2mm;
+    padding: 4mm 5mm;
+  }
+  .card-parchment {
+    background: #FBF7EE;
+    border: 0.8pt solid #D9C9AA;
+    border-radius: 2mm;
+    padding: 4mm 4.8mm;
+  }
+  .card-dark {
+    background: #0E1218;
+    color: #F7F1E3;
+    border-radius: 2.2mm;
+    padding: 4.5mm 5.5mm;
+    border-left: 3.2pt solid #D4A548;
+    margin-bottom: 4.5mm;
+  }
+  .card-dark p {
+    color: #E2DACB;
+    font-size: 9pt;
+    margin: 0;
+    line-height: 1.48;
+  }
+  .card-dark h3 {
+    color: #D4A548;
+    font-family: "Palatino Linotype", "Book Antiqua", Georgia, "DejaVu Serif", serif;
+    font-size: 11pt;
+    margin: 0 0 2mm 0;
+  }
+  .card-kicker {
+    font-size: 7.2pt;
+    letter-spacing: 1.3pt;
+    text-transform: uppercase;
+    color: #B83232;
+    font-weight: 700;
+    margin-bottom: 1mm;
+  }
+  .card-title-sm {
+    font-family: "Palatino Linotype", "Book Antiqua", Georgia, "DejaVu Serif", serif;
+    font-size: 11pt;
+    font-weight: 700;
+    color: #0E1218;
+    margin-bottom: 1.5mm;
+  }
+  .muted-inline {
+    font-family: "Segoe UI", "DejaVu Sans", sans-serif;
+    font-size: 8.2pt;
+    font-weight: 400;
+    color: #6B6254;
+  }
+  .gold-note-inline {
+    background: #F5EBCE;
+    border-left: 2.2pt solid #C89634;
+    padding: 2mm 3mm;
+    font-size: 8.5pt;
+    color: #2B251B;
+    border-radius: 0 1.5mm 1.5mm 0;
+  }
+  .action-callout {
+    background: #F4EFE4;
+    border-left: 2.2pt solid #0E1218;
+    padding: 2.2mm 3.2mm;
+    font-size: 8.6pt;
+    color: #1D2129;
+  }
+  .pill-crimson {
+    display: inline-block;
+    background: #B83232;
+    color: #FFFFFF;
+    font-size: 7.2pt;
+    font-weight: 700;
+    letter-spacing: 1pt;
+    text-transform: uppercase;
+    padding: 1mm 2.6mm;
+    border-radius: 1.2mm;
+  }
+
+  /* MORPHOLOGY DIAGRAM */
+  .morph-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4mm;
+    background: #0E1218;
+    border-radius: 2.5mm;
+    padding: 3.8mm 5mm;
+    margin-bottom: 3.6mm;
+    border: 1pt solid #D4A548;
+  }
+  .morph-part {
+    background: rgba(247, 241, 227, 0.08);
+    border: 1pt solid #D4A548;
+    border-radius: 2mm;
+    padding: 2.2mm 6mm;
+    text-align: center;
+    min-width: 44mm;
+  }
+  .morph-part-suffix {
+    border-color: #B83232;
+    background: rgba(184, 50, 50, 0.16);
+  }
+  .morph-word {
+    font-family: "Palatino Linotype", "Book Antiqua", Georgia, "DejaVu Serif", serif;
+    font-size: 18pt;
+    font-weight: 700;
+    color: #FFFFFF;
+    letter-spacing: 1.6pt;
+  }
+  .morph-sub {
+    font-size: 7.2pt;
+    letter-spacing: 1.2pt;
+    text-transform: uppercase;
+    color: #D4A548;
+    margin-top: 1mm;
+  }
+  .morph-plus {
+    font-size: 18pt;
+    color: #D4A548;
+    font-weight: 700;
+  }
+
+  /* TABLES */
+  table.arch-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 8.4pt;
+    background: #FFFFFF;
+    margin-bottom: 4mm;
+  }
+  table.arch-table th {
+    background: #0E1218;
+    color: #D4A548;
+    text-align: left;
+    padding: 2.6mm 3mm;
+    font-size: 7.6pt;
+    letter-spacing: 0.7pt;
+    text-transform: uppercase;
+    border: 0.6pt solid #0E1218;
+  }
+  table.arch-table td {
+    padding: 2.4mm 3mm;
+    border: 0.6pt solid #DDD2BD;
+    vertical-align: top;
+    color: #20242B;
+    line-height: 1.38;
+  }
+  table.arch-table tr:nth-child(even) td {
+    background: #FAF6ED;
+  }
+
+  /* TOC LIST */
+  .toc-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2.2mm 5mm;
+    font-size: 8.6pt;
+  }
+  .toc-item {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 0.6pt dotted #C7B99D;
+    padding: 1.3mm 0;
+  }
+  .toc-pg {
+    font-family: Consolas, "DejaVu Sans Mono", monospace;
+    font-weight: 700;
+    color: #B83232;
+  }
+
+  /* TIMELINE */
+  .tl-row {
+    display: grid;
+    grid-template-columns: 28mm 1fr;
+    gap: 3.5mm;
+    margin-bottom: 3mm;
+    align-items: start;
+  }
+  .tl-date {
+    background: #0E1218;
+    color: #D4A548;
+    font-family: Consolas, "DejaVu Sans Mono", monospace;
+    font-size: 8.2pt;
+    font-weight: 700;
+    text-align: center;
+    padding: 1.8mm 2mm;
+    border-radius: 1.4mm;
+  }
+  .tl-body {
+    font-size: 8.8pt;
+    color: #252930;
+    line-height: 1.42;
+  }
+
+  /* STEP LIST */
+  .step-box {
+    display: flex;
+    gap: 3.5mm;
+    background: #FFFFFF;
+    border: 0.7pt solid #DFD3BC;
+    border-radius: 2mm;
+    padding: 3.2mm 4mm;
+    margin-bottom: 3mm;
+    align-items: flex-start;
+  }
+  .step-num {
+    width: 7mm;
+    height: 7mm;
+    min-width: 7mm;
+    background: #B83232;
+    color: #FFFFFF;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 9pt;
+  }
+  .step-content > strong {
+    display: block;
+    color: #0E1218;
+    font-size: 9.2pt;
+    margin-bottom: 0.6mm;
+  }
+  .step-content span {
+    font-size: 8.6pt;
+    color: #363B44;
+    line-height: 1.42;
+  }
+
+  .kw-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2.2mm;
+    margin-top: 2mm;
+  }
+  .kw-pill {
+    background: #0E1218;
+    color: #F7F1E3;
+    border: 0.7pt solid #D4A548;
+    padding: 1.4mm 3.4mm;
+    border-radius: 1.5mm;
+    font-family: Consolas, "DejaVu Sans Mono", monospace;
+    font-size: 8.3pt;
+  }
+
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4mm;
+  }
+
+  /* WORKSHEET TABLE (PAGE 9) */
+  table.ws-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #FFFFFF;
+    font-size: 8.2pt;
+  }
+  table.ws-table th {
+    background: #0E1218;
+    color: #D4A548;
+    padding: 2.5mm 2.2mm;
+    text-align: left;
+    font-size: 7.4pt;
+    letter-spacing: 0.6pt;
+    text-transform: uppercase;
+    border: 0.7pt solid #0E1218;
+  }
+  table.ws-table td {
+    border: 0.7pt solid #C8B99B;
+    padding: 2.2mm 2.5mm;
+    height: 17.5mm;
+    vertical-align: top;
+    color: #2B2F38;
+  }
+  .ws-gen {
+    font-weight: 700;
+    color: #0E1218;
+    font-size: 8pt;
+  }
+  .ws-sub {
+    display: block;
+    font-size: 7pt;
+    color: #7A7060;
+    font-weight: 400;
+    margin-top: 0.8mm;
+  }
+  .notes-box {
+    margin-top: 4mm;
+    background: #FFFFFF;
+    border: 0.8pt dashed #B89B62;
+    border-radius: 2mm;
+    padding: 3.5mm 4.5mm;
+    height: 29mm;
+  }
+  .notes-line {
+    border-bottom: 0.5pt dotted #CBBFA7;
+    height: 6.5mm;
+  }
+</style>
+</head>
+<body>
+
+<!-- ====================================================================== -->
+<!-- PAGE 1: LUXURY DARK OBSIDIAN & GOLD ARCHIVAL COVER                     -->
+<!-- ====================================================================== -->
+<section class="page page-cover">
+  <div class="cover-frame">
+    <div class="cover-top">
+      <div class="cover-eyebrow">OĞUZ DAMGASI · TARİHSEL &amp; ONOMASTİK ARAŞTIRMA SERİSİ</div>
+      <div class="cover-brand">OĞUZ ARŞİV</div>
+      <div class="cover-subbrand">SOYADI MORFOLOJİSİ, 1530 TAHRİR, 1831 NÜFUS &amp; 1934 SOYADI KANUNU DOSYASI</div>
+    </div>
+
+    <div class="cover-center">
+      <div class="cover-kicker">KİŞİSELLEŞTİRİLMİŞ AİLE TARİHİ REHBERİ</div>
+      <h1 class="cover-surname">${escHtml(input.surnameUpper)}</h1>
+      <div class="cover-subtitle">AİLE &amp; SOYADI TARİH DOSYASI</div>
+
+      ${coverOrnamentSvg}
+
+      <div class="cover-location-box">
+        <div class="cover-location-label">KAYITLI İL &amp; TARİHSEL BÖLGE</div>
+        <div class="cover-location-val">${escHtml(input.locationUpper)}</div>
+      </div>
+
+      ${input.familyNote ? `
+      <div class="cover-note-box">
+        <div class="cover-note-label">SİZİN AİLE NOTUNUZ / ARAŞTIRMA İZİ</div>
+        <p class="cover-note-text">“${escHtml(input.familyNote)}”</p>
+      </div>
+      ` : `
+      <div class="cover-note-box">
+        <div class="cover-note-label">TARİHSEL ARŞİV KAPSAMI</div>
+        <p class="cover-note-text">${escHtml(region.ottomanAdmin)} · 1530 Tahrir, 1831/1835 Nüfus &amp; 1934 Soyadı Kanunu İzleği</p>
+      </div>
+      `}
+    </div>
+
+    <div class="cover-bottom">
+      <div class="cover-meta-grid">
+        <div>
+          <div class="cm-label">Arşiv Referans Kodu</div>
+          <div class="cm-val">${escHtml(meta.archiveRef)}</div>
+        </div>
+        <div>
+          <div class="cm-label">Düzenleme Tarihi</div>
+          <div class="cm-val-sans">${escHtml(meta.generatedDateTr)}</div>
+        </div>
+        <div>
+          <div class="cm-label">Osmanlı İdari Çerçevesi</div>
+          <div class="cm-val-sans">${escHtml(vilayetName)}</div>
+        </div>
+        <div>
+          <div class="cm-label">Yayın &amp; Hazırlayan</div>
+          <div class="cm-val-sans">Oğuz Damgası (${escHtml(meta.channel)})</div>
+        </div>
+      </div>
+      <div>${sealSvg}</div>
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================================== -->
+<!-- PAGE 2: EXECUTIVE SUMMARY & HONEST METHODOLOGY NOTE                    -->
+<!-- ====================================================================== -->
+<section class="page">
+  ${pageHeader('BÖLÜM 01 · YÖNETİCİ ÖZETİ & METODOLOJİ', 2)}
+
+  <div class="sec-num">BÖLÜM 01</div>
+  <h1 class="page-title">Yönetici Özeti ve Bilimsel Metodoloji</h1>
+  <p class="page-lead">
+    Bu 10 sayfalık kişiselleştirilmiş araştırma dosyası, <strong>${escHtml(input.surname)}</strong> soyadının Türk dilbilimi ve <strong>1934 Soyadı Kanunu (2525 Sayılı Kanun)</strong> çerçevesindeki yapısını, <strong>${escHtml(input.locationLabel)}</strong> hattının Osmanlı idari ve nüfus arşivlerindeki yerini ve resmî kayıtlara (<em>e-Devlet</em> ve <em>Devlet Arşivleri Başkanlığı</em>) adım adım nasıl ulaşacağınızı bir araya getirir.
+  </p>
+
+  <div class="stat-row">
+    <div class="stat-card">
+      <div class="stat-k">İncelenen Soyadı</div>
+      <div class="stat-v">${escHtml(input.surnameUpper)}</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-k">Osmanlı Vilayet / Sancak</div>
+      <div class="stat-v">${escHtml(vilayetName)}</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-k">Öncelikli Arşiv Fonu</div>
+      <div class="stat-v">e-Devlet + BOA NFS.d</div>
+    </div>
+  </div>
+
+  <div class="card-white">
+    <h2 class="h2-serif">Dosyanın 3 Temel Bulgusu (${escHtml(input.surname)} · ${escHtml(region.name)})</h2>
+    <p class="body-sm"><strong>1. Dilbilimsel &amp; 1934 Çerçevesi:</strong> ${escHtml(morphology.primaryOriginSummary)}</p>
+    <p class="body-sm"><strong>2. Bölgesel Osmanlı İdari Dokusu:</strong> ${escHtml(region.name)} (${escHtml(region.plate)}), Osmanlı döneminde <strong>${escHtml(region.ottomanAdmin)}</strong> yapısı altında kayıt altına alınmıştır. ${escHtml(region.nufus1831)}</p>
+    <p class="body-sm" style="margin-bottom:0;"><strong>3. Aile İzleği &amp; Saha Stratejisi:</strong> ${escHtml(familyInsights[0].insight)}</p>
+  </div>
+
+  <div class="card-dark">
+    <h3>Bilimsel Dürüstlük ve Metodoloji Bildirimi (Önemli Uyarı)</h3>
+    <p>
+      Bu dosya bir <strong>tarihsel, dilbilimsel (onomastik) ve arşiv araştırması rehberidir</strong>. Hiçbir özel kişisel nüfus veritabanına veya T.C. Kimlik numarasına erişmez; <strong>kurgusal ata ismi, uydurma boy şeceresi veya doğrulanmamış soy bağı iddiası üretmez</strong>. Türkiye’de bireysel ve hukuken geçerli soy bağı yalnızca <em>Nüfus ve Vatandaşlık İşleri Genel Müdürlüğü (e-Devlet Alt-Üst Soy Bilgisi)</em> ile <em>T.C. Cumhurbaşkanlığı Devlet Arşivleri Başkanlığı (BOA)</em> belgelerinin çapraz doğrulanmasıyla kanıtlanır. Bu dosyanın amacı, o resmî belgeleri hatasız okuyabilmeniz için size doğru tarihsel bağlamı, eski yer adlarını ve arama anahtarlarını sunmaktır.
+    </p>
+  </div>
+
+  <div class="card-parchment">
+    <h3 class="h3-serif" style="margin-bottom: 2.5mm;">Dosya İçindekiler (10 Sayfa)</h3>
+    <div class="toc-grid">
+      <div class="toc-item"><span>Kapak &amp; Arşiv Künyesi</span><span class="toc-pg">01</span></div>
+      <div class="toc-item"><span>Bölgesel Dosya II: 1831 Nüfus &amp; Göçler</span><span class="toc-pg">06</span></div>
+      <div class="toc-item"><span>Yönetici Özeti &amp; Metodoloji</span><span class="toc-pg">02</span></div>
+      <div class="toc-item"><span>Resmî Rehber I: e-Devlet &amp; Takvim Çevirisi</span><span class="toc-pg">07</span></div>
+      <div class="toc-item"><span>Soyadı Morfolojisi &amp; Kök Analizi</span><span class="toc-pg">03</span></div>
+      <div class="toc-item"><span>Resmî Rehber II: Devlet Arşivleri (BOA)</span><span class="toc-pg">08</span></div>
+      <div class="toc-item"><span>1934 Soyadı Kanunu &amp; Aile Notu İzleği</span><span class="toc-pg">04</span></div>
+      <div class="toc-item"><span>Yazdırılabilir 4 Kuşaklık Çalışma Tablosu</span><span class="toc-pg">09</span></div>
+      <div class="toc-item"><span>Bölgesel Dosya I: Vilayet &amp; 1530 Tahrir</span><span class="toc-pg">05</span></div>
+      <div class="toc-item"><span>Doğrulanmış Resmî Arşiv Dizini &amp; Künye</span><span class="toc-pg">10</span></div>
+    </div>
+  </div>
+
+  ${pageFooter(2)}
+</section>
+
+<!-- ====================================================================== -->
+<!-- PAGE 3: SURNAME MORPHOLOGY & ROOT BREAKDOWN                            -->
+<!-- ====================================================================== -->
+<section class="page">
+  ${pageHeader('BÖLÜM 02 · SOYADI MORFOLOJİSİ & KÖK ANALİZİ', 3)}
+
+  <div class="sec-num">BÖLÜM 02 · DİLBİLİMSEL İNCELEME</div>
+  <h1 class="page-title">“${escHtml(input.surnameUpper)}” Soyadının Morfolojik ve Etimolojik Anatomisi</h1>
+  <p class="page-lead">
+    Türkçe soyadları; kök sözcük, yapım/küçültme eki, bölgesel ağız telaffuzu ve 1934 tescil bağlamı olmak üzere dört katmanda okunmalıdır. Aşağıda <strong>${escHtml(input.surname)}</strong> soyadının yapısal çözümü yer almaktadır.
+  </p>
+
+  <div class="morph-box">
+    <div class="morph-part">
+      <div class="morph-word">${escHtml(morphology.stemPart)}</div>
+      <div class="morph-sub">Ana Gövde / Kök Katmanı</div>
+    </div>
+    ${morphology.suffixPart ? `
+      <div class="morph-plus">+</div>
+      <div class="morph-part morph-part-suffix">
+        <div class="morph-word">${escHtml(morphology.suffixPart)}</div>
+        <div class="morph-sub">Yapım / Nitelik / Ağız Eki</div>
+      </div>
+    ` : `
+      <div class="morph-plus">→</div>
+      <div class="morph-part morph-part-suffix">
+        <div class="morph-word" style="font-size:13pt; padding: 2mm 0;">BÜTÜN KÖK</div>
+        <div class="morph-sub">Yalın veya Kalıplaşmış Biçim</div>
+      </div>
+    `}
+  </div>
+
+  <h2 class="h2-serif" style="margin-bottom: 2.2mm;">Tespit Edilen Kök ve Anlam Katmanları</h2>
+  ${rootCardsHtml}
+
+  ${morphology.matchedSuffix ? `
+  <div class="card-white compact-card">
+    <div class="card-kicker">SON EK / YAPIM EKİ ANALİZİ</div>
+    <div class="card-title-sm" style="font-size: 10.2pt;">${escHtml(morphology.matchedSuffix.label)} — ${escHtml(morphology.matchedSuffix.category)}</div>
+    <p class="body-xs" style="margin-bottom: 0;">${escHtml(morphology.matchedSuffix.explanation)}</p>
+  </div>
+  ` : ''}
+
+  <div class="card-white compact-card" style="margin-bottom: 0 !important;">
+    <h3 class="h3-serif" style="font-size: 10.2pt; margin-bottom: 1.2mm;">Ses Bilgisi (Fonoloji) ve Anadolu Ağız İzi</h3>
+    <p class="body-xs" style="margin-bottom: 1.4mm;">${escHtml(morphology.phonologyNote)}</p>
+    <p class="body-xs" style="margin-bottom: 0;">
+      <strong>Arşiv Araştırması İçin Kritik Not:</strong> Osmanlıca yazımda bazı sesli harfler (<em>e/i, o/ö/u/ü</em>) ve <em>p/b, ç/c</em> ünsüzleri kâtibin kalemine göre farklı okunabilir. 1934 öncesi belgelerde ve TDK Derleme Sözlüğü’nde <strong>${escHtml(input.surname)}</strong> kelimesinin yerel ağız varyantlarını birlikte taramak isabet oranını belirgin biçimde artırır.
+    </p>
+  </div>
+
+  ${pageFooter(3)}
+</section>
+
+<!-- ====================================================================== -->
+<!-- PAGE 4: 1934 SOYADI KANUNU & FAMILY NOTE CONTEXT                       -->
+<!-- ====================================================================== -->
+<section class="page">
+  ${pageHeader('BÖLÜM 03 · 1934 SOYADI KANUNU & AİLE İZLEĞİ', 4)}
+
+  <div class="sec-num">BÖLÜM 03 · 2525 SAYILI KANUN</div>
+  <h1 class="page-title">1934 Soyadı Kanunu Sınıflandırması ve Aile Bağlamı</h1>
+  <p class="page-lead" style="margin-bottom: 3.2mm; font-size: 9pt;">
+    Türkiye Cumhuriyeti’nde bugün kullanılan soyadlarının neredeyse tamamı 1934–1936 yılları arasında yürürlüğe giren yasal çerçevede tescil edilmiştir. Soyadının hangi mekanizmayla seçildiği veya verildiği, 1934 öncesi kayıtlara köprü kurmanın anahtarıdır.
+  </p>
+
+  <div class="card-white compact-card">
+    <h2 class="h2-serif" style="margin-bottom: 2mm; font-size: 11.4pt;">2525 Sayılı Soyadı Kanunu Kronolojisi</h2>
+    <div class="tl-row" style="margin-bottom: 1.8mm;">
+      <div class="tl-date">21 Haz 1934</div>
+      <div class="tl-body" style="font-size: 8.2pt;"><strong>2525 Sayılı Kanunun Kabulü:</strong> Her Türk vatandaşının öz adından başka bir soyadı taşıması zorunlu kılındı; rütbe, memuriyet, aşiret ve yabancı ırk/millet adları yasaklandı.</div>
+    </div>
+    <div class="tl-row" style="margin-bottom: 1.8mm;">
+      <div class="tl-date">24 Ara 1934</div>
+      <div class="tl-body" style="font-size: 8.2pt;"><strong>Soyadı Nizamnamesi:</strong> Soyadlarının Türkçe köklerden seçilmesi, eski unvanların (Paşa, Bey, Efendi, Ağa, Hacı, Molla) resmî sıfat olarak kaldırılması kararlaştırıldı.</div>
+    </div>
+    <div class="tl-row" style="margin-bottom:0;">
+      <div class="tl-date">2 Oca 1935</div>
+      <div class="tl-body" style="font-size: 8.2pt;"><strong>Yürürlük ve Tescil Süreci (1935–1937):</strong> Muhtarlar, nüfus memurları ve askerdeki yurttaşlar için askerlik şubeleri üzerinden milyonlarca aileye yeni soyadları kaydedildi.</div>
+    </div>
+  </div>
+
+  <div class="card-parchment compact-card">
+    <div class="card-kicker">“${escHtml(input.surnameUpper)}” SOYADININ 1934 SINIFI</div>
+    <div class="card-title-sm" style="font-size: 10.2pt;">${escHtml(morphology.law1934Category)}</div>
+    <p class="body-xs" style="margin-bottom: 0;">${escHtml(morphology.morphologyDetail)}</p>
+  </div>
+
+  <h2 class="h2-serif" style="margin-bottom: 2mm; font-size: 11.4pt;">Sizin Aile Notunuza Özel Arşiv Yorumu</h2>
+  ${familyInsightBlocksHtml}
+
+  <div class="gold-note-inline compact-note">
+    <strong>Tarihsel Gerçek — Kardeş Soyadı Ayrışması:</strong> 1935’te askerde olan, başka şehre giden veya ayrı hane açan kardeşlerin kütüklere farklı soyadlarıyla yazılması Türkiye genelinde çok yaygındır. 1934 öncesinde soyadını değil, <strong>baba adı + dede lakabı + köy/hane numarasını</strong> esas alın.
+  </div>
+
+  ${pageFooter(4)}
+</section>
+
+<!-- ====================================================================== -->
+<!-- PAGE 5: REGIONAL DOSSIER I — OTTOMAN ADMIN & 1530 TAHRIR               -->
+<!-- ====================================================================== -->
+<section class="page">
+  ${pageHeader(`BÖLÜM 04 · ${input.provinceUpper} TARİHSEL DOSYASI (I)`, 5)}
+
+  <div class="sec-num">BÖLÜM 04 · BÖLGESEL ARŞİV HARİTASI</div>
+  <h1 class="page-title">${escHtml(region.name)} (${escHtml(region.plate)}): Osmanlı İdari Yapısı ve 1530 Tahrir</h1>
+  <p class="page-lead">
+    Arşiv belgelerinde bugünkü il sınırları değil, Osmanlı döneminin <strong>Eyalet → Vilayet → Sancak (Liva) → Kaza → Karye (Köy)</strong> hiyerarşisi geçerlidir. Aşağıda <strong>${escHtml(input.locationLabel)}</strong> için tarihsel idari omurga yer almaktadır.
+  </p>
+
+  <div style="margin-bottom: 4.5mm;">
+    ${hierarchySvg}
+  </div>
+
+  <div class="card-white">
+    <h2 class="h2-serif">1530 Muhâsebe-i Vilâyet Tahrir Defterleri Durumu</h2>
+    <p class="body-sm"><strong>Kayıt Kapsamı:</strong> ${escHtml(region.tahrir1530)}</p>
+    <p class="body-sm" style="margin-bottom: 0;">
+      <strong>Tahrir Defteri Nedir?</strong> Kanuni Sultan Süleyman döneminde (özellikle Hicrî 937 / Miladî 1530 civarı) tüm vergi mükellefi köyleri, mezraları, tarım gelirlerini ve yerleşik cemaatleri kayıt altına alan özet (icmal) ve ayrıntılı (mufassal) arazi-nüfus sayımlarıdır. 1530 defterlerinden bireysel bir 21. yüzyıl ailesine kesintisiz soy bağı çizilemez; ancak <strong>köyünüzün 16. yüzyıldaki varlığını, eski adını ve bölgedeki ilk yerleşim dokusunu</strong> bilimsel olarak doğrulamanızı sağlar.
+    </p>
+  </div>
+
+  <div class="card-parchment" style="margin-bottom: 4.5mm;">
+    <h2 class="h2-serif">${escHtml(region.name)} Tarihsel Yerleşim ve Göç Katmanları</h2>
+    <p class="body-sm" style="margin-bottom: 2.5mm;">${escHtml(region.migrationLayers)}</p>
+    <div class="gold-note-inline">
+      <strong>Önemli Tarihçilik İlkesi:</strong> Anadolu’nun her vilayeti yüzyıllar içinde birden fazla Oğuz/Türkmen boyu, yerleşik Anadolu köyü ve 19. yüzyıl muhaceret dalgasının katmanlaşmasıyla oluşmuştur. Bölgesel tarih bilgisi ailenizin yaşadığı <em>ortak coğrafi ve kültürel zemini</em> gösterir; kesin hane geçmişi ise köy/kaza bazlı nüfus defteriyle teyit edilir.
+    </div>
+  </div>
+
+  <div class="two-col">
+    <div class="card-white" style="margin-bottom:0;">
+      <div class="card-kicker">İDARİ BAĞLILIK DEĞİŞİKLİKLERİ</div>
+      <div class="card-title-sm">Eski Vilayet / Sancak Sınırları</div>
+      <p class="body-sm" style="margin-bottom:0;">19. yüzyıl sonu ve Cumhuriyet’in ilk yıllarında pek çok kaza komşu sancaklara bağlanmış veya yeni ilçe olmuştur. ${escHtml(region.name)} için <strong>${escHtml(region.ottomanAdmin)}</strong> başlığı altındaki tüm komşu kaza fihristlerini taramak gerekir.</p>
+    </div>
+    <div class="card-white" style="margin-bottom:0;">
+      <div class="card-kicker">YER ADI (TOPONİMİ) İPUCU</div>
+      <div class="card-title-sm">Köy Adı Değişimi Kontrolü</div>
+      <p class="body-sm" style="margin-bottom:0;">${input.district ? `<strong>${escHtml(input.district)}</strong> çevresindeki` : `<strong>${escHtml(region.name)}</strong> genelindeki`} birçok köyün adı 1950–1980 arasında Türkçeleştirilmiş veya değiştirilmiştir. 1530 ve 1831 defterlerinde daima köyün 1928 öncesi <em>karye</em> adıyla arama yapılmalıdır.</p>
+    </div>
+  </div>
+
+  ${pageFooter(5)}
+</section>
+
+<!-- ====================================================================== -->
+<!-- PAGE 6: REGIONAL DOSSIER II — 1831 NUFUS & FIELD ANGLES                -->
+<!-- ====================================================================== -->
+<section class="page">
+  ${pageHeader(`BÖLÜM 05 · ${input.provinceUpper} TARİHSEL DOSYASI (II)`, 6)}
+
+  <div class="sec-num">BÖLÜM 05 · 1831–1914 NÜFUS KAYITLARI</div>
+  <h1 class="page-title">1831 / 1835 İlk Modern Nüfus Sayımı ve ${escHtml(region.name)} Saha Notları</h1>
+  <p class="page-lead">
+    II. Mahmud döneminde (1831–1835) askerlik ve vergi reformu amacıyla yapılan ilk modern Osmanlı nüfus sayımı, bugünkü e-Devlet kayıtlarının bir kuşak öncesine inebilmek için en kıymetli arşiv köprüsüdür.
+  </p>
+
+  <div class="card-white">
+    <h2 class="h2-serif">${escHtml(region.name)} İçin 1831 / 1835 Nüfus Defteri (NFS.d) Durumu</h2>
+    <p class="body-sm">${escHtml(region.nufus1831)}</p>
+    <p class="body-sm" style="margin-bottom:0;">
+      <strong>Defterlerde Ne Yazar?</strong> 1831 ve 1835 nüfus defterlerinde (<em>Cerîde-i Nüfus</em>) her hane numara sırasıyla yazılır; hane reisinin adı, baba adı, sülale lakabı (<em>...oğlu</em> veya meslek/fiziksel sıfat), yaşı, sakal/bıyık eşkâli (<em>karasakallı, ter bıyıklı, şâbb-ı emred</em>) ve hanedeki erkek çocukların yaşları tek tek kaydedilir. 1881–1893 sayımından itibaren kadın nüfus da kütüklere dâhil edilmiştir.
+    </p>
+  </div>
+
+  <div class="card-dark">
+    <h3>${escHtml(region.name)} İçin Özel Arşiv Tarama Stratejisi</h3>
+    <p>${escHtml(region.archiveTip)}</p>
+  </div>
+
+  <table class="arch-table">
+    <thead>
+      <tr>
+        <th style="width: 24%;">Tarihsel Dönem</th>
+        <th style="width: 34%;">Temel Belge / Fon Türü</th>
+        <th style="width: 42%;">Bu Dönemden Ne Öğrenebilirsiniz?</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>1530 – 1595</strong></td>
+        <td>Tapu Tahrir Defterleri (BOA TT.d)</td>
+        <td>Köyün 16. yüzyıldaki eski adı, hane sayısı, vergi kalemleri ve bağlı bulunduğu nahiye/kaza.</td>
+      </tr>
+      <tr>
+        <td><strong>1831 – 1838</strong></td>
+        <td>İlk Modern Nüfus Defterleri (NFS.d)</td>
+        <td>1800’lerin başındaki hane reisleri, yaşları, fiziksel eşkâlleri ve 1934 öncesi eski aile lakapları.</td>
+      </tr>
+      <tr>
+        <td><strong>1840 – 1845</strong></td>
+        <td>Temettüat Defterleri (ML.VRD.TMT.d)</td>
+        <td>Hane bazında meslek, tarla/bağ dönümü, büyükbaş/küçükbaş hayvan sayısı ve yıllık gelir-vergi kaydı.</td>
+      </tr>
+      <tr>
+        <td><strong>1881 – 1914</strong></td>
+        <td>Esas Nüfus Kütükleri &amp; Salnameler</td>
+        <td>Bugünkü e-Devlet Alt-Üst Soy verisinin doğrudan dayandığı ilk modern kütük defterleri (kadın ve erkek nüfus dâhil).</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="card-parchment">
+    <h3 class="h3-serif">Hedef Saha Notu: ${escHtml(input.locationLabel)}</h3>
+    <p class="body-sm" style="margin-bottom:0;">
+      ${input.district
+        ? `Arama yaparken yalnızca <strong>${escHtml(region.name)}</strong> merkezini değil, <strong>${escHtml(input.district)}</strong> kazasının 19. yüzyılda hangi üst sancağa veya nahiyeye bağlı olduğunu da doğrulayın. Küçük köyler (karyeler) 1831–1845 defterlerinde bağlı oldukları nahiye başlığı altında listelenir.`
+        : `Arama yaparken il merkezinin yanında ailenizin kütüğünün kayıtlı olduğu ilçe (kaza) ve köy (karye) adını mutlaka e-Devlet’ten teyit edin; Osmanlı defterleri köy/mahalle bazlı düzenlenmiştir.`}
+      ${input.familyNote ? ` Aile notunuzdaki <em>“${escHtml(input.familyNote)}”</em> ayrıntısı, özellikle yerel köy adı eşleştirmesi ve askerlik/muhaceret kayıtları açısından birincil ipucunuzdur.` : ''}
+    </p>
+  </div>
+
+  ${pageFooter(6)}
+</section>
+
+<!-- ====================================================================== -->
+<!-- PAGE 7: OFFICIAL RESEARCH GUIDE I — E-DEVLET & CALENDARS               -->
+<!-- ====================================================================== -->
+<section class="page">
+  ${pageHeader('BÖLÜM 06 · RESMÎ ARAŞTIRMA REHBERİ (I — E-DEVLET)', 7)}
+
+  <div class="sec-num">BÖLÜM 06 · ADIM ADIM UYGULAMA</div>
+  <h1 class="page-title">e-Devlet Alt-Üst Soy Belgesini Profesyonel Gibi Okuma Rehberi</h1>
+  <p class="page-lead">
+    Her ciddi soy araştırması <strong>turkiye.gov.tr</strong> üzerinden alınan resmî <em>Alt-Üst Soy Bilgisi Belgesi</em> ile başlar. Çoğu araştırmacı yalnızca isimlere bakar; oysa 1831 Osmanlı arşivine giden asıl şifre sütunlardaki <strong>Cilt, Hane ve Doğum Tarihi</strong> ayrıntılarındadır.
+  </p>
+
+  <div class="step-box">
+    <div class="step-num">1</div>
+    <div class="step-content">
+      <strong>e-Devlet Kapısına Giriş ve Hizmet Seçimi</strong>
+      <span><strong>turkiye.gov.tr</strong> adresine giriş yapın → Arama çubuğuna <em>“Alt-Üst Soy Bilgisi Sorgulama”</em> (Nüfus ve Vatandaşlık İşleri Genel Müdürlüğü) yazın ve PDF belgesini indirin.</span>
+    </div>
+  </div>
+  <div class="step-box">
+    <div class="step-num">2</div>
+    <div class="step-content">
+      <strong>En Eski Kuşağın “İl / İlçe / Mahalle-Köy” ve “Cilt – Aile Sıra No” Bilgisini Çıkarın</strong>
+      <span>Belgenin en üst/eski satırlarında (genellikle 1840–1885 doğumlu büyük dede ve nineler) yazan <strong>Cilt No</strong> ve <strong>Aile Sıra No (Hane No)</strong>, 1904/1905 Osmanlı esas kütüğündeki köy defter sırasının devamıdır.</span>
+    </div>
+  </div>
+  <div class="step-box">
+    <div class="step-num">3</div>
+    <div class="step-content">
+      <strong>Anne ve Baba Taraflarının İlk Doğum Yerlerini Karşılaştırın</strong>
+      <span>Bir köyde aynı <em>Aile Sıra No</em> çevresindeki haneler çoğu zaman akrabadır. Eğer doğum yeri “Selanik, Batum, Kars, Girit, Prizren” gibi farklı bir yer görünüyorsa, muhacir kayıtlarına geçiş noktanız orasıdır.</span>
+    </div>
+  </div>
+  <div class="step-box">
+    <div class="step-num">4</div>
+    <div class="step-content">
+      <strong>“01.07.18XX” Doğum Tarihlerinin Anlamını Doğru Okuyun</strong>
+      <span>e-Devlet’te gün ve ayı bilinmeyen 19. yüzyıl kayıtları sistem tarafından otomatik olarak <strong>01 Temmuz (01.07)</strong> atanır. Bu bir hata değil, eski Osmanlı defterinde yalnızca doğum yılının (Rûmî veya Hicrî) yazılı olduğunun göstergesidir.</span>
+    </div>
+  </div>
+
+  <h2 class="h2-serif" style="margin-top: 4mm;">Rûmî ve Hicrî Tarihleri Miladî Takvime Çevirme Kılavuzu</h2>
+  <p class="body-sm">
+    Osmanlı nüfus kayıtlarında 1840 sonrası çoğunlukla <strong>Rûmî Takvim</strong>, daha eski tahrir ve şer’iyye sicillerinde ise <strong>Hicrî Takvim</strong> kullanılır. Rûmî yılı Miladî yıla çevirmek için kural basittir: <strong>Rûmî Yıl + 584 = Miladî Yıl</strong> (Ocak–Şubat ayları için +585).
+  </p>
+
+  <table class="arch-table">
+    <thead>
+      <tr>
+        <th>Osmanlı Tarihsel Olayı</th>
+        <th>Rûmî Yıl</th>
+        <th>Hicrî Yıl</th>
+        <th>Miladî Karşılığı</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>İlk Modern Osmanlı Nüfus Sayımı</td>
+        <td>1247</td>
+        <td>1246–1247</td>
+        <td><strong>1831</strong></td>
+      </tr>
+      <tr>
+        <td>Temettüat (Gelir/Meslek) Sayımları</td>
+        <td>1260–1261</td>
+        <td>1260–1261</td>
+        <td><strong>1844–1845</strong></td>
+      </tr>
+      <tr>
+        <td>93 Harbi (Osmanlı-Rus Savaşı)</td>
+        <td>1293–1294</td>
+        <td>1294–1295</td>
+        <td><strong>1877–1878</strong></td>
+      </tr>
+      <tr>
+        <td>Genel Osmanlı Nüfus Kütüğü (Esas Sayım)</td>
+        <td>1320–1321</td>
+        <td>1322–1323</td>
+        <td><strong>1904–1905</strong></td>
+      </tr>
+      <tr>
+        <td>I. Dünya Savaşı Seferberliği</td>
+        <td>1330–1334</td>
+        <td>1332–1336</td>
+        <td><strong>1914–1918</strong></td>
+      </tr>
+    </tbody>
+  </table>
+
+  ${pageFooter(7)}
+</section>
+
+<!-- ====================================================================== -->
+<!-- PAGE 8: OFFICIAL RESEARCH GUIDE II — BOA & MISSING PRE-1880s RECORDS   -->
+<!-- ====================================================================== -->
+<section class="page">
+  ${pageHeader('BÖLÜM 07 · RESMÎ ARAŞTIRMA REHBERİ (II — DEVLET ARŞİVLERİ)', 8)}
+
+  <div class="sec-num">BÖLÜM 07 · OSMANLI ARŞİVİ (BOA)</div>
+  <h1 class="page-title">Devlet Arşivleri Başkanlığı (BOA) Arama Kılavuzu</h1>
+  <p class="page-lead">
+    e-Devlet belgenizdeki en eski dede adıyla <strong>1831–1845</strong> kuşağına inmek için <strong>katalog.devletarsivleri.gov.tr</strong> (e-Devlet şifresiyle ücretsiz erişim) üzerinden doğru fon ve yer adıyla tarama yapmalısınız.
+  </p>
+
+  <div class="card-parchment" style="margin-bottom: 4.5mm;">
+    <div class="card-kicker">${escHtml(input.locationUpper)} İÇİN HAZIR BOA ARAMA ANAHTAR KELİMELERİ</div>
+    <p class="body-sm" style="margin-bottom: 1.5mm;">Devlet Arşivleri katalog arama kutusunda aşağıdaki terimleri sırayla deneyin (gerekirse köyünüzün 1928 öncesi eski adını ekleyin):</p>
+    <div class="kw-wrap">${boaPillsHtml}</div>
+  </div>
+
+  <table class="arch-table">
+    <thead>
+      <tr>
+        <th style="width: 21%;">BOA Fon Kodu</th>
+        <th style="width: 29%;">Fonun Adı</th>
+        <th style="width: 50%;">Ne Zaman ve Nasıl Kullanılır?</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>NFS.d</strong></td>
+        <td>Nüfus Defterleri</td>
+        <td>1831–1860 arası köy/mahalle erkek nüfus kayıtları. En eski dedenizin baba adını ve sülale lakabını bulmak için birincil kaynaktır.</td>
+      </tr>
+      <tr>
+        <td><strong>ML.VRD.TMT.d</strong></td>
+        <td>Temettüat Defterleri</td>
+        <td>1844–1845 gelir ve emlak sayımı. Dedenizin mesleğini, ekili toprağını ve hane varlığını gösterir.</td>
+      </tr>
+      <tr>
+        <td><strong>TT.d</strong></td>
+        <td>Tapu Tahrir Defterleri</td>
+        <td>15.–16. yüzyıl (1530 dâhil) köy ve cemaat vergi kayıtları. Köyün tarihî sürekliliğini doğrulamak için kullanılır.</td>
+      </tr>
+      <tr>
+        <td><strong>A.MKT / DH.MKT</strong></td>
+        <td>Sadaret / Dahiliye Mektubî</td>
+        <td>19. yüzyıl muhacir iskânı, arazi ihtilafı, askerlik ve köy dilekçeleri (özellikle göçmen ailelerde çok etkilidir).</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="card-white">
+    <h2 class="h2-serif">1880 Öncesi Kayıt Çıkmıyorsa Ne Yapılmalı? (4 Kanıtlanmış Çözüm)</h2>
+    <p class="body-sm"><strong>1. Eski Köy Adını Doğrulayın:</strong> ${escHtml(input.district || region.name)} bölgesinde köy adları değişmiş olabilir. <em>nisanyanyeradlari.com</em> üzerinden 1928 öncesi karye adını bulup BOA’da o adla tekrar arayın.</p>
+    <p class="body-sm"><strong>2. Şer’iyye Sicillerine (Kadı Defterleri) Bakın:</strong> Nüfus defteri kayıp veya yanmış kazalarda tereke (miras), nikâh ve mülk satış kayıtları İSAM (<em>isamveri.org</em>) ve Devlet Arşivleri şer’iyye sicillerinde korunmuş olabilir.</p>
+    <p class="body-sm"><strong>3. Askerlik / Şehit-Gazi Kayıtlarını Çapraz Kontrol Edin:</strong> 1877–1922 arası cephede şehit veya gazi olmuş bir aile büyüğü varsa, MSB Arşivi’ndeki künye defterinde baba adı, lakap ve köy adı açıkça yazar.</p>
+    <p class="body-sm" style="margin-bottom:0;"><strong>4. Nüfus Müdürlüğünden “Vukuatlı / Eski Kütük İnceleme” İsteyin:</strong> Dijital sisteme eksik aktarılan (özellikle 1915–1920 işgal/yangın görmüş doğu ve batı kazalarındaki) kütüklerde bizzat ilgili İlçe Nüfus Müdürlüğü’nden ıslak arşiv kütüğü incelemesi talep edilebilir.</p>
+  </div>
+
+  ${pageFooter(8)}
+</section>
+
+<!-- ====================================================================== -->
+<!-- PAGE 9: PRINTABLE 4-GENERATION FAMILY ARCHIVE WORKSHEET                -->
+<!-- ====================================================================== -->
+<section class="page">
+  ${pageHeader('BÖLÜM 08 · YAZDIRILABİLİR 4 KUŞAKLIK AİLE ARŞİV TABLOSU', 9)}
+
+  <div class="sec-num">BÖLÜM 08 · ÇALIŞMA FORMU (YAZDIRILABİLİR)</div>
+  <h1 class="page-title">${escHtml(input.surnameUpper)} Ailesi · 4 Kuşaklık Arşiv Çalışma Tablosu</h1>
+  <p class="page-lead" style="margin-bottom: 3.5mm;">
+    Bu sayfayı yazdırarak e-Devlet Alt-Üst Soy Belgesi’nden, aile büyüklerinin sözlü anlatılarından ve BOA defterlerinden ulaştığınız kesin verileri düzenli biçimde kayıt altına alabilirsiniz.
+  </p>
+
+  <table class="ws-table">
+    <thead>
+      <tr>
+        <th style="width: 17%;">Kuşak / Yakınlık</th>
+        <th style="width: 21%;">Adı &amp; Eski Lakabı</th>
+        <th style="width: 15%;">Doğum Yılı<br>(Rûmî / Miladî)</th>
+        <th style="width: 18%;">Doğum Yeri<br>(Köy / Kaza)</th>
+        <th style="width: 14%;">Cilt · Hane<br>BSN</th>
+        <th style="width: 15%;">Belge / Not</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="ws-gen">1. Kuşak</span><span class="ws-sub">Araştırmacı / Kardeşler</span></td>
+        <td></td><td></td><td>${escHtml(input.locationLabel)}</td><td></td><td></td>
+      </tr>
+      <tr>
+        <td><span class="ws-gen">2. Kuşak (Baba)</span><span class="ws-sub">Baba Adı &amp; Soyadı</span></td>
+        <td></td><td></td><td></td><td></td><td></td>
+      </tr>
+      <tr>
+        <td><span class="ws-gen">2. Kuşak (Anne)</span><span class="ws-sub">Anne Adı &amp; Kızlık Soyadı</span></td>
+        <td></td><td></td><td></td><td></td><td></td>
+      </tr>
+      <tr>
+        <td><span class="ws-gen">3. Kuşak (Baba Dede)</span><span class="ws-sub">1934 Soyadı Tescil Kuşağı</span></td>
+        <td></td><td></td><td></td><td></td><td></td>
+      </tr>
+      <tr>
+        <td><span class="ws-gen">3. Kuşak (Baba Nine)</span><span class="ws-sub">Kızlık Lakabı / Köyü</span></td>
+        <td></td><td></td><td></td><td></td><td></td>
+      </tr>
+      <tr>
+        <td><span class="ws-gen">3. Kuşak (Anne Dede)</span><span class="ws-sub">Anne Tarafı Kök Kuşağı</span></td>
+        <td></td><td></td><td></td><td></td><td></td>
+      </tr>
+      <tr>
+        <td><span class="ws-gen">4. Kuşak (Büyük Dede)</span><span class="ws-sub">1850–1895 Osmanlı Kütüğü</span></td>
+        <td></td><td></td><td></td><td></td><td></td>
+      </tr>
+      <tr>
+        <td><span class="ws-gen">4. Kuşak (1831 Köprüsü)</span><span class="ws-sub">BOA NFS.d / Temettüat Hedefi</span></td>
+        <td></td><td></td><td></td><td></td><td></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="notes-box">
+    <div class="card-kicker" style="margin-bottom: 1mm;">AİLE BÜYÜKLERİNDEN SÖZLÜ TARİH, ESKİ LAKAP VE MEZAR TAŞI NOTLARI</div>
+    <div class="notes-line" style="font-size:8pt; color:#5D5548; padding-top:1mm;">${input.familyNote ? `Başlangıç Notu: ${escHtml(input.familyNote)}` : ''}</div>
+    <div class="notes-line"></div>
+    <div class="notes-line"></div>
+  </div>
+
+  ${pageFooter(9)}
+</section>
+
+<!-- ====================================================================== -->
+<!-- PAGE 10: VERIFIED OFFICIAL ARCHIVE DIRECTORY & COLOPHON                -->
+<!-- ====================================================================== -->
+<section class="page">
+  ${pageHeader('BÖLÜM 09 · RESMÎ ARŞİV DİZİNİ & YASAL KÜNYE', 10)}
+
+  <div class="sec-num">BÖLÜM 09 · DOĞRULANMIŞ KAYNAKLAR</div>
+  <h1 class="page-title">Resmî Arşiv ve Güvenilir Araştırma Dizini</h1>
+  <p class="page-lead">
+    Aşağıdaki tüm bağlantılar Türkiye Cumhuriyeti’nin resmî kurumları veya akademik referans dizinleridir. Üçüncü parti şifre isteyen sahte “soy ağacı” sitelerine asla T.C. Kimlik Numaranızı veya e-Devlet şifrenizi girmeyiniz.
+  </p>
+
+  <table class="arch-table">
+    <thead>
+      <tr>
+        <th style="width: 28%;">Kurum / Portal</th>
+        <th style="width: 31%;">Resmî Adres</th>
+        <th style="width: 41%;">Hangi Kayıt İçin Kullanılır?</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>e-Devlet Kapısı (NVİ)</strong></td>
+        <td><code>turkiye.gov.tr</code></td>
+        <td>Alt-Üst Soy Bilgisi Sorgulama (1800’ler ortasından günümüze resmî nüfus kütüğü).</td>
+      </tr>
+      <tr>
+        <td><strong>Devlet Arşivleri Başkanlığı</strong></td>
+        <td><code>katalog.devletarsivleri.gov.tr</code></td>
+        <td>Osmanlı Arşivi (NFS.d, Temettüat, Tahrir) ve Cumhuriyet Arşivi (Mübadele/İskân) belge taraması.</td>
+      </tr>
+      <tr>
+        <td><strong>TDK Derleme Sözlüğü</strong></td>
+        <td><code>sozluk.gov.tr</code></td>
+        <td>Anadolu ağızlarındaki yerel kelimelerin ve nadir soyadı/lakap köklerinin il-ilçe bazlı anlam taraması.</td>
+      </tr>
+      <tr>
+        <td><strong>Nişanyan Yeradları</strong></td>
+        <td><code>nisanyanyeradlari.com</code></td>
+        <td>Köylerin 1928, 1831 ve 1530 tarihli eski Osmanlıca/yerel adlarının eşleştirilmesi.</td>
+      </tr>
+      <tr>
+        <td><strong>MSB Şehit / Gazi Arşivi</strong></td>
+        <td><code>msb.gov.tr</code></td>
+        <td>Balkan Savaşları, I. Dünya Savaşı ve Millî Mücadele şehit/seferberlik künye sorgulamaları.</td>
+      </tr>
+      <tr>
+        <td><strong>Tapu ve Kadastro Arşivi</strong></td>
+        <td><code>tkgm.gov.tr</code></td>
+        <td>Kuyûd-ı Kadîme (Osmanlı Tapu Tahrir) ve tarihî tapu/arazi kayıt başvuruları.</td>
+      </tr>
+      <tr>
+        <td><strong>İSAM Veri Tabanları</strong></td>
+        <td><code>isamveri.org</code></td>
+        <td>Kadı Sicilleri (Şer’iyye Sicilleri), TDV İslam Ansiklopedisi vilayet maddeleri ve akademik tarih makaleleri.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="card-white" style="margin-top: 4mm;">
+    <h2 class="h2-serif">KVKK / GDPR Gizlilik ve Yasal Çerçeve Bildirimi</h2>
+    <p class="body-sm">
+      <strong>Kişisel Veri Koruma:</strong> Oğuz Arşiv hiçbir aşamada T.C. Kimlik Numarası, doğum tarihi, adres veya e-Devlet şifresi talep etmez. Yalnızca kullanıcının gönüllü olarak girdiği soyadı, il/ilçe ve isteğe bağlı kısa aile notu üzerinden kamuya açık tarihsel ve dilbilimsel bilgi derlenir.
+    </p>
+    <p class="body-sm" style="margin-bottom: 0;">
+      <strong>Akademik &amp; Yasal Sorumluluk:</strong> Bu çalışma yalnızca eğitim, kültür ve aile tarihi araştırmasına rehberlik amacıyla hazırlanmıştır; resmî nüfus belgesi yerine geçmez. Tüm içerik Türkiye Cumhuriyeti mevzuatına, 5816 Sayılı Kanun’a ve tarafsız tarih bilimi ilkelerine tam saygı çerçevesinde üretilmiştir.
+    </p>
+  </div>
+
+  <div class="card-dark" style="margin-top: 5mm; display: flex; justify-content: space-between; align-items: center;">
+    <div style="max-width: 122mm;">
+      <h3 style="margin-bottom: 1.5mm;">OĞUZ DAMGASI · TARİHSEL ARŞİV ATÖLYESİ</h3>
+      <p>
+        Anadolu’nun 1530 tahrirlerinden 1831 nüfus defterlerine ve 1934 Soyadı Kanunu’na uzanan belgesel araştırmalarımız için YouTube kanalımızı takip edin: <strong>youtube.com/@OguzDamgasi</strong>
+      </p>
+      <p style="margin-top: 2mm; font-size: 8pt; color: #D4A548;">
+        Dosya Kodu: ${escHtml(meta.archiveRef)} · Hazırlanma: ${escHtml(meta.generatedDateTr)} · 10 Sayfa A4 Baskıya Hazır
+      </p>
+    </div>
+    <div>${sealSvg}</div>
+  </div>
+
+  ${pageFooter(10)}
+</section>
+
+</body>
+</html>`;
+}
+
+
+function buildPrintableDossierHtml(analysis) {
+  const rawHtml = buildDossierHtml(analysis);
+  const safeFile = (analysis.input.surnameUpper + '_' + analysis.region.name + '_OguzArsiv.html')
+    .replace(/[^A-Za-z0-9ÇĞİÖŞÜçğıöşü_-]+/g, '_');
+  const screenCss = `
+<style id="oguz-viewer-css">
+  @media print {
+    * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+    .dossier-toolbar { display: none !important; }
+    body { background: #FFFFFF !important; padding-top: 0 !important; }
+    .page { margin: 0 !important; box-shadow: none !important; }
+  }
+  @media screen {
+    body {
+      background: #1B212C !important;
+      padding: 78px 14px 48px 14px !important;
+      min-height: 100vh;
+    }
+    .page {
+      margin: 0 auto 22px auto !important;
+      box-shadow: 0 18px 46px rgba(0, 0, 0, 0.45);
+    }
+    .dossier-toolbar {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 9999;
+      background: #0B0F15;
+      border-bottom: 2px solid #D4A548;
+      color: #F7F1E3;
+      padding: 12px 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-family: "Segoe UI", Arial, sans-serif;
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.4);
+    }
+    .dt-info { display: flex; flex-direction: column; gap: 2px; }
+    .dt-title { font-size: 13.5px; font-weight: 700; color: #E5BC67; letter-spacing: 0.4px; }
+    .dt-tip { font-size: 11.5px; color: #C5CEDB; }
+    .dt-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .dt-btn {
+      border: none; cursor: pointer; font-weight: 700; font-size: 13px;
+      padding: 9px 15px; border-radius: 7px; font-family: inherit;
+    }
+    .dt-btn-gold { background: linear-gradient(135deg, #E5BC67, #C99635); color: #0E1218; }
+    .dt-btn-gold:hover { filter: brightness(1.06); }
+    .dt-btn-ghost { background: rgba(255,255,255,0.09); color: #F7F1E3; border: 1px solid rgba(212,165,72,0.45); }
+    .dt-btn-ghost:hover { background: rgba(255,255,255,0.16); }
+  }
+</style>`;
+  const toolbarHtml = `
+<div class="dossier-toolbar" role="region" aria-label="PDF İndirme Çubuğu">
+  <div class="dt-info">
+    <div class="dt-title">✓ 10 SAYFALIK KİŞİSEL ARŞİV DOSYANIZ HAZIR (${escHtml(analysis.input.surnameUpper)})</div>
+    <div class="dt-tip">PDF kaydetmek için düğmeye basın → Yazıcı/Hedef kısmından <strong>"PDF olarak kaydet"</strong> ve <strong>"Arka plan grafikleri"</strong> seçeneğini seçin.</div>
+  </div>
+  <div class="dt-actions">
+    <button type="button" class="dt-btn dt-btn-gold" onclick="window.print()">🖨️ PDF Olarak Kaydet / Yazdır (A4)</button>
+    <button type="button" class="dt-btn dt-btn-ghost" onclick="window.__downloadHtmlCopy()">⬇ Çevrimdışı Kopya (.HTML)</button>
+    <button type="button" class="dt-btn dt-btn-ghost" onclick="window.close()">✕ Kapat</button>
+  </div>
+</div>
+<script>
+window.__downloadHtmlCopy = function () {
+  var clone = document.documentElement.cloneNode(true);
+  var tb = clone.querySelector('.dossier-toolbar');
+  if (tb) tb.remove();
+  var html = '<!DOCTYPE html>' + clone.outerHTML;
+  var blob = new Blob([html], { type: 'text/html;charset=utf-8' });
+  var u = URL.createObjectURL(blob);
+  var a = document.createElement('a');
+  a.href = u;
+  a.download = ${JSON.stringify(safeFile)};
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(function () { URL.revokeObjectURL(u); }, 5000);
+};
+<\/script>`;
+  return rawHtml
+    .replace('</head>', screenCss + '\n</head>')
+    .replace('<body>', '<body>\n' + toolbarHtml);
+}
+
+global.OguzDossier = { buildDossierHtml, buildPrintableDossierHtml };
+})(typeof window !== 'undefined' ? window : globalThis);
+
+
+/* === app.js === */
+(function () {
+  'use strict';
+
+  const cfg = window.OGUZ_CONFIG || {};
+  const db = window.OguzDB;
+  const dossier = window.OguzDossier;
+
+  const STORAGE_FORM_KEY = 'oguz_arsiv_last_form_v1';
+  const STORAGE_UNLOCK_KEY = 'oguz_arsiv_unlocked_v1';
+
+  const form = document.getElementById('archiveForm');
+  const surnameEl = document.getElementById('surname');
+  const provinceEl = document.getElementById('province');
+  const districtEl = document.getElementById('district');
+  const familyNoteEl = document.getElementById('familyNote');
+  const submitBtn = document.getElementById('submitBtn');
+  const formError = document.getElementById('formError');
+
+  const unlockedBanner = document.getElementById('unlockedBanner');
+  const resultSection = document.getElementById('resultSection');
+  const resTitle = document.getElementById('resTitle');
+  const resRef = document.getElementById('resRef');
+  const previewCards = document.getElementById('previewCards');
+  const mockSurname = document.getElementById('mockSurname');
+  const mockLocation = document.getElementById('mockLocation');
+  const mockRef = document.getElementById('mockRef');
+
+  const lockedOfferBlock = document.getElementById('lockedOfferBlock');
+  const unlockedOfferBlock = document.getElementById('unlockedOfferBlock');
+  const checkoutBtn = document.getElementById('checkoutBtn');
+  const openDossierBtn = document.getElementById('openDossierBtn');
+  const demoWrap = document.getElementById('demoWrap');
+  const demoDownloadBtn = document.getElementById('demoDownloadBtn');
+  const demoStatus = document.getElementById('demoStatus');
+
+  const toggleAccessBtn = document.getElementById('toggleAccessBtn');
+  const accessCodePanel = document.getElementById('accessCodePanel');
+  const accessCodeInput = document.getElementById('accessCodeInput');
+  const unlockCodeBtn = document.getElementById('unlockCodeBtn');
+  const accessCodeMsg = document.getElementById('accessCodeMsg');
+
+  let lastAnalysis = null;
+  let lastPayload = null;
+  let isUnlocked = false;
+
+  const urlParams = new URLSearchParams(window.location.search);
+  const forceDemo = urlParams.get('demo') === '1';
+
+  function expectedCode() {
+    return String(cfg.ACCESS_CODE || 'OGUZ2026').trim().toUpperCase();
+  }
+
+  function showError(msg) {
+    formError.textContent = msg;
+    formError.hidden = false;
+  }
+
+  function clearError() {
+    formError.textContent = '';
+    formError.hidden = true;
+  }
+
+  function escapeHtml(str) {
+    return String(str == null ? '' : str)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
+  }
+
+  function saveFormToStorage(payload) {
+    try {
+      localStorage.setItem(STORAGE_FORM_KEY, JSON.stringify(payload));
+    } catch (_) {}
+  }
+
+  function loadFormFromStorage() {
+    try {
+      const raw = localStorage.getItem(STORAGE_FORM_KEY);
+      return raw ? JSON.parse(raw) : null;
+    } catch (_) {
+      return null;
+    }
+  }
+
+  function setUnlocked(state) {
+    isUnlocked = Boolean(state);
+    if (isUnlocked) {
+      try {
+        localStorage.setItem(STORAGE_UNLOCK_KEY, expectedCode());
+      } catch (_) {}
+    }
+    unlockedBanner.hidden = !isUnlocked;
+    lockedOfferBlock.hidden = isUnlocked;
+    unlockedOfferBlock.hidden = !isUnlocked;
+    document.querySelectorAll('[data-lock-pill]').forEach((el) => {
+      el.textContent = isUnlocked ? '✓ AÇILDI' : '🔒 KİLİTLİ';
+      if (isUnlocked) {
+        el.style.background = '#173A28';
+        el.style.color = '#7CF0B0';
+      }
+    });
+  }
+
+  function checkInitialUnlock() {
+    const qsCode = (urlParams.get('acesso') || urlParams.get('access') || urlParams.get('kod') || '').trim().toUpperCase();
+    if (qsCode && qsCode === expectedCode()) {
+      setUnlocked(true);
+      return true;
+    }
+    try {
+      if (localStorage.getItem(STORAGE_UNLOCK_KEY) === expectedCode()) {
+        setUnlocked(true);
+        return true;
+      }
+    } catch (_) {}
+    return false;
+  }
+
+  function openFullDossier(analysis) {
+    if (!analysis || !dossier) return;
+    const html = dossier.buildPrintableDossierHtml(analysis);
+    const win = window.open('', '_blank');
+    if (win) {
+      win.document.open();
+      win.document.write(html);
+      win.document.close();
+      return;
+    }
+    // Fallback if mobile browser blocks popups: open via Blob URL in same tab
+    const blob = new Blob([html], { type: 'text/html;charset=utf-8' });
+    window.location.href = URL.createObjectURL(blob);
+  }
+
+  function renderPreview(analysis, payload) {
+    lastAnalysis = analysis;
+    lastPayload = payload;
+    saveFormToStorage(payload);
+
+    resTitle.textContent = `${analysis.input.surnameUpper} · ${analysis.input.locationUpper} Ön Bulguları`;
+    resRef.textContent = analysis.meta.archiveRef;
+
+    mockSurname.textContent = analysis.input.surnameUpper;
+    mockLocation.textContent = analysis.input.locationUpper;
+    mockRef.textContent = analysis.meta.archiveRef;
+
+    previewCards.innerHTML = (analysis.previewPoints || []).map(pt => `
+      <article class="preview-card">
+        <div class="pc-badge">${escapeHtml(pt.badge)}</div>
+        <h3 class="pc-title">${escapeHtml(pt.title)}</h3>
+        <p class="pc-body">${escapeHtml(pt.body)}</p>
+      </article>
+    `).join('');
+
+    const hotmartUrl = String(cfg.HOTMART_CHECKOUT_URL || '').trim();
+    if (hotmartUrl) {
+      checkoutBtn.href = hotmartUrl;
+      checkoutBtn.onclick = function () {
+        saveFormToStorage(payload);
+      };
+    } else {
+      checkoutBtn.href = '#preview-dossier';
+      checkoutBtn.onclick = function (e) {
+        e.preventDefault();
+        openFullDossier(analysis);
+      };
+    }
+
+    const showDemo = !isUnlocked && Boolean(cfg.DEMO_MODE || forceDemo || !hotmartUrl);
+    demoWrap.hidden = !showDemo;
+    demoStatus.textContent = '';
+
+    resultSection.hidden = false;
+    resultSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  function runAnalysis(payload) {
+    const analysis = db.analyzeSurname(
+      payload.surname,
+      payload.province,
+      payload.district || '',
+      payload.familyNote || ''
+    );
+    renderPreview(analysis, payload);
+  }
+
+  function init() {
+    if (db && Array.isArray(db.PROVINCES)) {
+      const frag = document.createDocumentFragment();
+      for (const p of db.PROVINCES) {
+        const opt = document.createElement('option');
+        opt.value = p.name;
+        opt.textContent = `${p.plate} — ${p.name}`;
+        frag.appendChild(opt);
+      }
+      provinceEl.appendChild(frag);
+    }
+
+    const unlockedNow = checkInitialUnlock();
+
+    const saved = loadFormFromStorage();
+    const qsSurname = urlParams.get('surname') || (saved && saved.surname) || '';
+    const qsProvince = urlParams.get('province') || (saved && saved.province) || '';
+    const qsDistrict = urlParams.get('district') || (saved && saved.district) || '';
+    const qsNote = urlParams.get('familyNote') || (saved && saved.familyNote) || '';
+
+    if (qsSurname) surnameEl.value = qsSurname;
+    if (qsProvince) provinceEl.value = qsProvince;
+    if (qsDistrict) districtEl.value = qsDistrict;
+    if (qsNote) familyNoteEl.value = qsNote;
+
+    if (unlockedNow && qsSurname && qsProvince) {
+      runAnalysis({
+        surname: qsSurname,
+        province: qsProvince,
+        district: qsDistrict,
+        familyNote: qsNote
+      });
+    }
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    clearError();
+
+    const payload = {
+      surname: surnameEl.value.trim(),
+      province: provinceEl.value.trim(),
+      district: districtEl.value.trim(),
+      familyNote: familyNoteEl.value.trim()
+    };
+
+    if (!payload.surname || payload.surname.length < 2) {
+      showError('Lütfen en az 2 harften oluşan geçerli bir soyadı giriniz.');
+      surnameEl.focus();
+      return;
+    }
+    if (!payload.province) {
+      showError('Lütfen 81 ilden kayıtlı ilinizi seçiniz.');
+      provinceEl.focus();
+      return;
+    }
+
+    submitBtn.disabled = true;
+    try {
+      runAnalysis(payload);
+    } catch (err) {
+      showError(err.message || 'Analiz oluşturulurken bir sorun oluştu.');
+    } finally {
+      submitBtn.disabled = false;
+    }
+  });
+
+  openDossierBtn.addEventListener('click', function () {
+    openFullDossier(lastAnalysis);
+  });
+
+  demoDownloadBtn.addEventListener('click', function () {
+    openFullDossier(lastAnalysis);
+  });
+
+  toggleAccessBtn.addEventListener('click', function () {
+    accessCodePanel.hidden = !accessCodePanel.hidden;
+    if (!accessCodePanel.hidden) accessCodeInput.focus();
+  });
+
+  unlockCodeBtn.addEventListener('click', function () {
+    const val = (accessCodeInput.value || '').trim().toUpperCase();
+    if (val === expectedCode()) {
+      accessCodeMsg.textContent = '';
+      setUnlocked(true);
+      demoWrap.hidden = true;
+    } else {
+      accessCodeMsg.textContent = 'Kod geçersiz. Hotmart sipariş onay e-postanızdaki erişim bağlantısını kullanın.';
+    }
+  });
+
+  init();
+})();
+
+</script>
+</body>
+</html>
