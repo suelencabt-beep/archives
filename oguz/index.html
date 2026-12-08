@@ -1116,7 +1116,7 @@ body {
                 <li>Ödeme sonrası anında açılış &amp; PDF olarak kaydetme</li>
               </ul>
 
-              <a id="checkoutBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn-gold">
+              <a id="checkoutBtn" href="https://pay.hotmart.com/J108855482M" target="_blank" rel="noopener noreferrer" class="btn-gold">
                 <span>Tam 10 Sayfalık PDF Dosyamı Al (€4,90)</span>
                 <span>→</span>
               </a>
@@ -1152,7 +1152,7 @@ body {
               <div id="demoStatus" class="demo-status"></div>
             </div>
 
-            <div class="pay-trust">
+            <div id="payTrustLine" class="pay-trust">
               Güvenli ödeme altyapısı: Hotmart (Kart, PayPal, Apple Pay, Google Pay, SEPA). Abonelik yoktur.
             </div>
           </div>
@@ -3420,6 +3420,7 @@ global.OguzDossier = { buildDossierHtml, buildPrintableDossierHtml };
 
   const lockedOfferBlock = document.getElementById('lockedOfferBlock');
   const unlockedOfferBlock = document.getElementById('unlockedOfferBlock');
+  const payTrustLine = document.getElementById('payTrustLine');
   const checkoutBtn = document.getElementById('checkoutBtn');
   const openDossierBtn = document.getElementById('openDossierBtn');
   const demoWrap = document.getElementById('demoWrap');
@@ -3487,6 +3488,7 @@ global.OguzDossier = { buildDossierHtml, buildPrintableDossierHtml };
     unlockedBanner.hidden = !isUnlocked;
     lockedOfferBlock.hidden = isUnlocked;
     unlockedOfferBlock.hidden = !isUnlocked;
+    if (payTrustLine) payTrustLine.hidden = isUnlocked;
     document.querySelectorAll('[data-lock-pill]').forEach((el) => {
       el.textContent = isUnlocked ? '✓ AÇILDI' : '🔒 KİLİTLİ';
       if (isUnlocked) {
@@ -3513,17 +3515,77 @@ global.OguzDossier = { buildDossierHtml, buildPrintableDossierHtml };
 
   function openFullDossier(analysis) {
     if (!analysis || !dossier) return;
-    const html = dossier.buildPrintableDossierHtml(analysis);
-    const win = window.open('', '_blank');
-    if (win) {
-      win.document.open();
-      win.document.write(html);
-      win.document.close();
-      return;
-    }
-    // Fallback if mobile browser blocks popups: open via Blob URL in same tab
-    const blob = new Blob([html], { type: 'text/html;charset=utf-8' });
-    window.location.href = URL.createObjectURL(blob);
+    const rawHtml = dossier.buildDossierHtml(analysis);
+    const safeFile = `${analysis.input.surnameUpper}_${analysis.region.name}_OguzArsiv.html`
+      .replace(/[^A-Za-z0-9ÇĞİÖŞÜçğıöşü_-]+/g, '_');
+
+    const viewerStyle = `
+<style id="oguz-inline-viewer-css">
+  @media print {
+    * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+    body { background: #FFFFFF !important; padding: 0 !important; }
+    .page { margin: 0 !important; box-shadow: none !important; zoom: 1 !important; }
+  }
+  @media screen {
+    body { background: #1B212C !important; padding: 18px 10px 44px 10px !important; }
+    .page { margin: 0 auto 20px auto !important; box-shadow: 0 18px 46px rgba(0,0,0,0.45); }
+    @media (max-width: 840px) { .page { zoom: 0.48; } }
+    @media (max-width: 440px) { .page { zoom: 0.42; } }
+  }
+</style>`;
+    const iframeHtml = rawHtml.replace('</head>', viewerStyle + '\n</head>');
+
+    let overlay = document.getElementById('oguzDossierOverlay');
+    if (overlay) overlay.remove();
+
+    overlay = document.createElement('div');
+    overlay.id = 'oguzDossierOverlay';
+    overlay.style.cssText = 'position:fixed;inset:0;z-index:99999;background:#0B0F15;display:flex;flex-direction:column;';
+
+    const bar = document.createElement('div');
+    bar.style.cssText = 'background:#0B0F15;border-bottom:2px solid #D4A548;color:#F7F1E3;padding:11px 16px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;font-family:"Plus Jakarta Sans","Segoe UI",Arial,sans-serif;';
+    bar.innerHTML = `
+      <div style="display:flex;flex-direction:column;gap:2px;">
+        <div style="font-size:13.5px;font-weight:700;color:#E5BC67;">✓ 10 SAYFALIK KİŞİSEL ARŞİV DOSYANIZ (${escapeHtml(analysis.input.surnameUpper)})</div>
+        <div style="font-size:11.5px;color:#C5CEDB;">PDF kaydetmek için altın düğmeye basın → <strong>"PDF olarak kaydet"</strong> ve <strong>"Arka plan grafikleri"</strong> seçin.</div>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
+        <button type="button" id="oguzPrintBtn" style="border:none;cursor:pointer;font-weight:700;font-size:13px;padding:9px 15px;border-radius:7px;background:linear-gradient(135deg,#E5BC67,#C99635);color:#0E1218;">🖨️ PDF Olarak Kaydet / Yazdır (A4)</button>
+        <button type="button" id="oguzDlBtn" style="cursor:pointer;font-weight:700;font-size:13px;padding:9px 13px;border-radius:7px;background:rgba(255,255,255,0.09);color:#F7F1E3;border:1px solid rgba(212,165,72,0.45);">⬇ Dosya İndir (.HTML)</button>
+        <button type="button" id="oguzCloseBtn" style="cursor:pointer;font-weight:700;font-size:13px;padding:9px 13px;border-radius:7px;background:rgba(255,255,255,0.09);color:#F7F1E3;border:1px solid rgba(255,255,255,0.22);">✕ Kapat</button>
+      </div>
+    `;
+
+    const iframe = document.createElement('iframe');
+    iframe.title = 'Oğuz Arşiv 10 Sayfalık Kişisel Dosya';
+    iframe.style.cssText = 'flex:1;width:100%;border:none;background:#1B212C;';
+    iframe.srcdoc = iframeHtml;
+
+    overlay.appendChild(bar);
+    overlay.appendChild(iframe);
+    document.body.appendChild(overlay);
+    document.body.style.overflow = 'hidden';
+
+    bar.querySelector('#oguzPrintBtn').addEventListener('click', function () {
+      try {
+        iframe.contentWindow.focus();
+        iframe.contentWindow.print();
+      } catch (_) {
+        window.print();
+      }
+    });
+    bar.querySelector('#oguzDlBtn').addEventListener('click', function () {
+      const a = document.createElement('a');
+      a.href = 'data:text/html;charset=utf-8,' + encodeURIComponent(rawHtml);
+      a.download = safeFile;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+    });
+    bar.querySelector('#oguzCloseBtn').addEventListener('click', function () {
+      overlay.remove();
+      document.body.style.overflow = '';
+    });
   }
 
   function renderPreview(analysis, payload) {
